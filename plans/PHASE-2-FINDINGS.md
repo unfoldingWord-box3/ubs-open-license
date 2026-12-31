@@ -9,11 +9,12 @@
 
 | Content | Files |
 |---|---|
-| Verse cards | 22,707 (73% of verses) |
+| Verse cards | 24,082 (77% of verses) |
 | Chapter summaries | 1,189 |
 | Handbook articles | 617 |
 | Greek words with translation advice | 2,429 |
 | Bible routes | 177 |
+| Guide to the reasons in textual notes | 1 |
 | Images, at most 640 pixels | 1,079 |
 
 **Decisions so far**
@@ -22,10 +23,11 @@
 - **Shared content is linked, not repeated:** articles, words, routes and images.
 - **Every card shows textual notes and background articles,** and says so when a verse has none.
 - **Two additions after a trial:** Greek translation advice, and parallel passages with links and matching words in bold.
+- **Three more after a second trial:** idioms and set phrases (3,434 cards), Old Testament places with map links (1,837), and the reasons behind textual notes (3,784). These are built, but not yet published.
 
 **Checked by program**
 - All links between files work.
-- Notes, articles, images, routes and parallels on each card match the UBS files.
+- Notes, reasons, articles, images, routes, parallels, idioms and places on each card match the UBS files.
 - Cards display without losing text in gateway-edit's Markdown converter. They have not been tried in the app itself.
 
 **Not checked by translators or checkers.** The Ruth card layout was looked over and approved, but no translator or checker has reviewed the cards, or the choice of which advice to show.
@@ -33,9 +35,12 @@
 **Limits**
 - Matching words could not be placed reliably in about one parallel passage in ten, so those are listed without their text.
 - Advice is about a meaning, so its example may come from another verse.
+- 331 idiom and 227 place matches were left out because the words could not be confirmed in UHB. Some were probably valid.
+- Seven UBS map points contradict UBS's own description, such as Calneh, so they have no map link. Smaller errors could remain.
+- The guide to textual reasons is our shortened wording and needs review by someone who knows textual criticism.
 - 93 images are left out because their credits name no license, or name terms that need review.
 
-Sections 1 to 4 below record the first test, with Ruth and Titus. The coverage figures there do not include translation advice.
+Sections 1 to 4 below record the first test, with Ruth and Titus. The coverage figures there do not include translation advice, idioms or places.
 
 ## What changed from the plan
 The plan assumed the popup still needed UBS data. It does not:
@@ -147,8 +152,8 @@ Ruth has no parallel passages, so the sample cannot test those. Titus has two se
 1. Give the cards to a few translators and checkers. The second condition depends on them. Good ones to start with are Ruth 2:7, Titus 1:7 and Habakkuk 2:4.
 2. Build the research card in gateway-edit, following `plans/add-research-card.md` in that repo, and add the popup's link to handbook articles.
 3. Have a person review the 93 images left out, and the terms for hosting the rest.
-4. Consider more content from this repo: set phrases, places with map coordinates (Old Testament only), and the reasons behind textual notes.
-5. Tell UBS about the image links, the HOTTP numbers that are off by one, and Titus 1:9.
+4. Have someone who knows textual criticism check `guides/textual-reasons.md` in `en_resources`.
+5. Tell UBS about the image links, the seven map points in `DOUBTFUL` in the card script, the HOTTP numbers that are off by one, and Titus 1:9.
 
 ## Rebuilding
 ```sh

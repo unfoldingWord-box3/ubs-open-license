@@ -55,7 +55,7 @@
 1. **Try the cards** with a few translators and checkers, especially the New Testament translation advice.
 2. **Build the research card in gateway-edit,** following `plans/add-research-card.md` in that repo.
 3. **Review the 93 images left out** because of their credits.
-4. **Consider more content:** set phrases, places with map coordinates, and the reasons behind textual notes.
+4. **Check the guide to textual reasons** (`guides/textual-reasons.md` in `en_resources`), with someone who knows textual criticism. Idioms, places and these reasons have been added to all 66 books.
 
 ## Please decide
 - **Who should try the cards?** Real translators and checkers need to judge them.

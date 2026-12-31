@@ -9,6 +9,7 @@ Output, inside --out (existing files with these names are replaced, nothing is d
   articles/*.md        handbook articles        shared by all cards
   words/*.md           Greek translation advice shared by all cards
   routes/*.md .geojson Bible routes             shared by all cards
+  guides/*.md          why readings were set aside, linked from textual notes
   images/*.jpg         at most 640 pixels       shared by all cards
 
 Images missing from --image-cache are downloaded from UBS. Those whose credit names no license are left
@@ -67,6 +68,30 @@ TRANSLIT = dict(zip('αβγδεζηθικλμνξοπρσςτυφχψω', 'a b g
 TEXT_CREDIT = (' Hebrew and Greek Bible text in parallel passages: unfoldingWord® Hebrew Bible and unfoldingWord® Greek New '
                'Testament, CC BY-SA 4.0.')
 
+# Short wording for the 15 factors in HOTTP/HOTTP-FACTORS-EN.HTML, which explain why a reading was set aside
+REASONS = {
+    '1': ('it has narrow support', 'It is found in only one textual tradition, such as the Syriac or the Latin Vulgate.'),
+    '2': ('its support is less broad than it looks', 'Several traditions have it, but they all follow the same way of explaining a difficult text.'),
+    '3': ('it seems to come from one earlier form', 'Scribes and translators solved a difficult text in different ways, and those forms can be traced back to one earlier form.'),
+    '4': ('it is an easier reading', 'Scribes and translators tended to simplify difficult texts, so the harder reading is often the older one.'),
+    '5': ('it was made to match another passage', 'Scribes sometimes changed wording to agree with a similar or nearby passage.'),
+    '6': ('it is an adjustment made in translating', 'Ancient translators had to adjust the wording to suit Greek, Syriac or Latin. That does not mean their Hebrew text was different.'),
+    '7': ('it interprets the text', 'Some editors, scribes or translators changed or added words to fit a view, or to make a meaning clear.'),
+    '8': ('the language was misunderstood', 'Knowledge of some Hebrew grammar and words was lost, and texts were changed because they were no longer clear.'),
+    '9': ('the historical setting was misunderstood', 'Later readers no longer knew some customs and events, and texts were changed to make sense to them.'),
+    '10': ('something was left out by accident', 'Copyists sometimes skipped letters, words or sentences, often between two that look alike.'),
+    '11': ('something was repeated by accident', 'Copyists sometimes wrote the same letters twice.'),
+    '12': ('of another copying mistake', 'Examples are letters confused or swapped, words divided in the wrong place, and words that sound alike.'),
+    '13': ('it combines two readings', 'An explanation or alternative written in a manuscript was copied into the text beside the original.'),
+    '14': ('it is a conjecture', 'Scholars suggested it because the Hebrew seemed awkward. No Hebrew manuscript or ancient version supports it.'),
+    '15': ('the text cannot be fully explained', 'The best text that can be found is still difficult. Translators are often advised to follow an ancient version.'),
+}
+# UBS map points that do not fit UBS's own description of the place, such as Calneh 'in Syria' with a point in Iraq
+DOUBTFUL = {'34.0660665,35.865801', '34.066067,35.865801', '31.765031,35.718565', '32.127213,45.229995',
+            '36.005559,32.565267', '34.353071,36.385705', '34.554049,38.265904'}
+TAG = {'hebrew': 'lang="he" dir="rtl"', 'greek': 'lang="el-x-koine"'}
+FINALS = str.maketrans('ךםןףץ', 'כמנפצ')
+
 
 def esc(text):
     return re.sub(r'([\\*_\[\]<`])', r'\\\1', text)
@@ -122,6 +147,7 @@ def bare(text):
 
 def clean(comment, refs):
     """Comment markup as Markdown: {S:code} is a reference, {L:word<..>} a word, [b] a meaning letter."""
+    comment = re.sub(r'\s*\(\{A:[^}]*\}\)|\{[NA]:[^}]*\}', '', comment)      # footnote and bibliography codes
     text = re.sub(r'\{L:([^<}]+)(?:<[^}]*>)?\}', r'\1', comment)
     text = re.sub(r'\{D:([\d.]+)\}', r'domain \1', text)
     text = re.sub(r'(?<=[\u0370-\u03ff\u1f00-\u1fff])\[[a-z]{1,2}\]', '', text)
@@ -161,6 +187,21 @@ def load_advice(refs):
     return out
 
 
+def stem(word):
+    return bare(word).translate(FINALS)
+
+
+def tidy(definition, refs):
+    """'literally: X; hence: = Y ◄ Z' -> (X or '', 'Y; Z')"""
+    text = re.sub(r'\(= ?', '(or ', ' '.join(clean(definition, refs)))
+    m = re.match(r'\((an idiom|a set phrase|a title)[^)]*?literally: (.*?)\)\s*(.*)', text) or \
+        re.match(r'()literally: (.*?)[;,]?\s*(?:hence:\s*)?=\s*(.*)', text)
+    literal, rest = (m[2], m[3]) if m else ('', text)
+    rest = re.sub(r'\s*[;,]?\s*[◄►≈=]\s*', '; ', rest).strip(' ;')
+    literal = re.sub(r'[;,]?\s*hence\b.*$', '', literal)
+    return literal.strip(' ;:"'), rest
+
+
 class Text:
     """Words of UHB and UGNT, found by UBS or MACULA word number."""
     def __init__(self):
@@ -195,6 +236,37 @@ class Text:
                         walk(x)
         walk(self.cache[file].get(str(v[2] or 'front'), {}))
         return out
+
+    def names(self, v):
+        """Stems of the words UHB tags as proper names in a verse."""
+        self.verse(v)
+        out = set()
+
+        def walk(o):
+            if isinstance(o, list):
+                for x in o:
+                    walk(x)
+            elif isinstance(o, dict):
+                if o.get('type') == 'word' and 'Np' in o.get('morph', ''):
+                    out.add(stem(o.get('lemma') or o['text']))
+                for x in o.values():
+                    walk(x)
+        chapter = next(c for f, c in self.cache.items() if f.endswith(os.path.join(v[0].lower(), f'{v[1]}.json')))
+        walk(chapter.get(str(v[2] or 'front'), {}))
+        return out
+
+    def has(self, v, phrase):
+        """Whether the words of a Hebrew phrase, given in dictionary form, are in the verse."""
+        verse = [(stem(t), stem(l)) for t, l in self.verse(v) if l is not None]
+        for word in re.split('[ ־]', phrase):
+            q = stem(word)
+            if not q:
+                continue
+            forms = {q, re.sub('ימ$', '', q), re.sub('^[בכלמ]', '', q), re.sub('^[בכלמ]|ימ$', '', q)}
+            if not any(q == l or (len(q) == 1 and t.startswith(q)) or any(len(f) > 1 and (f == l or f in t or l.startswith(f)) for f in forms)
+                       for t, l in verse):
+                return False
+        return True
 
     def known(self, code):
         """(word number, dictionary forms) of a marked word."""
@@ -251,8 +323,41 @@ class Writer:
             for v in a['verses']:
                 if v[0] in data and a['advice'] and (len(a['verses']) <= MAX_VERSES or v in a['named']):
                     self.advice[v].append(a)
+        self.idioms, self.places = collections.defaultdict(list), collections.defaultdict(list)
+        for lang, file in (('hebrew', 'UBSHebrewDic-v0.9.4-en.JSON'), ('greek', 'UBSGreekNTDic-v1.1-en.JSON')):
+            with open(path('dictionaries', lang, 'JSON', file), encoding='utf-8-sig') as f:
+                entries = json.load(f)
+            for e in entries:
+                for m in (m for b in e['BaseForms'] for m in b['LEXMeanings']):
+                    if m.get('LEXCollocations') or m.get('LEXCoordinates'):
+                        self.meaning(lang, e['Lemma'], m)
         self.sets = {p.get('Id'): [(refs.hebrew(x.get('Ref')), x.get('Text'), (x.findtext('Full') or '').split()) for x in p]
                      for p in ET.parse(os.path.join(REPO, 'parallel passages', 'ParallelPassages-MACULA.xml')).getroot()}
+
+    def meaning(self, lang, lemma, m):
+        verses = {v for r in m.get('LEXReferences') or [] for v in self.refs.code(r)}
+        sense = (m['LEXSenses'] or [{}])[0]
+        glosses = [re.sub(' [>=] ', ', that is, ', re.sub('^(= |literally: )', '', g)).replace('hence:, that', 'that') for g in sense.get('Glosses') or []]
+        if not verses or len(verses) > MAX_VERSES or not glosses:
+            return
+        literal, meaning = tidy(sense.get('DefinitionShort') or '', self.refs)
+        phrases = [p for p in m.get('LEXCollocations') or [] if len(re.split('[ ־]', p)) > 1]
+        same = lambda t: re.sub(r'\([^)]*\)|[^a-z]', '', t.lower())
+        for v in verses:
+            if v[0] not in self.data:
+                continue
+            grammar = re.match('(a )?(marker|reference to (the cause|a space))', meaning) or any(len(stem(w)) < 2 for p in phrases[:1] for w in re.split('[ ־]', p) if stem(w))
+            if phrases and literal and not grammar and same(literal) != same(glosses[0]):
+                here = phrases[:1] if lang == 'greek' else [p for p in phrases if self.text.has(v, p)][:1]
+                self.count['idioms' if here else 'idioms dropped, words not in the verse'] += 1
+                if here:
+                    self.idioms[v].append((lang, here[0], glosses, literal, meaning, len(verses)))
+            if m.get('LEXCoordinates') and lang == 'hebrew':
+                names = self.text.names(v)
+                ok = all(any(stem(w) in n or n in stem(lemma) for n in names) for w in re.split('[ ־]', lemma) if stem(w)) if names else False
+                self.count['places' if ok else 'places dropped, not a name in UHB'] += 1
+                if ok:
+                    self.places[v].append((lemma, glosses, meaning, m['LEXCoordinates'][0]))
 
     def links(self, text, up):
         """⟦target|label⟧ -> a link if this run writes the target, else just the label."""
@@ -269,7 +374,7 @@ class Writer:
     def has_card(self, v):
         x = self.data[v[0]]['verses'].get(f'{v[1]}:{v[2] or "front"}', {}) if v[0] in self.data else {}
         return any(x.get(k) for k in ('textual', 'articles', 'parallels', 'routes')) or any(
-            i in self.images for i in x.get('images', [])) or bool(self.advice.get(v))
+            i in self.images for i in x.get('images', [])) or bool(self.advice.get(v) or self.idioms.get(v) or self.places.get(v))
 
     def go(self, v, label, up):
         """A link to a verse's card, or just the label if it has none."""
@@ -309,7 +414,12 @@ class Writer:
                 grade = RATING.get(r['rating'])
                 row += f' **Preferred, rated {r["rating"]}' + (f' ({grade})' if grade else '') + '.**'
             names = list(dict.fromkeys(VERSIONS.get(v['name'], v['name']) for v in r['versions'] if v['name']))
-            rows.append(row + (f' Followed by: {", ".join(names)}.' if names else ''))
+            row += f' Followed by: {", ".join(names)}.' if names else ''
+            found = list(dict.fromkeys(n for f in r['factors'] for n in re.findall(r'^\s*(\d+)', f) if n in REASONS))
+            if found and not r['rating']:
+                row += f' [Set aside because](../../guides/textual-reasons.md) {" and ".join(REASONS[n][0] for n in found)}.'
+                self.count['readings with reasons'] += 1
+            rows.append(row)
         return out + ['\n'.join(rows)]
 
     def card(self, d, v):
@@ -331,7 +441,7 @@ class Writer:
                 + (f' <span dir="auto">{esc(", ".join(a["words"]))}</span>' if a['words'] else '') for a in x['articles'])]
         else:
             out += ['## Background articles', 'There are no background articles for this verse.']
-        out += self.translation(v) + self.parallels(x, v)
+        out += self.translation(v) + self.idiom_rows(v) + self.parallels(x, v) + self.place_rows(v)
         if x.get('routes'):
             out += ['## Bible routes', '\n'.join(self.route_link(d['routes'][i], up) for i in x['routes'])]
         if images:
@@ -405,6 +515,45 @@ class Writer:
         note = ['Matching words are in bold.'] if any('<b>' in b for b in out) else []
         return ['## Parallel passages'] + note + out
 
+    def phrases(self, v):
+        """{words: [language, phrase, glosses, literal, meaning]}, rarest first"""
+        found = {}
+        for lang, phrase, glosses, literal, meaning, _ in sorted(self.idioms.get(v, []), key=lambda i: i[5]):
+            # the dictionary lists many phrases under each of their words
+            key = frozenset(stem(w) for w in re.split('[ ־]', phrase))
+            found.setdefault(key, [lang, phrase, [], literal, meaning])[2].extend(glosses[:2])
+        return found
+
+    def idiom_rows(self, v):
+        rows = []
+        for lang, phrase, glosses, literal, meaning in self.phrases(v).values():
+            rows.append(f'- <span {TAG[lang]}>{esc(phrase)}</span>, literally “{self.links(literal, "../../")}”: '
+                        f'**{esc(", ".join(list(dict.fromkeys(glosses))[:3]))}**.'
+                        + (f' {self.links(meaning[0].upper() + meaning[1:], "../../").rstrip(".")}.' if meaning else ''))
+        return ['## Idioms and set phrases', '\n'.join(rows)] if rows else []
+
+    def place_rows(self, v):
+        rows = []
+        for lemma, glosses, meaning, at in self.places.get(v, []):
+            point = re.fullmatch(r'\s*(-?\d+\.\d+)\s*,\s*(-?\d+\.\d+)\s*', at)     # a few are not a single point
+            lat, lon = point.groups() if point else ('', '')
+            area = re.match('(nation|land|region|territory|country)', meaning)
+            link = '' if area or not point or at.strip() in DOUBTFUL else f' [Map](https://www.openstreetmap.org/?mlat={lat}&mlon={lon}#map=10/{lat}/{lon})'
+            rows.append(f'- **{esc(glosses[0])}** <span lang="he" dir="rtl">{esc(lemma)}</span>: {self.links(meaning, "../../").rstrip(".")}.{link}')
+        rows = list(dict.fromkeys(rows))
+        note = ['Map points come from UBS and may be approximate.'] if any('[Map]' in r for r in rows) else []
+        return ['## Places', '\n'.join(rows)] + note if rows else []
+
+    def guide(self):
+        self.save('guides/textual-reasons.md', [
+            '# Why a reading was set aside',
+            'The textual notes come from the Hebrew Old Testament Text Project of the United Bible Societies. Its committee compared the '
+            'different forms of a text and chose the one most likely to be original. For most of the others, it recorded one or more of these reasons.',
+            '\n'.join(f'- **{(t[3:] if t.startswith("of ") else t)[0].upper()}{(t[3:] if t.startswith("of ") else t)[1:]}.** {more}'
+                      for t, more in REASONS.values()),
+            '---', 'Shortened and reworded from the UBS guide *Factors Involved in Textual Decisions*, © [United Bible Societies]'
+            '(https://github.com/ubsicap/ubs-open-license), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).'], 'guides')
+
     def word_files(self):
         for file, a in self.words.items():
             by = collections.defaultdict(list)
@@ -437,6 +586,13 @@ class Writer:
         for v in verses:
             for a in self.advice.get(v, []):
                 advice[a['file']].append(v[2])
+        idioms, places = {}, {}
+        for v in verses:
+            for key, (lang, phrase, glosses, *_) in self.phrases(v).items():
+                idioms.setdefault(key, (lang, phrase, glosses[0], []))[3].append(v[2] or 'front')
+            for lemma, glosses, *_ in self.places.get(v, []):
+                l = places.setdefault((lemma, glosses[0]), [])
+                l += [v[2] or 'front'] if (v[2] or 'front') not in l else []
         go = lambda l: ', '.join(x if x == 'whole chapter' else f'[{c} title](front.md)' if x == 'front' else f'[{c}:{x}]({x}.md)' for x in l)
         up, out = '../../', [f'# {NAMES[book]} {c}']
         if where['textual']:
@@ -448,9 +604,16 @@ class Writer:
             out += ['## Translation advice', '\n'.join(
                 f'- [{esc(self.words[f]["lemma"])}](../../{f}) “{esc(", ".join(self.words[f]["glosses"][:3]))}”: {go(l)}'
                 for f, l in advice.items())]
+        if idioms:
+            out += ['## Idioms and set phrases', '\n'.join(
+                f'- <span {TAG[lang]}>{esc(phrase)}</span> “{esc(gloss)}”: {go(l)}'
+                for lang, phrase, gloss, l in idioms.values())]
         if where['parallels']:
             verses_in = sorted({x for l in where['parallels'].values() for x in l}, key=lambda x: 0 if x == 'front' else x)
             out += ['## Parallel passages', go(verses_in)]
+        if places:
+            out += ['## Places', '\n'.join(
+                f'- {esc(gloss)} <span lang="he" dir="rtl">{esc(lemma)}</span>: {go(l)}' for (lemma, gloss), l in places.items())]
         if where['routes']:
             out += ['## Bible routes', '\n'.join(f'{self.route_link(d["routes"][i], up)}: {go(l)}' for i, l in where['routes'].items())]
         images = [(i, l) for i, l in where['images'].items() if i in self.images]
@@ -540,6 +703,7 @@ def main():
     for a in articles.values():
         w.article(a)
     w.word_files()
+    w.guide()
     print(', '.join(f'{n} {k}' for k, n in w.count.items()) + f', {len(images)} images')
     for i, x in every.items():
         if i not in images:

@@ -84,5 +84,7 @@ The output is the public Door43 repo [unfoldingWord/en_resources](https://git.do
 - **No data, no file.** A missing verse or chapter file tells tools there is no research data. Every card that exists has the `Textual notes` and `Background articles` sections, with a line saying so when there are none.
 - **Left-out images:** `LICENSED` decides by reading the credit line. Do not widen it without a person reviewing the terms.
 - **Translation advice** comes from Greek dictionary comments. It is skipped for meanings found in more than `MAX_VERSES` verses, unless the comment names the verse.
+- **Idioms and places** come from the dictionaries' collocations and coordinates. Hebrew ones are shown only if `Text.has()` or `Text.names()` finds the words in UHB, because some UBS references are wrong or use other forms. Idioms also need a literal meaning that differs from the gloss. `DOUBTFUL` lists map points that contradict UBS's own description.
+- **`guides/textual-reasons.md`** is our shortened wording of `HOTTP/HOTTP-FACTORS-EN.HTML`, kept in `REASONS`.
 - **Matching words in parallel passages** are placed in UHB and UGNT by word number, then checked against the dictionary form. If they do not fit, `Text.marked()` returns `None` and the passage is listed without its text. Do not loosen that check to show more.
 - **gateway-edit's Markdown converter** loses text when more than about ten tags are nested in one, does not support Markdown tables, and does not sanitize HTML.
