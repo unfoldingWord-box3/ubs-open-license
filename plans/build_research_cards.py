@@ -163,7 +163,7 @@ class Writer:
         if not self.has_card(d, cv):
             self.count['verses without data'] += 1
             return
-        x, up = d['verses'][cv], '../../'
+        x, up = d['verses'].get(cv, {}), '../../'
         images = [d['images'][i] for i in x.get('images', []) if i in self.images]
         out = [f'# {verse_label(v)}']
         if x.get('textual'):
@@ -177,15 +177,19 @@ class Writer:
                 + (f' <span dir="auto">{esc(", ".join(a["words"]))}</span>' if a['words'] else '') for a in x['articles'])]
         else:
             out += ['## Background articles', 'There are no background articles for this verse.']
-        if x.get('parallels'):
-            out += ['## Parallel passages', '\n'.join('- ' + '; '.join(
-                re.sub(r'[1-3A-Z]{3}(?= )', lambda m: NAMES[m[0]], p).replace(':front', ' title') for p in d['parallels'][i]['passages'])
-                for i in x['parallels'])]
+        out += self.parallels(d, x, v)
         if x.get('routes'):
             out += ['## Bible routes', '\n'.join(self.route_link(d['routes'][i], up) for i in x['routes'])]
         if images:
             out += ['## Images'] + [self.image(i, up) for i in images]
         self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', FOOTER], 'verse cards')
+
+    def parallels(self, d, x, v):
+        if not x.get('parallels'):
+            return []
+        return ['## Parallel passages', '\n'.join('- ' + '; '.join(
+            re.sub(r'[1-3A-Z]{3}(?= )', lambda m: NAMES[m[0]], p).replace(':front', ' title') for p in d['parallels'][i]['passages'])
+            for i in x['parallels'])]
 
     def route_link(self, r, up):
         return f'- [{esc(self.route_title(r))}]({up}{self.route_file(r["id"])}.md)'
