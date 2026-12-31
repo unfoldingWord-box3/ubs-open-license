@@ -254,6 +254,7 @@ The Greek dictionary does not apply to an Old Testament verse.
 
 ### Images and credit
 - **Check the credit on every image before use.** Each record has its own copyright line; 29 say "Source unknown".
+- **The image links in the file do not work as written.** The host is repeated, and some files are named `.JPG` where the record says `.jpg`.
 - 163 records are in the `OPEN-AI` collection of AI-generated illustrations. Tell people so if you use them.
 - Copyright PDFs exist for the Fauna and Flora images. There is none for Realia.
 

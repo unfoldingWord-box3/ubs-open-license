@@ -1,5 +1,12 @@
 # Plan: Phase 2, using the UBS data in unfoldingWord tools
 
+**Status, 2026-12-31:** steps 1-7 are done, and the work has gone further than this plan. Verse cards for all 66 books are published in [unfoldingWord/en_resources](https://git.door43.org/unfoldingWord/en_resources). No translator or checker has tried them yet. See [PHASE-2-FINDINGS.md](PHASE-2-FINDINGS.md).
+
+**What changed along the way**
+- The cards are Markdown files, not JSON. gateway-edit already shows Markdown, and the files can also be read on Door43.
+- The lexicon popup already showed UBS meanings, so the work moved to the research card.
+- The whole Bible was converted, which this plan had left out.
+
 **Goal:** find out whether UBS data can help translators and checkers inside unfoldingWord tools, using Ruth as a small test.
 **Output:** `plans/PHASE-2-FINDINGS.md`, with a recommendation to go ahead, change course or stop. No tool is changed.
 
@@ -44,5 +51,12 @@
 ## Not included
 - Changing any tool, matching the whole Bible, or translating UBS content
 
+## Next steps
+1. **Try the cards** with a few translators and checkers, especially the New Testament translation advice.
+2. **Build the research card in gateway-edit,** following `plans/add-research-card.md` in that repo.
+3. **Review the 93 images left out** because of their credits.
+4. **Consider more content:** set phrases, places with map coordinates, and the reasons behind textual notes.
+
 ## Please decide
-- **Who should try the sample?** I can prepare it, but real translators and checkers need to judge it.
+- **Who should try the cards?** Real translators and checkers need to judge them.
+- **Who can settle the image terms?**

@@ -1,8 +1,41 @@
 # Phase 2 findings: UBS data in gateway-edit
 
-**Recommendation:** go ahead with the research card, starting with its Verse view, once translators and checkers have tried the sample. Do not build new word matching. gateway-edit's lexicon popup already shows UBS meanings, and it needs only small additions.
+**Recommendation:** have translators and checkers try the published cards, then build the research card in gateway-edit, starting with its Verse view. Do not build new word matching. gateway-edit's lexicon popup already shows UBS meanings, and it needs only small additions.
 
 **Tested:** Ruth and Titus, on 2026-12-31, with gateway-edit 2.5.0 (`develop`, `b3ad7fe`), UHB v3.0.0, UGNT v0.34, UHL v0.3.1 and UGL v0.6. gateway-edit was only read, not changed or run.
+
+## Where things stand
+**The cards are published.** [unfoldingWord/en_resources](https://git.door43.org/unfoldingWord/en_resources) on Door43 holds a Markdown card for each verse that has data, in all 66 books. gateway-edit does not show them yet.
+
+| Content | Files |
+|---|---|
+| Verse cards | 22,707 (73% of verses) |
+| Chapter summaries | 1,189 |
+| Handbook articles | 617 |
+| Greek words with translation advice | 2,429 |
+| Bible routes | 177 |
+| Images, at most 640 pixels | 1,079 |
+
+**Decisions so far**
+- **Markdown, not JSON.** The JSON in section 4 was a prototype.
+- **One file per verse,** and none when a verse has no data.
+- **Shared content is linked, not repeated:** articles, words, routes and images.
+- **Every card shows textual notes and background articles,** and says so when a verse has none.
+- **Two additions after a trial:** Greek translation advice, and parallel passages with links and matching words in bold.
+
+**Checked by program**
+- All links between files work.
+- Notes, articles, images, routes and parallels on each card match the UBS files.
+- Cards display without losing text in gateway-edit's Markdown converter. They have not been tried in the app itself.
+
+**Not checked by translators or checkers.** The Ruth card layout was looked over and approved, but no translator or checker has reviewed the cards, or the choice of which advice to show.
+
+**Limits**
+- Matching words could not be placed reliably in about one parallel passage in ten, so those are listed without their text.
+- Advice is about a meaning, so its example may come from another verse.
+- 93 images are left out because their credits name no license, or name terms that need review.
+
+Sections 1 to 4 below record the first test, with Ruth and Titus. The coverage figures there do not include translation advice.
 
 ## What changed from the plan
 The plan assumed the popup still needed UBS data. It does not:
@@ -69,7 +102,9 @@ About one verse in three would show an empty card, so the card should say so pla
 - **Verse view** first. **Chapter and Book views** can only list what the verses have, because UBS has no introductions. Only 30 chapters in the Bible have a whole-chapter reference.
 - Cards are listed in `src/components/WorkspaceContainer.jsx`, and cards can already be minimized. `ResourceCard` is built around editing files on Door43, so a separate read-only component is likely simpler (my judgment from the code).
 
-### JSON format
+### JSON format (prototype, not used)
+The published cards are Markdown instead. This shows what was tested first.
+
 gateway-edit downloads a lexicon release from Door43 as a zip, keeps it in the browser, and reads one small JSON file per entry. The research data can follow the same pattern:
 
 ```text
@@ -106,17 +141,19 @@ Ruth has no parallel passages, so the sample cannot test those. Titus has two se
 | Condition in the plan | Result |
 |---|---|
 | Wrong word links under 1% | **Met** for Ruth and Titus |
-| Translators or checkers say it answers a question their helps do not | **Not known yet.** Nobody has tried the sample. |
+| Translators or checkers say it answers a question their helps do not | **Not known yet.** The cards were published before anyone tried them. |
 
 ## Suggested next steps
-1. Give the sample to a few translators and checkers. The second condition depends on them.
-2. If they find it useful, plan the Verse view and the popup link in the gateway-edit repo.
-3. Decide who will host the data and the smaller images, and settle the license questions.
-4. Tell UBS about the image links, the HOTTP numbers that are off by one, and Titus 1:9.
+1. Give the cards to a few translators and checkers. The second condition depends on them. Good ones to start with are Ruth 2:7, Titus 1:7 and Habakkuk 2:4.
+2. Build the research card in gateway-edit, following `plans/add-research-card.md` in that repo, and add the popup's link to handbook articles.
+3. Have a person review the 93 images left out, and the terms for hosting the rest.
+4. Consider more content from this repo: set phrases, places with map coordinates (Old Testament only), and the reasons behind textual notes.
+5. Tell UBS about the image links, the HOTTP numbers that are off by one, and Titus 1:9.
 
 ## Rebuilding
 ```sh
+python3 plans/build_research_cards.py <all 66 book codes> --out <en_resources> --image-cache <folder>   # the published cards
 python3 plans/build_research_data.py RUT TIT                   # JSON for any books
 python3 plans/build_research_sample.py --images <folder>       # the Ruth 1 page, macOS only
 ```
-The second command needs the Ruth 1 images already downloaded, using the `url` values in `books/rut.json`, and named `<image id>.jpg`. The page layout is in `research_sample_template.html`.
+Build all 66 books together when writing to `en_resources`, because links are only written to files in the same run. The last command needs the Ruth 1 images already downloaded, using the `url` values in `books/rut.json`, and named `<image id>.jpg`. The page layout is in `research_sample_template.html`.

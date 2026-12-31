@@ -4,11 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Bible reference data published by the United Bible Societies (UBS) under CC BY-SA 4.0: Hebrew and Greek dictionaries, a Hebrew word index, textual notes (HOTTP), parallel passages, handbooks, image metadata and map routes. It holds no Bible text. There is no build, linter or CI. The only code is the parallel passages editor and the versification script, both Python 3 standard library only.
+Bible reference data published by the United Bible Societies (UBS) under CC BY-SA 4.0: Hebrew and Greek dictionaries, a Hebrew word index, textual notes (HOTTP), parallel passages, handbooks, image metadata and map routes. It holds no Bible text. There is no build, linter or CI. The only code is the parallel passages editor and the scripts in `plans/`, all Python 3 standard library only.
 
 Read these before working with the data:
 - `plans/CONTENT-MAP.md`: what each dataset contains, how they connect, and known faults
 - `plans/VERSIFICATION.md`: converting UBS references to the unfoldingWord Hebrew (UHB) and Greek (UGNT) texts
+- `plans/PHASE-2-FINDINGS.md`: how the data is used in unfoldingWord tools, what was decided, and what is still open
 
 `plans/` is unfoldingWord research added on top of the UBS data. Everything else comes from UBS.
 
@@ -19,6 +20,10 @@ Read these before working with the data:
 python3 plans/build_versification_map.py          # rebuild plans/versification-map.tsv
 python3 plans/build_versification_map.py --check  # verify the TSV is current, writes nothing
 
+# Research cards: one Markdown card per verse, written into a clone of en_resources
+python3 plans/build_research_cards.py RUT TIT --out <folder> --image-cache <folder>   # any books
+python3 plans/build_research_data.py RUT TIT      # the same data as JSON, in plans/phase-2-sample/
+
 # Parallel passages editor
 cd "parallel passages/editor"
 python3 server.py                                 # http://localhost:8798 (PP_PORT overrides)
@@ -27,6 +32,7 @@ python3 test_editor.py Editing.test_refusals      # one test
 ```
 
 - The versification script needs UHB and UGNT in `~/translationCore/resources`, or `--uhb` and `--ugnt`.
+- The research card script needs macOS (`sips`), UHB and UGNT in `~/translationCore/resources`, and network access for images not yet in `--image-cache`. All 66 books take about 10 seconds once the roughly 1,100 images are cached.
 - The editor **and its tests** need `config.local.json`, copied from `config.example.json` (git-ignored). It points to texts that are not in this repo: MACULA Hebrew, the MARBLE Hebrew and Greek texts, the Septuagint, and a versification table. Without it, both exit at once.
 
 ## Reference codes
@@ -48,6 +54,8 @@ Datasets join on these codes, not on file structure.
 - **HOTTP links in the Hebrew index are one too low:** `HOTTP1443` means entry `01444`.
 - **Realia references** start with a letter (`H`, `G`, `L`, `A`, `V`). Remove it before matching.
 - **Greek and Hebrew lookups:** normalize to NFC first. Hebrew vowel marks can still be in a different order.
+- **Image links** in `images/ubs-release.xml` repeat the host and do not work as written. Some files are named `.JPG` where the XML says `.jpg`, and some originals are too large for the server. `download()` in the card script handles all of these.
+- **Image credits:** each image has its own terms, and some name no license.
 - **AI-generated text:** some Spanish, French and Portuguese Hebrew definitions have `AIGenerated` and `HumanCheckRecommended` set. Keep those flags visible in anything derived from them.
 - **Size:** dictionary files are very large. Query them with a script rather than reading them whole.
 
@@ -65,3 +73,16 @@ Datasets join on these codes, not on file structure.
 - It places each UHB word in a Hebrew verse using UHB's `\va` markers, then checks each match by comparing Strong's numbers with the UBS dictionaries.
 - `OVERRIDES` and `HAND_CHECKED` hold corrections reviewed by a person. If the script stops because one no longer fits, re-check the wording rather than deleting the entry.
 - `versification-map.tsv` is generated. Change the script, not the file.
+
+## Research cards
+
+The output is the public Door43 repo [unfoldingWord/en_resources](https://git.door43.org/unfoldingWord/en_resources), planned for a research card in gateway-edit. Its files are generated: fix the script here, rebuild, and never edit cards by hand.
+
+- `build_research_data.py` reads the UBS files, converts references with `versification-map.tsv`, and gathers what each verse has. `build_research_cards.py` imports it and writes the Markdown.
+- **Build all 66 books together for a release.** Links are written only to files in the same run, so building a few books into `en_resources` would remove links to the rest. Build partial sets in another folder.
+- The script overwrites files but never deletes them. If a change means a card, article or word file is no longer written, remove the old one yourself.
+- **No data, no file.** A missing verse or chapter file tells tools there is no research data. Every card that exists has the `Textual notes` and `Background articles` sections, with a line saying so when there are none.
+- **Left-out images:** `LICENSED` decides by reading the credit line. Do not widen it without a person reviewing the terms.
+- **Translation advice** comes from Greek dictionary comments. It is skipped for meanings found in more than `MAX_VERSES` verses, unless the comment names the verse.
+- **Matching words in parallel passages** are placed in UHB and UGNT by word number, then checked against the dictionary form. If they do not fit, `Text.marked()` returns `None` and the passage is listed without its text. Do not loosen that check to show more.
+- **gateway-edit's Markdown converter** loses text when more than about ten tags are nested in one, does not support Markdown tables, and does not sanitize HTML.
