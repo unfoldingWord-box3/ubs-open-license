@@ -1,17 +1,17 @@
 # MACULA findings: what to use for translators and checkers
 
 **Recommendation**
-1. **Add now:** use MACULA's word tables to highlight parallel passages. 363 of the 423 passages we list without text could be shown.
+1. **Added:** MACULA's word tables now highlight 345 of the 423 parallel passages we used to list without text.
 2. **Try next, on a small scale:** who "he", "she" or "they" means. It is accurate enough to test, and fills a real gap.
 3. **Wait or leave out** the rest, as listed below.
 
-**Tested on 2026-12-31:** macula-greek `8423afe`, macula-hebrew `47db250bd`, UHB v3.0.0, UGNT v0.34, and translationNotes, ULT and UST from Door43. No MACULA data, cards or tools were changed.
+**Tested on 2026-12-31:** macula-greek `8423afe`, macula-hebrew `47db250bd`, UHB v3.0.0, UGNT v0.34, and translationNotes, ULT and UST from Door43. No MACULA data or tools were changed. The parallel passages were added to the cards afterward (section 3).
 
 ## What to do with each item
 
 | Data | Decision | Why |
 |---|---|---|
-| Word tables, for parallel passages | **Add** | Measured and reliable (section 3) |
+| Word tables, for parallel passages | **Added** | Measured and reliable (section 3) |
 | Who a pronoun or verb refers to | **Try on the card** | Few errors, but the labels need work (section 2) |
 | Who does what to whom | **Wait** | Accurate, but mostly repeats the item above, and Hebrew and Greek label the doer differently |
 | Time, place and reason labels | **Wait** | Greek only. Accuracy not tested. |
@@ -66,7 +66,9 @@ Today we leave out the text when word numbers do not fit. MACULA's tables link e
 - **It gives the same answer where we already trust ours:** 59,712 of 59,713 words.
 - **It places every word in 209 of 219 Hebrew passages and 154 of 204 Greek ones** that we now list without text.
 - Dictionary forms also fit for 86% of the Hebrew words and 96% of the Greek words in those passages. The rest need a look before use.
-- **Keep the present method as a fallback.** 48 Greek passages we show today have a word that the tables do not place.
+- **Counting words is still tried first.** 48 Greek passages that it handles have a word that the tables do not place.
+
+**Result, 2026-12-31:** 345 passages were recovered. That is 18 fewer than the 363 above, because the final rule also requires each word to have the same spelling, or an agreeing dictionary form or Strong's number. The words whose dictionary forms did not fit were checked: nearly all are only listed under a different spelling. 729 cards gained text, and 2,996 cards now carry the MACULA credit. The table is `parallel-word-links.tsv`, made by `build_parallel_links.py`.
 
 ## 4. Examples in plain wording
 
@@ -86,7 +88,7 @@ My wording, based on MACULA's links.
 
 ## 5. Credit and terms
 
-**Credit is needed as soon as MACULA data is used,** and some already is: the Hebrew parallel passages on our cards were marked with MACULA word ids. The `en_resources` README now credits it. The license asks for this wording:
+**Credit is needed as soon as MACULA data is used,** and some already is: the Hebrew parallel passages on our cards were marked with MACULA word ids. The cards that use it and the `en_resources` README now credit it. The license asks for this wording:
 
 > MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/
 
@@ -100,10 +102,9 @@ Also give © Biblica, Inc, a link to [CC BY 4.0](https://creativecommons.org/lic
 - **For a person to decide:** whether this reading of the SIL and UBS terms is right.
 
 ## Suggested next steps
-1. Use the word tables for parallel passages, check the words whose dictionary forms do not fit, and add the MACULA credit to those cards.
-2. Have a Hebrew and a Greek reader go through the review list.
-3. Try a "Who is meant" section for Ruth and Titus in a separate folder: "he, she, they" only, with names where possible. Show it to translators before going further.
-4. Tell the MACULA team about the 3,776 dead links and the missing SIL license note.
+1. Have a Hebrew and a Greek reader go through the review list.
+2. Try a "Who is meant" section for Ruth and Titus in a separate folder: "he, she, they" only, with names where possible. Show it to translators before going further.
+3. Tell the MACULA team about the 3,776 dead links and the missing SIL license note.
 
 ## Not tested
 - Accuracy outside the four sampled passages, apart from the comparison with translationNotes

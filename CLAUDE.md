@@ -24,6 +24,10 @@ python3 plans/build_versification_map.py --check  # verify the TSV is current, w
 python3 plans/build_research_cards.py RUT TIT --out <folder> --image-cache <folder>   # any books
 python3 plans/build_research_data.py RUT TIT      # the same data as JSON, in plans/phase-2-sample/
 
+# Word links for parallel passages, needed only when the passages, UHB or UGNT change (about 10 seconds)
+python3 plans/build_parallel_links.py --macula ..           # folder holding macula-hebrew and macula-greek
+python3 plans/build_parallel_links.py --macula .. --check   # writes nothing
+
 # Parallel passages editor
 cd "parallel passages/editor"
 python3 server.py                                 # http://localhost:8798 (PP_PORT overrides)
@@ -86,6 +90,7 @@ The output is the public Door43 repo [unfoldingWord/en_resources](https://git.do
 - **Translation advice** comes from Greek dictionary comments. It is skipped for meanings found in more than `MAX_VERSES` verses, unless the comment names the verse.
 - **Idioms and places** come from the dictionaries' collocations and coordinates. Hebrew ones are shown only if `Text.has()` or `Text.names()` finds the words in UHB, because some UBS references are wrong or use other forms. Idioms also need a literal meaning that differs from the gloss. `DOUBTFUL` lists map points that contradict UBS's own description.
 - **`guides/textual-reasons.md`** is our shortened wording of `HOTTP/HOTTP-FACTORS-EN.HTML`, kept in `REASONS`.
-- **Matching words in parallel passages** are placed in UHB and UGNT by word number, then checked against the dictionary form. If they do not fit, `Text.marked()` returns `None` and the passage is listed without its text. Do not loosen that check to show more.
-- **MACULA credit:** Hebrew parallel passages use MACULA word ids, credited in the `en_resources` README. Any new content from the MACULA repos needs the credit wording in `plans/MACULA-FINDINGS.md` on the card itself. Do not publish macula-hebrew's `gloss` column, which has SIL's own license.
+- **Matching words in parallel passages** are placed in UHB and UGNT by word number, then checked against the dictionary form. If they do not fit, `Text.marked()` looks the words up in `plans/parallel-word-links.tsv`, which was made with MACULA's word tables. If any word is missing there, it returns `None` and the passage is listed without its text. Do not loosen either check to show more.
+- **After editing `ParallelPassages-MACULA.xml`, or moving to a new UHB or UGNT,** run `build_parallel_links.py` before building cards. Its `--check` option says whether the table is current.
+- **MACULA credit:** the script adds it to each card whose parallel passages use MACULA data, and the `en_resources` README has it too. Any new content from the MACULA repos needs the credit wording in `plans/MACULA-FINDINGS.md` on the card itself. Do not publish macula-hebrew's `gloss` column, which has SIL's own license.
 - **gateway-edit's Markdown converter** loses text when more than about ten tags are nested in one, does not support Markdown tables, and does not sanitize HTML.

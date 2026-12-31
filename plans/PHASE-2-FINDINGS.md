@@ -33,7 +33,7 @@
 **Not checked by translators or checkers.** The Ruth card layout was looked over and approved, but no translator or checker has reviewed the cards, or the choice of which advice to show.
 
 **Limits**
-- Matching words could not be placed reliably in about one parallel passage in ten, so those are listed without their text.
+- Matching words could not be placed reliably in about one parallel passage in 25, so those are listed without their text. It was one in ten before MACULA's word tables were used.
 - Advice is about a meaning, so its example may come from another verse.
 - 331 idiom and 227 place matches were left out because the words could not be confirmed in UHB. Some were probably valid.
 - Seven UBS map points contradict UBS's own description, such as Calneh, so they have no map link. Smaller errors could remain.
