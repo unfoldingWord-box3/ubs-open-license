@@ -134,7 +134,7 @@ def load_articles(refs, render=plain):
                 if paragraphs:
                     sections.append({'type': s.get('Content') or '', 'heading': render(s.find('Heading'), refs).strip(' :') if s.find('Heading') is not None else '',
                                      'paragraphs': paragraphs})
-            yield ({'id': f'{name}:{e.get("Key")}', 'title': ' '.join((e.findtext('Title') or '').split()),
+            yield ({'id': f'{name}:{e.get("Key")}', 'title': ' '.join(''.join(e.find('Title').itertext()).split()),
                     'words': words, 'sections': sections, **LICENSE}, where)
 
 

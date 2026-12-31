@@ -63,7 +63,7 @@ def number_safe(text):
 
 
 def verse_label(v):
-    return f'{NAMES[v[0]]} {v[1]}:{v[2] or "front"}'
+    return f'{NAMES[v[0]]} {v[1]}:{v[2]}' if v[2] else f'{NAMES[v[0]]} {v[1]} title'
 
 
 def reference(code, refs):
@@ -168,13 +168,18 @@ class Writer:
         out = [f'# {verse_label(v)}']
         if x.get('textual'):
             out += ['## Textual notes'] + [b for i in x['textual'] for b in self.textual(d['textual'][i])]
+        else:
+            out += ['## Textual notes', 'There are no textual notes for this verse.'
+                    + (' They cover only the Old Testament.' if NUM[v[0]] > 39 else '')]
         if x.get('articles'):
             out += ['## Background articles', '\n'.join(
                 f'- [{esc(d["articles"][a["id"]])}]({up}{self.article_file(a["id"])})'
                 + (f' <span dir="auto">{esc(", ".join(a["words"]))}</span>' if a['words'] else '') for a in x['articles'])]
+        else:
+            out += ['## Background articles', 'There are no background articles for this verse.']
         if x.get('parallels'):
             out += ['## Parallel passages', '\n'.join('- ' + '; '.join(
-                re.sub(r'[1-3A-Z]{3}(?= )', lambda m: NAMES[m[0]], p) for p in d['parallels'][i]['passages'])
+                re.sub(r'[1-3A-Z]{3}(?= )', lambda m: NAMES[m[0]], p).replace(':front', ' title') for p in d['parallels'][i]['passages'])
                 for i in x['parallels'])]
         if x.get('routes'):
             out += ['## Bible routes', '\n'.join(self.route_link(d['routes'][i], up) for i in x['routes'])]
@@ -187,7 +192,8 @@ class Writer:
 
     @staticmethod
     def route_title(r):
-        return re.sub(r'^\d+\w?\. ', '', r['title'])
+        # the map title of route 170 is only its number
+        return next(t for t in (re.sub(r'^\d+\w?\. ?', '', x) for x in (r['title'], r['id'])) if t)
 
     def chapter(self, d, book, c, verses):
         where = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -198,7 +204,7 @@ class Writer:
         for kind, items in d['chapters'].get(str(c), {}).items():
             for i in items:
                 where[kind][i].insert(0, 'whole chapter')
-        go = lambda l: ', '.join(x if x == 'whole chapter' else f'[{c}:{x}]({x}.md)' for x in l)
+        go = lambda l: ', '.join(x if x == 'whole chapter' else f'[{c} title](front.md)' if x == 'front' else f'[{c}:{x}]({x}.md)' for x in l)
         up, out = '../../', [f'# {NAMES[book]} {c}']
         if where['textual']:
             out += ['## Textual notes', '\n'.join(f'- {go(l)}: {self.heading(d["textual"][i])}' for i, l in where['textual'].items())]
