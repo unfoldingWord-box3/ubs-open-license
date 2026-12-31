@@ -245,7 +245,7 @@ The Greek dictionary does not apply to an Old Testament verse.
 ### Matching problems
 - **Accents and vowels can be encoded differently.** A plain search for λιμός can miss the entry. Normalize text to Unicode NFC first.
 - **Hebrew needs more care.** About 18,000 of 239,734 index links do not match a dictionary lemma exactly. Nearly all match once the order of vowel marks is ignored.
-- **Verse numbers differ.** Routes use English numbering and parallel passages use Hebrew (README). The Hebrew dictionary also follows Hebrew numbering: it has Joel 4 but no Malachi 4.
+- **Verse numbers differ.** Routes use English numbering. The other datasets use Hebrew numbering in the Old Testament: the Hebrew dictionary has Joel 4 but no Malachi 4. To convert references to UHB and UGNT, see [VERSIFICATION.md](VERSIFICATION.md).
 
 ### Not in the repo
 - Any Bible text, chapter or book introductions, or a word index for the Greek New Testament
