@@ -4,16 +4,17 @@
   python3 plans/build_research_cards.py RUT --out /path/to/en_resources --image-cache /some/dir
 
 Output, inside --out (existing files with these names are replaced, nothing is deleted)
-  rut/1/22.md          one card for every verse in unfoldingWord numbering, even if it has no data
+  rut/1/22.md          one card for each verse with data, in unfoldingWord numbering
   rut/1/chapter.md     what the chapter's verses have, each item listed once
   articles/*.md        handbook articles        shared by all cards
   routes/*.md .geojson Bible routes             shared by all cards
   images/*.jpg         at most 640 pixels       shared by all cards
 
 Images missing from --image-cache are downloaded from UBS. Those whose credit names no license are left
-out and listed. Needs macOS (sips) to make the images smaller; otherwise Python 3 only.
+out and listed, as are any that cannot be downloaded. Verses and chapters with nothing to show get no file. Needs macOS (sips) to make the images smaller; otherwise Python 3 only.
 """
-import argparse, collections, os, re, shutil, subprocess, sys, urllib.request
+import argparse, collections, os, re, shutil, subprocess, sys, unicodedata, urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from build_research_data import BOOKS, CODE, NUM, REPO, Refs, build, plain
 
@@ -29,14 +30,27 @@ RATING = {'A': 'very high probability', 'B': 'probable, with some doubt', 'C': '
           'D': 'highly uncertain'}
 VERSIONS = {'RSV': 'Revised Standard Version', 'NEB': 'New English Bible', 'BJ': 'Bible de Jérusalem (French)',
             'LUT': 'Luther Bible (German)', 'TOB': 'Traduction œcuménique de la Bible (French)'}
-LICENSED = re.compile(r'\bCC0|\bCC[ -]BY|public domain|United Bible Societies|\bUBS\b|OpenAI', re.I)
+LICENSED = re.compile(r'\bCC0|\bCC[ -]BY|\bCCA[ -]SA|\bCC Attribution|\bBY-SA\b|public domain|United Bible Societies|\bUBS\b|Open ?AI', re.I)
 FOOTER = ('Research data © [United Bible Societies](https://github.com/ubsicap/ubs-open-license), '
           '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), adapted by unfoldingWord®: '
           'reformatted, with verse numbers converted.')
 
 
 def image_file(i):
-    return re.sub(r'\s+', '', i) + '.jpg'          # one UBS image ID contains a space
+    """A plain file name: a few UBS image IDs contain a space or an accent."""
+    return re.sub(r'\s+', '', unicodedata.normalize('NFKD', i).encode('ascii', 'ignore').decode()) + '.jpg'
+
+
+def download(url):
+    """Some originals are too large for the server, and some are named .JPG where the UBS file says .jpg."""
+    tries = [url, url.replace('/0x0/', '/1000x1000/'), re.sub(r'\.jpg$', '.JPG', url)]
+    for n, u in enumerate(tries):
+        try:
+            with urllib.request.urlopen(urllib.parse.quote(u, safe=':/'), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError:
+            if n == len(tries) - 1:
+                raise
 
 
 def esc(text):
@@ -98,8 +112,14 @@ class Writer:
             if target in self.articles:
                 return f'[{label}]({up}{self.article_file(target)})'
             b, *cv = target.split(' ')
-            return f'[{label}]({up}{b.lower()}/{cv[0]}/{cv[1]}.md)' if b in self.data else label
+            shown = b in self.data and self.has_card(self.data[b], ':'.join(cv))
+            return f'[{label}]({up}{b.lower()}/{cv[0]}/{cv[1]}.md)' if shown else label
         return re.sub(r'⟦([^|⟧]+)\|([^⟧]*)⟧', swap, text)
+
+    def has_card(self, d, cv):
+        x = d['verses'].get(cv, {})
+        return any(x.get(k) for k in ('textual', 'articles', 'parallels', 'routes')) or any(
+            i in self.images for i in x.get('images', []))
 
     @staticmethod
     def article_file(i):
@@ -139,7 +159,11 @@ class Writer:
         return out + ['\n'.join(rows)]
 
     def card(self, d, v):
-        x, up = d['verses'].get(f'{v[1]}:{v[2] or "front"}', {}), '../../'
+        cv = f'{v[1]}:{v[2] or "front"}'
+        if not self.has_card(d, cv):
+            self.count['verses without data'] += 1
+            return
+        x, up = d['verses'][cv], '../../'
         images = [d['images'][i] for i in x.get('images', []) if i in self.images]
         out = [f'# {verse_label(v)}']
         if x.get('textual'):
@@ -156,10 +180,7 @@ class Writer:
             out += ['## Bible routes', '\n'.join(self.route_link(d['routes'][i], up) for i in x['routes'])]
         if images:
             out += ['## Images'] + [self.image(i, up) for i in images]
-        empty = len(out) == 1
-        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md',
-                  out + (['There is no research data for this verse.'] if empty else ['---', FOOTER]), 'verse cards')
-        self.count['verse cards without data'] += empty
+        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', FOOTER], 'verse cards')
 
     def route_link(self, r, up):
         return f'- [{esc(self.route_title(r))}]({up}{self.route_file(r["id"])}.md)'
@@ -191,8 +212,8 @@ class Writer:
         images = [(i, l) for i, l in where['images'].items() if i in self.images]
         if images:
             out += ['## Images'] + [f'{self.image(d["images"][i], up)}\n\nVerses: {go(l)}' for i, l in images]
-        self.save(f'{book.lower()}/{c}/chapter.md',
-                  out + (['There is no research data for this chapter.'] if len(out) == 1 else ['---', FOOTER]), 'chapter files')
+        if len(out) > 1:
+            self.save(f'{book.lower()}/{c}/chapter.md', out + ['---', FOOTER], 'chapter files')
 
     def article(self, a):
         words = '\n'.join(f'- {w["language"]}: <span dir="auto">{esc(w["lemma"])}</span>'
@@ -222,20 +243,29 @@ class Writer:
 
 
 def fetch_images(wanted, cache, out):
+    """Download and shrink the images -> {image id: error} for those that failed."""
     os.makedirs(cache, exist_ok=True)
     os.makedirs(os.path.join(out, 'images'), exist_ok=True)
-    for x in wanted.values():
-        src = os.path.join(cache, x['id'] + '.jpg')
-        if not os.path.exists(src):
-            with urllib.request.urlopen(x['url'].replace(' ', '%20'), timeout=60) as r:
-                body = r.read()
-            with open(src + '.part', 'wb') as f:
-                f.write(body)
-            os.replace(src + '.part', src)
-        size = subprocess.run(['sips', '-g', 'pixelWidth', '-g', 'pixelHeight', src], capture_output=True, text=True, check=True).stdout
-        big = max(int(n) for n in re.findall(r'pixel\w+: (\d+)', size))
-        subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '70', '-Z', str(min(big, 640)), src,
-                        '--out', os.path.join(out, 'images', image_file(x['id']))], capture_output=True, check=True)
+
+    def one(x):
+        src, dest = os.path.join(cache, x['id'] + '.jpg'), os.path.join(out, 'images', image_file(x['id']))
+        try:
+            if not os.path.exists(src):
+                body = download(x['url'])
+                with open(src + '.part', 'wb') as f:
+                    f.write(body)
+                os.replace(src + '.part', src)
+            if os.path.exists(dest) and os.path.getmtime(dest) >= os.path.getmtime(src):
+                return None
+            size = subprocess.run(['sips', '-g', 'pixelWidth', '-g', 'pixelHeight', src], capture_output=True, text=True, check=True).stdout
+            big = max(int(n) for n in re.findall(r'pixel\w+: (\d+)', size))
+            subprocess.run(['sips', '-s', 'format', 'jpeg', '-s', 'formatOptions', '70', '-Z', str(min(big, 640)), src,
+                            '--out', dest], capture_output=True, check=True)
+            return None if os.path.exists(dest) else 'could not be converted'
+        except (OSError, ValueError, subprocess.CalledProcessError) as e:
+            return f'{type(e).__name__}: {e}'
+    with ThreadPoolExecutor(6) as pool:
+        return {i: e for i, e in zip(wanted, pool.map(one, wanted.values())) if e}
 
 
 def main():
@@ -250,6 +280,8 @@ def main():
     data, articles = build(args.books, markdown)
     every = {i: x for d in data.values() for i, x in d['images'].items()}
     images = {i: x for i, x in every.items() if LICENSED.search(x['credit'])}
+    failed = fetch_images(images, args.image_cache, args.out)
+    images = {i: x for i, x in images.items() if i not in failed}
     w = Writer(args.out, data, articles, images)
     refs = Refs()
     for b, d in data.items():
@@ -263,11 +295,10 @@ def main():
             w.route(r)
     for a in articles.values():
         w.article(a)
-    fetch_images(images, args.image_cache, args.out)
     print(', '.join(f'{n} {k}' for k, n in w.count.items()) + f', {len(images)} images')
     for i, x in every.items():
         if i not in images:
-            print(f'Left out, no license named: {i} ({x["credit"] or "no credit"})')
+            print(f'Left out: {i} ({"download failed, " + failed[i] if i in failed else "license: " + (x["credit"] or "no credit")})')
 
 
 if __name__ == '__main__':
