@@ -58,6 +58,7 @@ def download(url):
 
 
 TEXTS = os.path.expanduser('~/translationCore/resources/')
+LINKS = path('plans', 'parallel-word-links.tsv')     # from build_parallel_links.py
 MAX_VERSES = 100    # a meaning used in more verses than this is too common to repeat on every card
 EXCERPT = 350       # characters of advice on a card
 SHOW = 5            # sets with more passages than this are listed without their text
@@ -67,6 +68,10 @@ TRANSLIT = dict(zip('αβγδεζηθικλμνξοπρσςτυφχψω', 'a b g
 
 TEXT_CREDIT = (' Hebrew and Greek Bible text in parallel passages: unfoldingWord® Hebrew Bible and unfoldingWord® Greek New '
                'Testament, CC BY-SA 4.0.')
+
+MACULA_CREDIT = (' Matching words found with the MACULA {0} Linguistic Datasets, available at '
+                 '[github.com/Clear-Bible/macula-{1}](https://github.com/Clear-Bible/macula-{1}/), © 2022-2024 Biblica, Inc, '
+                 '[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).')
 
 # Short wording for the 15 factors in HOTTP/HOTTP-FACTORS-EN.HTML, which explain why a reading was set aside
 REASONS = {
@@ -208,6 +213,12 @@ class Text:
         newest = lambda p: max(glob.glob(TEXTS + p), key=lambda d: [int(n) for n in re.findall(r'\d+', os.path.basename(d))])
         self.dirs = {False: newest('hbo/bibles/uhb/v*'), True: newest('el-x-koine/bibles/ugnt/v*')}
         self.cache, self.lemma, self.index = {}, collections.defaultdict(set), {}
+        self.links = {}                                      # code -> (verse, word number), where counting is unreliable
+        if os.path.exists(LINKS):
+            with open(LINKS, encoding='utf-8') as f:
+                for code, v, n in (l.rstrip('\n').split('\t') for l in f if l[0] != '#' and not l.startswith('code')):
+                    b, c, v = re.match(r'(\w+) (\d+):(\w+)', v).groups()
+                    self.links[code] = ((b, int(c), 0 if v == 'front' else int(v)), int(n))
         with open(path('dictionaries', 'greek', 'JSON', 'UBSGreekNTDic-v1.1-en.JSON'), encoding='utf-8-sig') as f:
             for e in json.load(f):
                 for m in (m for b in e['BaseForms'] for m in b['LEXMeanings']):
@@ -281,31 +292,46 @@ class Text:
         return int(code[9:12]), self.index[b].get(code[:12], set())
 
     def marked(self, verses, full, refs):
-        """The verses with matching words in bold, or None if the word numbers do not fit our text."""
-        codes, good, tested, out = collections.defaultdict(list), 0, 0, []
+        """The verses with matching words in bold, or None if the words cannot be placed in our text."""
+        spots = self.counted(verses, full, refs)
+        if spots is None and all(self.links.get(c, (None,))[0] in verses for c in full):
+            spots = collections.defaultdict(set)
+            for v, n in map(self.links.get, full):
+                spots[v].add(n)
+        return None if spots is None else self.bold(verses, spots)
+
+    def counted(self, verses, full, refs):
+        """{verse: word numbers} by counting words, or None if the numbers do not fit our text."""
+        codes, good, tested, out = collections.defaultdict(list), 0, 0, collections.defaultdict(set)
         for code in full:
             found = refs.code('0' + code[1:9] + '00000' if code[0] == 'o' else code)
             if len(found) != 1 or found[0] not in verses:
                 return None
             codes[found[0]].append(code)
         for v in verses:
-            verse, spots = self.verse(v), set()
-            where = [i for i, (_, lemma) in enumerate(verse) if lemma is not None]
+            words = [bare(lemma) for _, lemma in self.verse(v) if lemma is not None]
             for code in codes[v]:
                 n, forms = self.known(code)
-                if not 1 <= n <= len(where):
+                if not 1 <= n <= len(words):
                     return None
-                spots.add(where[n - 1])
+                out[v].add(n)
                 if forms:
                     tested += 1
-                    fits = lambda i: 0 <= i < len(where) and bare(verse[where[i]][1]) in forms
-                    good += fits(n - 1)
-                    if not fits(n - 1) and any(fits(n - 1 + d) for d in (-2, -1, 1, 2)):
+                    fits = lambda i: 1 <= i <= len(words) and words[i - 1] in forms
+                    good += fits(n)
+                    if not fits(n) and any(fits(n + d) for d in (-2, -1, 1, 2)):
                         return None                         # the numbering looks shifted here
-            text = ''.join(f'<b>{esc(t)}</b>' if i in spots else esc(t) for i, (t, _) in enumerate(verse))
+        return out if tested and good / tested >= .7 else None
+
+    def bold(self, verses, spots):
+        out = []
+        for v in verses:
+            verse, n = self.verse(v), 0
+            text = ''
+            for t, lemma in verse:
+                n += lemma is not None
+                text += f'<b>{esc(t)}</b>' if lemma is not None and n in spots[v] else esc(t)
             out.append(re.sub(r'</b>( |־)<b>', r'\1', ' '.join(text.split())))
-        if not tested or good / tested < .7:
-            return None
         nt = NUM[verses[0][0]] > 39
         if ' '.join(out).count('<b>') > 9:
             # gateway-edit's Markdown converter loses text when more than about ten tags are nested in one,
@@ -441,12 +467,14 @@ class Writer:
                 + (f' <span dir="auto">{esc(", ".join(a["words"]))}</span>' if a['words'] else '') for a in x['articles'])]
         else:
             out += ['## Background articles', 'There are no background articles for this verse.']
+        self.macula = set()                                  # languages whose passages need the MACULA credit
         out += self.translation(v) + self.idiom_rows(v) + self.parallels(x, v) + self.place_rows(v)
         if x.get('routes'):
             out += ['## Bible routes', '\n'.join(self.route_link(d['routes'][i], up) for i in x['routes'])]
         if images:
             out += ['## Images'] + [self.image(i, up) for i in images]
-        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', FOOTER + (TEXT_CREDIT if any('<b>' in b for b in out) else '')], 'verse cards')
+        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', FOOTER + (TEXT_CREDIT if any('<b>' in b for b in out) else '')
+                  + ''.join(MACULA_CREDIT.format(*m) for m in sorted(self.macula, reverse=True))], 'verse cards')
 
     def passages(self, verses, up):
         label = re.sub(r'^\w{3}', lambda m: NAMES[m[0]], compact(verses)).replace(':front', ' title')
@@ -497,6 +525,8 @@ class Writer:
                 text = self.text.marked(verses, full, self.refs) if kind != 'LXX' and full else None
                 self.count['passages highlighted' if text else 'Septuagint passages' if kind == 'LXX' else 'passages without highlighting'] += 1
                 if text:
+                    # Hebrew words are marked with MACULA ids; Greek ones use MACULA only through the links file
+                    self.macula |= {('Hebrew', 'hebrew')} if kind == 'MACULA' else set() if self.text.counted(verses, full, self.refs) else {('Greek', 'greek')}
                     lines.append(f'- {"This passage" if v in verses else self.passages(verses, "../../")}: {text}')
                 elif v not in verses:
                     lines.append(f'- {self.passages(verses, "../../")}')
