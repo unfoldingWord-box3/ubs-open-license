@@ -7,16 +7,19 @@ Output, inside --out (existing files with these names are replaced, nothing is d
   rut/1/22.md          one card for each verse with data, in unfoldingWord numbering
   rut/1/chapter.md     what the chapter's verses have, each item listed once
   articles/*.md        handbook articles        shared by all cards
+  words/*.md           Greek translation advice shared by all cards
   routes/*.md .geojson Bible routes             shared by all cards
   images/*.jpg         at most 640 pixels       shared by all cards
 
 Images missing from --image-cache are downloaded from UBS. Those whose credit names no license are left
-out and listed, as are any that cannot be downloaded. Verses and chapters with nothing to show get no file. Needs macOS (sips) to make the images smaller; otherwise Python 3 only.
+out and listed, as are any that cannot be downloaded. Verses and chapters with nothing to show get no file.
+The Hebrew and Greek Bible text in parallel passages is UHB and UGNT, read from translationCore's resources folder. Needs macOS (sips) to make the images smaller; otherwise Python 3 only.
 """
-import argparse, collections, os, re, shutil, subprocess, sys, unicodedata, urllib.error, urllib.parse, urllib.request
+import argparse, collections, glob, json, os, re, shutil, subprocess, sys, unicodedata, urllib.error, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
-from build_research_data import BOOKS, CODE, NUM, REPO, Refs, build, plain
+from build_research_data import BOOKS, CODE, NUM, REPO, Refs, build, compact, path
 
 NAMES = dict(zip(BOOKS, '''Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings
 |1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalm|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations
@@ -51,6 +54,18 @@ def download(url):
         except urllib.error.HTTPError:
             if n == len(tries) - 1:
                 raise
+
+
+TEXTS = os.path.expanduser('~/translationCore/resources/')
+MAX_VERSES = 100    # a meaning used in more verses than this is too common to repeat on every card
+EXCERPT = 350       # characters of advice on a card
+SHOW = 5            # sets with more passages than this are listed without their text
+ADVICE = re.compile(r'\blanguages?\b|\btranslat|\brender|\bequivalent|\bexpressed\b|\bidiom', re.I)
+TRANSLIT = dict(zip('αβγδεζηθικλμνξοπρσςτυφχψω', 'a b g d e z e th i k l m n x o p r s s t y ph ch ps o'.split()), u='u')
+
+
+TEXT_CREDIT = (' Hebrew and Greek Bible text in parallel passages: unfoldingWord® Hebrew Bible and unfoldingWord® Greek New '
+               'Testament, CC BY-SA 4.0.')
 
 
 def esc(text):
@@ -101,9 +116,143 @@ def markdown(node, refs):
     return '' if re.fullmatch('[—\\s]*', out) else out
 
 
+def bare(text):
+    return re.sub(r'[^\u05d0-\u05ea\u03b1-\u03c9]', '', unicodedata.normalize('NFD', text.lower()).replace('ς', 'σ'))
+
+
+def clean(comment, refs):
+    """Comment markup as Markdown: {S:code} is a reference, {L:word<..>} a word, [b] a meaning letter."""
+    text = re.sub(r'\{L:([^<}]+)(?:<[^}]*>)?\}', r'\1', comment)
+    text = re.sub(r'\{D:([\d.]+)\}', r'domain \1', text)
+    text = re.sub(r'(?<=[\u0370-\u03ff\u1f00-\u1fff])\[[a-z]{1,2}\]', '', text)
+    text = re.sub(r'([\u0370-\u03ff\u1f00-\u1fff]+) \(\1\)', r'\1', text)      # a word followed by itself
+
+    def references(m):
+        """One code, several, or a range 'code-code'."""
+        found = [reference(c, refs) for c in dict.fromkeys(re.findall(r'\d{14}', m[1]))]
+        if '-' in m[1] and len(found) == 2:
+            return ' to '.join(found)
+        return ', '.join(dict.fromkeys(found))
+    out = []
+    for paragraph in text.split('|'):
+        # a paragraph that only points to another dictionary entry is no help here
+        if paragraph.strip() and not re.fullmatch(r'\s*(For|See)\b[^.]*(\bsee\b[^.]*)?\.?\s*', paragraph):
+            out.append(' '.join(re.sub(r'\{S:([\d\s-]+)\}', references, esc(paragraph)).split()))
+    return out
+
+
+def load_advice(refs):
+    """[meaning with a comment that gives translation advice]"""
+    seen, out = collections.Counter(), []
+    with open(path('dictionaries', 'greek', 'JSON', 'UBSGreekNTDic-v1.1-en.JSON'), encoding='utf-8-sig') as f:
+        entries = json.load(f)
+    for e in entries:
+        for m in (m for b in e['BaseForms'] for m in b['LEXMeanings']):
+            verses = list(dict.fromkeys(v for r in m.get('LEXReferences') or [] for v in refs.code(r)))
+            for s in m['LEXSenses']:
+                if s.get('Comments') and verses:
+                    name = ''.join(TRANSLIT.get(c, '') for c in re.sub('(?<=[αεο])υ', 'u', bare(e['Lemma'])))
+                    seen[name] += 1
+                    named = {v for c in re.findall(r'\d{14}', s['Comments']) for v in refs.code(c)}
+                    out.append({'file': f'words/{name}-{seen[name]}.md', 'lemma': e['Lemma'], 'raw': s['Comments'],
+                                'glosses': [re.sub(r' \(see \{L:[^}]*\}\)', '', g) for g in s.get('Glosses') or []], 'definition': ' '.join(clean(s.get('DefinitionShort') or '', refs)),
+                                'comment': clean(s['Comments'], refs), 'verses': verses, 'named': named,
+                                'advice': any(ADVICE.search(p) for p in clean(s['Comments'], refs))})
+    return out
+
+
+class Text:
+    """Words of UHB and UGNT, found by UBS or MACULA word number."""
+    def __init__(self):
+        newest = lambda p: max(glob.glob(TEXTS + p), key=lambda d: [int(n) for n in re.findall(r'\d+', os.path.basename(d))])
+        self.dirs = {False: newest('hbo/bibles/uhb/v*'), True: newest('el-x-koine/bibles/ugnt/v*')}
+        self.cache, self.lemma, self.index = {}, collections.defaultdict(set), {}
+        with open(path('dictionaries', 'greek', 'JSON', 'UBSGreekNTDic-v1.1-en.JSON'), encoding='utf-8-sig') as f:
+            for e in json.load(f):
+                for m in (m for b in e['BaseForms'] for m in b['LEXMeanings']):
+                    for r in m.get('LEXReferences') or []:
+                        self.lemma[r[:14]].add(bare(e['Lemma']))
+
+    def verse(self, v):
+        """[(text, lemma)]; the lemma is None for punctuation, and empty for words such as לָךְ"""
+        file = os.path.join(self.dirs[NUM[v[0]] > 39], v[0].lower(), f'{v[1]}.json')
+        if file not in self.cache:
+            with open(file, encoding='utf-8') as f:
+                self.cache[file] = json.load(f)
+        out = []
+
+        def walk(o):
+            if isinstance(o, list):
+                for x in o:
+                    walk(x)
+            elif isinstance(o, dict):
+                if o.get('type') == 'word':
+                    out.append((o['text'], o.get('lemma') or ''))
+                elif o.get('type') == 'text' and 'tag' not in o:
+                    out.append((o['text'], None))
+                for x in o.values():
+                    if isinstance(x, (list, dict)):
+                        walk(x)
+        walk(self.cache[file].get(str(v[2] or 'front'), {}))
+        return out
+
+    def known(self, code):
+        """(word number, dictionary forms) of a marked word."""
+        if code[0] != 'o':
+            return int(code[-3:]) // 2, self.lemma.get(code, set())
+        b = BOOKS[int(code[1:3]) - 1]
+        if b not in self.index:
+            self.index[b] = collections.defaultdict(set)
+            with open(path('index', 'WLC', 'JSON', f'MARBLELinks-{b}.json'), encoding='utf-8-sig') as f:
+                for x in json.load(f):
+                    self.index[b][x['ID'][:12]] |= {bare(l.split(':')[1]) for l in x['LexicalLinks']}
+        return int(code[9:12]), self.index[b].get(code[:12], set())
+
+    def marked(self, verses, full, refs):
+        """The verses with matching words in bold, or None if the word numbers do not fit our text."""
+        codes, good, tested, out = collections.defaultdict(list), 0, 0, []
+        for code in full:
+            found = refs.code('0' + code[1:9] + '00000' if code[0] == 'o' else code)
+            if len(found) != 1 or found[0] not in verses:
+                return None
+            codes[found[0]].append(code)
+        for v in verses:
+            verse, spots = self.verse(v), set()
+            where = [i for i, (_, lemma) in enumerate(verse) if lemma is not None]
+            for code in codes[v]:
+                n, forms = self.known(code)
+                if not 1 <= n <= len(where):
+                    return None
+                spots.add(where[n - 1])
+                if forms:
+                    tested += 1
+                    fits = lambda i: 0 <= i < len(where) and bare(verse[where[i]][1]) in forms
+                    good += fits(n - 1)
+                    if not fits(n - 1) and any(fits(n - 1 + d) for d in (-2, -1, 1, 2)):
+                        return None                         # the numbering looks shifted here
+            text = ''.join(f'<b>{esc(t)}</b>' if i in spots else esc(t) for i, (t, _) in enumerate(verse))
+            out.append(re.sub(r'</b>( |־)<b>', r'\1', ' '.join(text.split())))
+        if not tested or good / tested < .7:
+            return None
+        nt = NUM[verses[0][0]] > 39
+        if ' '.join(out).count('<b>') > 9:
+            # gateway-edit's Markdown converter loses text when more than about ten tags are nested in one,
+            # so keep long passages in one direction with invisible marks instead of a span
+            return ('' if nt else '\u2067') + ' '.join(out) + ('' if nt else '\u2069')
+        return f'<span lang="{"el-x-koine" if nt else "he"}" dir="{"ltr" if nt else "rtl"}">{" ".join(out)}</span>'
+
+
 class Writer:
-    def __init__(self, out, data, articles, images):
+    def __init__(self, out, data, articles, images, refs):
         self.out, self.data, self.articles, self.images, self.count = out, data, articles, images, collections.Counter()
+        self.refs, self.text, self.words = refs, Text(), {}
+        self.advice = collections.defaultdict(list)          # verse -> comments worth showing on its card
+        for a in load_advice(refs):
+            for v in a['verses']:
+                if v[0] in data and a['advice'] and (len(a['verses']) <= MAX_VERSES or v in a['named']):
+                    self.advice[v].append(a)
+        self.sets = {p.get('Id'): [(refs.hebrew(x.get('Ref')), x.get('Text'), (x.findtext('Full') or '').split()) for x in p]
+                     for p in ET.parse(os.path.join(REPO, 'parallel passages', 'ParallelPassages-MACULA.xml')).getroot()}
 
     def links(self, text, up):
         """⟦target|label⟧ -> a link if this run writes the target, else just the label."""
@@ -111,15 +260,20 @@ class Writer:
             target, label = m[1], m[2]
             if target in self.articles:
                 return f'[{label}]({up}{self.article_file(target)})'
-            b, *cv = target.split(' ')
-            shown = b in self.data and self.has_card(self.data[b], ':'.join(cv))
-            return f'[{label}]({up}{b.lower()}/{cv[0]}/{cv[1]}.md)' if shown else label
+            if ' ' not in target:
+                return label                             # an article outside this run
+            b, c, v = target.split(' ')
+            return self.go((b, int(c), 0 if v == 'front' else int(v)), label, up)
         return re.sub(r'⟦([^|⟧]+)\|([^⟧]*)⟧', swap, text)
 
-    def has_card(self, d, cv):
-        x = d['verses'].get(cv, {})
+    def has_card(self, v):
+        x = self.data[v[0]]['verses'].get(f'{v[1]}:{v[2] or "front"}', {}) if v[0] in self.data else {}
         return any(x.get(k) for k in ('textual', 'articles', 'parallels', 'routes')) or any(
-            i in self.images for i in x.get('images', []))
+            i in self.images for i in x.get('images', [])) or bool(self.advice.get(v))
+
+    def go(self, v, label, up):
+        """A link to a verse's card, or just the label if it has none."""
+        return f'[{label}]({up}{v[0].lower()}/{v[1]}/{v[2] or "front"}.md)' if self.has_card(v) else label
 
     @staticmethod
     def article_file(i):
@@ -160,7 +314,7 @@ class Writer:
 
     def card(self, d, v):
         cv = f'{v[1]}:{v[2] or "front"}'
-        if not self.has_card(d, cv):
+        if not self.has_card(v):
             self.count['verses without data'] += 1
             return
         x, up = d['verses'].get(cv, {}), '../../'
@@ -177,19 +331,90 @@ class Writer:
                 + (f' <span dir="auto">{esc(", ".join(a["words"]))}</span>' if a['words'] else '') for a in x['articles'])]
         else:
             out += ['## Background articles', 'There are no background articles for this verse.']
-        out += self.parallels(d, x, v)
+        out += self.translation(v) + self.parallels(x, v)
         if x.get('routes'):
             out += ['## Bible routes', '\n'.join(self.route_link(d['routes'][i], up) for i in x['routes'])]
         if images:
             out += ['## Images'] + [self.image(i, up) for i in images]
-        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', FOOTER], 'verse cards')
+        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', FOOTER + (TEXT_CREDIT if any('<b>' in b for b in out) else '')], 'verse cards')
 
-    def parallels(self, d, x, v):
-        if not x.get('parallels'):
+    def passages(self, verses, up):
+        label = re.sub(r'^\w{3}', lambda m: NAMES[m[0]], compact(verses)).replace(':front', ' title')
+        return self.go(verses[0], label, up)
+
+    def translation(self, v):
+        # most specific first: advice that names this verse, then the rarest meaning
+        rows, seen = [], {}
+        for a in sorted(self.advice.get(v, []), key=lambda a: (v not in a['named'], len(a['verses']))):
+            if a['raw'] in seen:
+                seen[a['raw']]['also'].append(a['lemma'])
+                self.words[a['file']] = a
+                continue
+            seen[a['raw']] = row = {'a': a, 'also': []}
+            rows.append(row)
+        if not rows:
             return []
-        return ['## Parallel passages', '\n'.join('- ' + '; '.join(
-            re.sub(r'[1-3A-Z]{3}(?= )', lambda m: NAMES[m[0]], p).replace(':front', ' title') for p in d['parallels'][i]['passages'])
-            for i in x['parallels'])]
+        out = []
+        for row in rows:
+            a = row['a']
+            text = ' '.join(a['comment'])
+            shown = lambda t: len(re.sub(r'⟦[^|]*\||⟧', '', t))
+            short = shown(text) <= EXCERPT
+            if not short:
+                cut = ''
+                for sentence in re.split(r'(?<=[.!?’”)]) (?=[A-Z‘“(⟦])', text):
+                    if cut and shown(cut + sentence) > EXCERPT:
+                        break
+                    cut = f'{cut} {sentence}'.strip()
+                text = cut
+            words = ', '.join(dict.fromkeys([a['lemma'], *row['also']]))
+            gloss = ', '.join(a['glosses'][:3])
+            out.append(f'- [{esc(words)}](../../{a["file"]})' + (f' “{esc(gloss)}”' if gloss else '') + f': {self.links(text, "../../")}'
+                       + ('' if short else f' [Read more](../../{a["file"]})'))
+            self.words[a['file']] = a
+            self.count['pieces of advice'] += 1
+        return ['## Translation advice', '\n'.join(out)]
+
+    def parallels(self, x, v):
+        out = []
+        for i in x.get('parallels', []):
+            rows = [r for r in self.sets[i] if r[0]]
+            others = [r for r in rows if v not in r[0]]
+            kinds = {t for _, t, _ in rows}
+            nt, plain = NUM[v[0]] > 39, len(rows) <= SHOW
+            lines = []
+            for verses, kind, full in sorted(rows, key=lambda r: v not in r[0]) if plain else []:
+                text = self.text.marked(verses, full, self.refs) if kind != 'LXX' and full else None
+                self.count['passages highlighted' if text else 'Septuagint passages' if kind == 'LXX' else 'passages without highlighting'] += 1
+                if text:
+                    lines.append(f'- {"This passage" if v in verses else self.passages(verses, "../../")}: {text}')
+                elif v not in verses:
+                    lines.append(f'- {self.passages(verses, "../../")}')
+            names = lambda l: ', '.join(NAMES[r[0][0][0]] + ' ' + compact(r[0]).split(' ', 1)[1].replace(':front', ' title') for r in l)
+            if 'LXX' in kinds:
+                quoted = [r for r in others if (NUM[r[0][0][0]] > 39) != nt] or others
+                out.append(f'### {"Old Testament wording used here" if nt else "Used in the New Testament"}: {names(quoted)}')
+            else:
+                out.append('### Shares wording with ' + (names(others) if plain else f'{len(others)} other passages'))
+            out.append('\n'.join(lines) if plain else ', '.join(self.passages(r[0], '../../') for r in others) + '.')
+            if 'LXX' in kinds:
+                out.append('The match was made with the Septuagint, the ancient Greek translation of the Old Testament, '
+                           'so it may be less close in Hebrew.')
+        if not out:
+            return []
+        note = ['Matching words are in bold.'] if any('<b>' in b for b in out) else []
+        return ['## Parallel passages'] + note + out
+
+    def word_files(self):
+        for file, a in self.words.items():
+            by = collections.defaultdict(list)
+            for v in sorted(a['verses'], key=lambda v: (NUM[v[0]], *v[1:])):
+                by[v[0]].append(v)
+            out = [f'# {a["lemma"]}', f'**{esc(", ".join(a["glosses"]))}**' if a['glosses'] else '',
+                   self.links(a['definition'], '../'), '## Translation advice'] + [number_safe(self.links(p, '../')) for p in a['comment']]
+            out += [f'## Verses with this meaning ({len(a["verses"])})', '\n'.join(
+                f'- {NAMES[b]}: ' + ', '.join(self.go(v, f'{v[1]}:{v[2]}', '../') for v in l) for b, l in by.items())]
+            self.save(file, out + ['---', 'From the *UBS Greek New Testament Dictionary*. ' + FOOTER], 'word files')
 
     def route_link(self, r, up):
         return f'- [{esc(self.route_title(r))}]({up}{self.route_file(r["id"])}.md)'
@@ -208,6 +433,10 @@ class Writer:
         for kind, items in d['chapters'].get(str(c), {}).items():
             for i in items:
                 where[kind][i].insert(0, 'whole chapter')
+        advice = collections.defaultdict(list)
+        for v in verses:
+            for a in self.advice.get(v, []):
+                advice[a['file']].append(v[2])
         go = lambda l: ', '.join(x if x == 'whole chapter' else f'[{c} title](front.md)' if x == 'front' else f'[{c}:{x}]({x}.md)' for x in l)
         up, out = '../../', [f'# {NAMES[book]} {c}']
         if where['textual']:
@@ -215,8 +444,13 @@ class Writer:
         if where['articles']:
             out += ['## Background articles', '\n'.join(
                 f'- [{esc(d["articles"][i])}]({up}{self.article_file(i)}): {go(l)}' for i, l in where['articles'].items())]
+        if advice:
+            out += ['## Translation advice', '\n'.join(
+                f'- [{esc(self.words[f]["lemma"])}](../../{f}) “{esc(", ".join(self.words[f]["glosses"][:3]))}”: {go(l)}'
+                for f, l in advice.items())]
         if where['parallels']:
-            out += ['## Parallel passages', '\n'.join(f'- {go(l)}' for l in where['parallels'].values())]
+            verses_in = sorted({x for l in where['parallels'].values() for x in l}, key=lambda x: 0 if x == 'front' else x)
+            out += ['## Parallel passages', go(verses_in)]
         if where['routes']:
             out += ['## Bible routes', '\n'.join(f'{self.route_link(d["routes"][i], up)}: {go(l)}' for i, l in where['routes'].items())]
         images = [(i, l) for i, l in where['images'].items() if i in self.images]
@@ -292,8 +526,8 @@ def main():
     images = {i: x for i, x in every.items() if LICENSED.search(x['credit'])}
     failed = fetch_images(images, args.image_cache, args.out)
     images = {i: x for i, x in images.items() if i not in failed}
-    w = Writer(args.out, data, articles, images)
     refs = Refs()
+    w = Writer(args.out, data, articles, images, refs)
     for b, d in data.items():
         for (book, c), verses in sorted(refs.verses.items()):
             if book == b:
@@ -305,6 +539,7 @@ def main():
             w.route(r)
     for a in articles.values():
         w.article(a)
+    w.word_files()
     print(', '.join(f'{n} {k}' for k, n in w.count.items()) + f', {len(images)} images')
     for i, x in every.items():
         if i not in images:
