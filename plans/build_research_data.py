@@ -114,7 +114,8 @@ def plain(node, refs):
     return ' '.join(CODE.sub(swap, text).split())
 
 
-def load_articles(refs):
+def load_articles(refs, render=plain):
+    """render turns a heading or paragraph element into text; plain drops italics and article links."""
     for file, name in HANDBOOKS.items():
         for e in ET.parse(path('flora-fauna-realia', 'XML', f'{file}_1.1_en.xml')).getroot():
             words, where = [], collections.defaultdict(list)
@@ -129,9 +130,9 @@ def load_articles(refs):
                             where[v].append(lemma)
             sections = []
             for s in e.iter('Section'):
-                paragraphs = [t for t in (plain(p, refs) for p in s.iter('Paragraph')) if t]
+                paragraphs = [t for t in (render(p, refs) for p in s.iter('Paragraph')) if t]
                 if paragraphs:
-                    sections.append({'type': s.get('Content') or '', 'heading': (s.findtext('Heading') or '').strip(' :'),
+                    sections.append({'type': s.get('Content') or '', 'heading': render(s.find('Heading'), refs).strip(' :') if s.find('Heading') is not None else '',
                                      'paragraphs': paragraphs})
             yield ({'id': f'{name}:{e.get("Key")}', 'title': ' '.join((e.findtext('Title') or '').split()),
                     'words': words, 'sections': sections, **LICENSE}, where)
@@ -185,7 +186,7 @@ def load_routes(refs):
                    list(dict.fromkeys(verses)), chapters)
 
 
-def build(books):
+def build(books, render=plain):
     """{book: data}, {article id: article}"""
     refs = Refs()
     wanted, articles = set(books), {}
@@ -200,7 +201,7 @@ def build(books):
                 data[v[0]]['verses'][cv(v)][kind].append(item['id'])
                 data[v[0]][kind][item['id']] = item
 
-    for article, where in load_articles(refs):
+    for article, where in load_articles(refs, render):
         for v, lemmas in where.items():
             if v[0] in wanted:
                 articles[article['id']] = article
