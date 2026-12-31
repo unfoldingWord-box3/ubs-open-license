@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "book": "tit",
+ "versification": "ufw",
+ "language": "en",
+ "license": "CC BY-SA 4.0",
+ "source": "United Bible Societies, https://github.com/ubsicap/ubs-open-license",
+ "verses": {
+  "1:1": {
+   "images": [
+    "WEB-0706_paul_rembrandt"
+   ]
+  },
+  "1:4": {
+   "parallels": [
+    "2115",
+    "2159"
+   ]
+  },
+  "1:5": {
+   "images": [
+    "WEB-0272_gortys_ruins_crete",
+    "WEB-0570_crete"
+   ]
+  },
+  "1:6": {
+   "images": [
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "1:10": {
+   "images": [
+    "WEB-0134_circumcision_huntingtonlibrary"
+   ]
+  },
+  "1:12": {
+   "articles": [
+    {
+     "id": "Fauna:1.3",
+     "words": [
+      "θηρίον"
+     ]
+    }
+   ]
+  },
+  "2:3": {
+   "articles": [
+    {
+     "id": "Flora:2.12",
+     "words": [
+      "οἶνος"
+     ]
+    },
+    {
+     "id": "Realia:9.1",
+     "words": [
+      "οἶνος"
+     ]
+    }
+   ]
+  }
+ },
+ "chapters": {},
+ "textual": {},
+ "images": {
+  "WEB-0129_children_of_kabul": {
+   "id": "WEB-0129_children_of_kabul",
+   "title": "Child",
+   "description": "A brother and sister in Kabul, Afghanistan",
+   "credit": "© Paulrudd, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0129_children_of_kabul.jpg",
+   "articles": []
+  },
+  "WEB-0134_circumcision_huntingtonlibrary": {
+   "id": "WEB-0134_circumcision_huntingtonlibrary",
+   "title": "Circumcision",
+   "description": "Illumination of the circumcision of Jesus (Book of Hours, France, 1450)",
+   "credit": "Huntington Library, Public domain, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0134_circumcision_huntingtonlibrary.jpg",
+   "articles": []
+  },
+  "WEB-0272_gortys_ruins_crete": {
+   "id": "WEB-0272_gortys_ruins_crete",
+   "title": "Crete",
+   "description": "Ruins of Gortys on the island of Crete",
+   "credit": "Jebulon, CC0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0272_gortys_ruins_crete.jpg",
+   "articles": []
+  },
+  "WEB-0570_crete": {
+   "id": "WEB-0570_crete",
+   "title": "Crete",
+   "description": "Archaeological site of Komos near the ancient harbor of Phaistos, Crete",
+   "credit": "Jebulon, CC0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0570_crete.jpg",
+   "articles": []
+  },
+  "WEB-0706_paul_rembrandt": {
+   "id": "WEB-0706_paul_rembrandt",
+   "title": "Paul",
+   "description": "Depiction of Paul by Rembrandt",
+   "credit": "Rembrandt, Public domain, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0706_paul_rembrandt.jpg",
+   "articles": []
+  }
+ },
+ "parallels": {
+  "2115": {
+   "id": "2115",
+   "passages": [
+    "ROM 1:7",
+    "1CO 1:3",
+    "2CO 1:2",
+    "GAL 1:3",
+    "EPH 1:2",
+    "PHP 1:2",
+    "COL 1:2",
+    "1TH 1:1",
+    "2TH 1:2",
+    "1TI 1:2",
+    "2TI 1:2",
+    "TIT 1:4",
+    "PHM 1:3",
+    "1PE 1:2",
+    "2PE 1:2",
+    "2JN 1:3",
+    "REV 1:4"
+   ],
+   "comparedIn": "Greek"
+  },
+  "2159": {
+   "id": "2159",
+   "passages": [
+    "COL 1:2",
+    "1TH 1:1",
+    "2TI 1:2",
+    "TIT 1:4"
+   ],
+   "comparedIn": "Greek"
+  }
+ },
+ "routes": {},
+ "articles": {
+  "Fauna:1.3": "Wild or dangerous animals",
+  "Flora:2.12": "Vine",
+  "Realia:9.1": "Wine"
+ }
+}

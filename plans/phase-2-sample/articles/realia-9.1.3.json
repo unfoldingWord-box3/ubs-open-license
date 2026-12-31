@@ -1,0 +1,36 @@
+{
+ "id": "Realia:9.1.3",
+ "title": "Vinegar",
+ "words": [
+  {
+   "lemma": "חֹמֶץ",
+   "language": "Hebrew",
+   "transliteration": "chomets"
+  },
+  {
+   "lemma": "ὄξος",
+   "language": "Greek",
+   "transliteration": "oxos"
+  }
+ ],
+ "sections": [
+  {
+   "type": "description",
+   "heading": "Description",
+   "paragraphs": [
+    "Vinegar was wine that had fermented to the point of becoming sour. It is supposed that this drink was produced by making the grape juice ferment artificially, for instance, by adding barley or some bacterial agent.",
+    "———"
+   ]
+  },
+  {
+   "type": "translation",
+   "heading": "Translation",
+   "paragraphs": [
+    "Mixed with water, sour wine or wine vinegar was a popular drink among soldiers and workmen since it was cheaper than wine, and good for quenching thirst. Without water, it would be very strong and intoxicating, and could even cause unconsciousness.",
+    "“Sour wine” is sometimes rendered “bitter wine,” “sour juice,” or simply “sour drink.”"
+   ]
+  }
+ ],
+ "license": "CC BY-SA 4.0",
+ "source": "United Bible Societies, https://github.com/ubsicap/ubs-open-license"
+}

@@ -1,0 +1,1657 @@
+{
+ "format": 1,
+ "book": "rut",
+ "versification": "ufw",
+ "language": "en",
+ "license": "CC BY-SA 4.0",
+ "source": "United Bible Societies, https://github.com/ubsicap/ubs-open-license",
+ "verses": {
+  "1:1": {
+   "images": [
+    "UBS-0045_bethlehem",
+    "WEB-0861_tel_arad_judgment_seat"
+   ],
+   "routes": [
+    "075. Ruth"
+   ]
+  },
+  "1:2": {
+   "images": [
+    "UBS-0045_bethlehem"
+   ]
+  },
+  "1:5": {
+   "images": [
+    "WEB-0049_baby_boy"
+   ]
+  },
+  "1:6": {
+   "articles": [
+    {
+     "id": "Realia:9.4",
+     "words": [
+      "לֶחֶם"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0527_bread_tandir"
+   ]
+  },
+  "1:7": {
+   "articles": [
+    {
+     "id": "Realia:3.13.1",
+     "words": [
+      "דֶּרֶךְ"
+     ]
+    }
+   ],
+   "routes": [
+    "075. Ruth"
+   ]
+  },
+  "1:12": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "1:14": {
+   "textual": [
+    "00965"
+   ]
+  },
+  "1:15": {
+   "textual": [
+    "00966"
+   ]
+  },
+  "1:16": {
+   "images": [
+    "WEB-0894_vow-ruth-naomi"
+   ]
+  },
+  "1:17": {
+   "images": [
+    "WEB-0761_rock_cut_tomb",
+    "WEB-0893_making_of_a_vow",
+    "WEB-0894_vow-ruth-naomi"
+   ]
+  },
+  "1:19": {
+   "images": [
+    "UBS-0045_bethlehem"
+   ],
+   "routes": [
+    "075. Ruth"
+   ]
+  },
+  "1:21": {
+   "textual": [
+    "00967"
+   ]
+  },
+  "1:22": {
+   "articles": [
+    {
+     "id": "Flora:3.1.1",
+     "words": [
+      "שְׂעֹרָה"
+     ]
+    }
+   ],
+   "images": [
+    "UBS-0045_bethlehem",
+    "WEB-0055_barleyhead",
+    "WEB-0056_barley_grain",
+    "WEB-0057_barley_seeds",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:2": {
+   "articles": [
+    {
+     "id": "Flora:3.1",
+     "words": [
+      "שִׁבֹּלֶת"
+     ]
+    }
+   ]
+  },
+  "2:3": {
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:4": {
+   "images": [
+    "UBS-0045_bethlehem",
+    "WEB-0055_barleyhead",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:5": {
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:6": {
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:7": {
+   "articles": [
+    {
+     "id": "Realia:1.1.7",
+     "words": [
+      "עֹמֶר"
+     ]
+    }
+   ],
+   "textual": [
+    "00968",
+    "00969"
+   ],
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:9": {
+   "articles": [
+    {
+     "id": "Realia:5.18",
+     "words": [
+      "כְּלִי"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:10": {
+   "images": [
+    "WEB-0735_prostrate_figures"
+   ]
+  },
+  "2:14": {
+   "articles": [
+    {
+     "id": "Flora:3.1",
+     "words": [
+      "קלה, קָלִי"
+     ]
+    },
+    {
+     "id": "Realia:9.1.3",
+     "words": [
+      "חֹמֶץ"
+     ]
+    },
+    {
+     "id": "Realia:9.4",
+     "words": [
+      "לֶחֶם",
+      "פַּת"
+     ]
+    }
+   ],
+   "textual": [
+    "00970"
+   ],
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0527_bread_tandir",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:15": {
+   "articles": [
+    {
+     "id": "Realia:1.1.7",
+     "words": [
+      "עֹמֶר"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "2:17": {
+   "articles": [
+    {
+     "id": "Flora:3.1.1",
+     "words": [
+      "שְׂעֹרָה"
+     ]
+    },
+    {
+     "id": "Realia:5.18.2",
+     "words": [
+      "אֵיפָה"
+     ]
+    },
+    {
+     "id": "Realia:11.3.1.3",
+     "words": [
+      "אֵיפָה"
+     ]
+    }
+   ],
+   "images": [
+    "PTZ-0135_measures_of_volume",
+    "WEB-0055_barleyhead",
+    "WEB-0056_barley_grain",
+    "WEB-0057_barley_seeds",
+    "WEB-0322_threshing_floor",
+    "WEB-0324_threshing_board",
+    "WEB-0802_threshing_floor",
+    "WEB-0837_sheaves_of_barley",
+    "WEB-0873_threshing_sledge"
+   ]
+  },
+  "2:18": {
+   "textual": [
+    "00971"
+   ]
+  },
+  "2:23": {
+   "articles": [
+    {
+     "id": "Flora:3.1.1",
+     "words": [
+      "שְׂעֹרָה"
+     ]
+    },
+    {
+     "id": "Flora:3.1.4",
+     "words": [
+      "חִטָּה"
+     ]
+    }
+   ],
+   "images": [
+    "BOT-0016_wheat",
+    "BOT-0017_wheat_field",
+    "PTZ-0136_wheat",
+    "PTZ-0137_wheat_drawing",
+    "WEB-0055_barleyhead",
+    "WEB-0056_barley_grain",
+    "WEB-0057_barley_seeds",
+    "WEB-0154_cornfield",
+    "WEB-0837_sheaves_of_barley",
+    "WEB-0904_wheatfield",
+    "WEB-0906_wheat_head",
+    "WEB-0934_sheaf"
+   ]
+  },
+  "3:2": {
+   "articles": [
+    {
+     "id": "Flora:3.1.1",
+     "words": [
+      "שְׂעֹרָה"
+     ]
+    },
+    {
+     "id": "Realia:1.1.8.1",
+     "words": [
+      "גֹּרֶן"
+     ]
+    },
+    {
+     "id": "Realia:1.1.8.3",
+     "words": [
+      "זרה"
+     ]
+    }
+   ],
+   "images": [
+    "BOT-0020_winnowing",
+    "UBS-0006_winnowing_fork",
+    "WEB-0055_barleyhead",
+    "WEB-0056_barley_grain",
+    "WEB-0057_barley_seeds",
+    "WEB-0322_threshing_floor",
+    "WEB-0326_winnowing_shovel",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "3:3": {
+   "articles": [
+    {
+     "id": "Realia:1.1.8.1",
+     "words": [
+      "גֹּרֶן"
+     ]
+    },
+    {
+     "id": "Realia:6.2",
+     "words": [
+      "שִׂמְלָה"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0322_threshing_floor"
+   ]
+  },
+  "3:6": {
+   "articles": [
+    {
+     "id": "Realia:1.1.8.1",
+     "words": [
+      "גֹּרֶן"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0322_threshing_floor"
+   ]
+  },
+  "3:9": {
+   "articles": [
+    {
+     "id": "Realia:6.2.1",
+     "words": [
+      "כָּנָף"
+     ]
+    }
+   ]
+  },
+  "3:11": {
+   "images": [
+    "PTZ-0070_city_gate",
+    "WEB-0136_city_gate",
+    "WEB-0422_city_gate_en"
+   ]
+  },
+  "3:14": {
+   "articles": [
+    {
+     "id": "Realia:1.1.8.1",
+     "words": [
+      "גֹּרֶן"
+     ]
+    }
+   ],
+   "textual": [
+    "00972"
+   ],
+   "images": [
+    "WEB-0322_threshing_floor"
+   ]
+  },
+  "3:15": {
+   "articles": [
+    {
+     "id": "Flora:3.1.1",
+     "words": [
+      "שְׂעֹרָה"
+     ]
+    },
+    {
+     "id": "Realia:6.2",
+     "words": [
+      "מִטְפַּחַת"
+     ]
+    }
+   ],
+   "textual": [
+    "00973"
+   ],
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0056_barley_grain",
+    "WEB-0057_barley_seeds",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "3:17": {
+   "articles": [
+    {
+     "id": "Flora:3.1.1",
+     "words": [
+      "שְׂעֹרָה"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0055_barleyhead",
+    "WEB-0056_barley_grain",
+    "WEB-0057_barley_seeds",
+    "WEB-0837_sheaves_of_barley"
+   ]
+  },
+  "4:1": {
+   "articles": [
+    {
+     "id": "Realia:3.13.3.5",
+     "words": [
+      "שַׁעַר"
+     ]
+    }
+   ],
+   "images": [
+    "PTZ-0070_city_gate",
+    "WEB-0136_city_gate",
+    "WEB-0422_city_gate_en"
+   ]
+  },
+  "4:4": {
+   "textual": [
+    "00974"
+   ]
+  },
+  "4:5": {
+   "textual": [
+    "00975"
+   ]
+  },
+  "4:7": {
+   "articles": [
+    {
+     "id": "Realia:6.13",
+     "words": [
+      "נַעַל, נעל"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0507_sandals",
+    "WEB-0945_sandals"
+   ]
+  },
+  "4:8": {
+   "articles": [
+    {
+     "id": "Realia:6.13",
+     "words": [
+      "נַעַל, נעל"
+     ]
+    }
+   ],
+   "images": [
+    "WEB-0507_sandals",
+    "WEB-0945_sandals"
+   ]
+  },
+  "4:10": {
+   "articles": [
+    {
+     "id": "Realia:3.13.3.5",
+     "words": [
+      "שַׁעַר"
+     ]
+    }
+   ],
+   "images": [
+    "PTZ-0070_city_gate",
+    "WEB-0136_city_gate",
+    "WEB-0422_city_gate_en"
+   ]
+  },
+  "4:11": {
+   "articles": [
+    {
+     "id": "Realia:3.13.3.5",
+     "words": [
+      "שַׁעַר"
+     ]
+    }
+   ],
+   "textual": [
+    "00976"
+   ],
+   "images": [
+    "PTZ-0070_city_gate",
+    "UBS-0045_bethlehem",
+    "WEB-0136_city_gate",
+    "WEB-0422_city_gate_en",
+    "WEB-0742_tomb_of_rachel",
+    "WEB-0743_tomb_of_rachel"
+   ]
+  },
+  "4:12": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:13": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:14": {
+   "textual": [
+    "00977"
+   ]
+  },
+  "4:15": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:16": {
+   "images": [
+    "WEB-0049_baby_boy"
+   ]
+  },
+  "4:17": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:18": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:19": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:20": {
+   "textual": [
+    "00978"
+   ],
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:21": {
+   "textual": [
+    "00979"
+   ],
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  },
+  "4:22": {
+   "images": [
+    "WEB-0049_baby_boy",
+    "WEB-0072_birth",
+    "WEB-0129_children_of_kabul"
+   ]
+  }
+ },
+ "chapters": {
+  "2": {
+   "images": [
+    "WEB-0934_sheaf"
+   ]
+  }
+ },
+ "textual": {
+  "00965": {
+   "id": "00965",
+   "suggestion": "her mother-in-law",
+   "remark": "The variant reading of the Septuagint expands the more concise MT and suggests Orpah's kiss to be her farewell-kiss for her mother-in-law.",
+   "readings": [
+    {
+     "hebrew": "לחמותה",
+     "literal": "to her mother-in-law",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "her mother-in-law"
+      },
+      {
+       "name": "LUT",
+       "text": "ihre Schwiegermutter"
+      }
+     ]
+    },
+    {
+     "hebrew": "[לחמותה ותשב אל עמה] = LXX",
+     "literal": "to her mother-in-law and returned to her people",
+     "rating": "",
+     "factors": [
+      "5"
+     ],
+     "versions": [
+      {
+       "name": "NEB",
+       "text": "*her mother-in-law and returned to her people"
+      },
+      {
+       "name": "BJ",
+       "text": "*sa belle-mère et retourna vers son peuple"
+      }
+     ]
+    }
+   ]
+  },
+  "00966": {
+   "id": "00966",
+   "suggestion": "return",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "שובי",
+     "literal": "return",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "return"
+      },
+      {
+       "name": "NEB",
+       "text": "go back"
+      }
+     ]
+    },
+    {
+     "hebrew": "[שובי גם את]",
+     "literal": "return, you too",
+     "rating": "",
+     "factors": [
+      "5"
+     ],
+     "versions": [
+      {
+       "name": "BJ",
+       "text": "(1e*,2e*,3e éd.) retourne, toi aussi"
+      },
+      {
+       "name": "LUT",
+       "text": "kehre auch du um"
+      }
+     ]
+    }
+   ]
+  },
+  "00967": {
+   "id": "00967",
+   "suggestion": "and the LORD has testified against me",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "ויהוה עָנָה בי",
+     "literal": "and the LORD testified against me",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "NEB",
+       "text": "the LORD has pronounced against me"
+      },
+      {
+       "name": "BJ",
+       "text": "alors que Yahvé a témoigné contre moi"
+      },
+      {
+       "name": "LUT",
+       "text": "da doch der HERR gegen mich gesprochen ... hat"
+      }
+     ]
+    },
+    {
+     "hebrew": "ויהוה ענה בי [= עִנָּה בי / ויהוה עָנָה]",
+     "literal": "and the LORD afflicted me",
+     "rating": "",
+     "factors": [
+      "6",
+      "8"
+     ],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "*when the LORD has afflicted me"
+      }
+     ]
+    }
+   ]
+  },
+  "00968": {
+   "id": "00968",
+   "suggestion": "See Remark",
+   "remark": "<span class=\"hebrew\">ואספתי בעמרים</span> may be interpreted in two ways: 1. <span class=\"hebrew\">בעמרים</span> may refer to the sheaves which she will make: \"... that I may glean in order to gather it into sheaves after the reapers\"; 2. \"... that I may glean, and I will gather up the sheaves\".",
+   "readings": [
+    {
+     "hebrew": "ואספתי בעמרים",
+     "literal": "and I will gather among the sheaves",
+     "rating": "B",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "let me ... and gather among the sheaves"
+      },
+      {
+       "name": "NEB",
+       "text": "she might ... and gather among the swathes"
+      },
+      {
+       "name": "BJ",
+       "text": "(3e éd.) permets-moi ... et de ramasser ce qui tombe des gerbes"
+      },
+      {
+       "name": "LUT",
+       "text": "lasst mich ... und sammeln hinter den Garben"
+      }
+     ]
+    },
+    {
+     "hebrew": "[ואספתי]",
+     "literal": "and I will gather",
+     "rating": "",
+     "factors": [
+      "4",
+      "1"
+     ],
+     "versions": [
+      {
+       "name": "BJ",
+       "text": "*(1e, 2e éd.) permets-moi ... de ramasser"
+      }
+     ]
+    }
+   ]
+  },
+  "00969": {
+   "id": "00969",
+   "suggestion": "See Remark 2",
+   "remark": "1. The four modern translations only partially follow the ancient versions. They are conjectural to the extent that they depart from them in varying details. 2. There are two possible translations: (i) (with a change in the MT phrase division) \"and she came and remained standing from morning until just (lit. this) now; her resting (lit. her sitting) in the hut (has only been) for a moment\"; (ii) \"and she came and remained standing from morning until now; this her resting (lit. her sitting) in the hut (has only been) for a moment\".",
+   "readings": [
+    {
+     "hebrew": "ותבוא ותעמוד מאז הבקר ועד־עתה זה שִׁבְתָּהּ הבית מעְט",
+     "literal": "and she came and remained standing from morning until now; this her sitting (in) the house is just a moment",
+     "rating": "B",
+     "factors": [],
+     "versions": []
+    },
+    {
+     "hebrew": "[ותבוא ותעמוד מאז הבקר ועד־עתה לא שָׁבְתָה מעט]",
+     "literal": "and she came and remained standing from morning until now; she did not rest (even) for a moment",
+     "rating": "",
+     "factors": [
+      "14"
+     ],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "*so she came, and she has continued from early morning until now, without resting even for a moment"
+      },
+      {
+       "name": "NEB",
+       "text": "*she came and has been on her feet with hardly a moment's rest from daybreak till now (?)"
+      },
+      {
+       "name": "BJ",
+       "text": "*elle est donc venue et elle est restée sur ses jambes (en note: \"litt. 'elle n'a pas pris le moindre repos' conj. d'après G [qui ajoute 'dans le champ']) depuis ce matin jusqu'à présent (2e éd.), elle est donc venue et elle est restée; depuis le matin jusqu'à présent elle s'est à peine reposée (3e éd.)"
+      },
+      {
+       "name": "LUT",
+       "text": "und ist gekommen und dageblieben vom Morgen an bis jetzt und hat nur wenig ausgeruht"
+      }
+     ]
+    },
+    {
+     "hebrew": "[מאז הבקר ועד־עתה לא שָׁבְתָה שבת מעט]",
+     "literal": "from morning until now she has not taken (even) a little rest",
+     "rating": "",
+     "factors": [
+      "14"
+     ],
+     "versions": [
+      {
+       "name": "BJ",
+       "text": "*(1e éd.)depuis ce matin jusqu'à présent, elle ne s'est même pas accordé un instant de repos"
+      }
+     ]
+    }
+   ]
+  },
+  "00970": {
+   "id": "00970",
+   "suggestion": "and he passed to her",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "ויצבט־לה",
+     "literal": "and he held out to her",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "and he passed to her"
+      },
+      {
+       "name": "NEB",
+       "text": "and he passed her"
+      },
+      {
+       "name": "LUT",
+       "text": "er aber legte ihr ... vor"
+      }
+     ]
+    },
+    {
+     "hebrew": "[ויצבר־לה]",
+     "literal": "and he heaped up for her",
+     "rating": "",
+     "factors": [
+      "4",
+      "5",
+      "8"
+     ],
+     "versions": [
+      {
+       "name": "BJ",
+       "text": "*et (Booz) lui fit un gros tas (1e éd.), et (Booz) lui fit aussi un tas (2e, 3e éd.)"
+      }
+     ]
+    }
+   ]
+  },
+  "00971": {
+   "id": "00971",
+   "suggestion": "and she saw (i.e. her mother-in-law)",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "וַתֵּרֶא",
+     "literal": "and she saw",
+     "rating": "B",
+     "factors": [],
+     "versions": [
+      {
+       "name": "NEB",
+       "text": "and (her mother-in-law) saw"
+      },
+      {
+       "name": "BJ",
+       "text": "(3e éd.) et (sa belle-mère) vit"
+      },
+      {
+       "name": "LUT",
+       "text": "und (ihre Schwiegermutter) sah"
+      }
+     ]
+    },
+    {
+     "hebrew": "וַתַּרְא",
+     "literal": "and she showed",
+     "rating": "",
+     "factors": [
+      "4",
+      "5"
+     ],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "she showed"
+      },
+      {
+       "name": "BJ",
+       "text": "*(1e, 2e éd.) elle montra"
+      }
+     ]
+    }
+   ]
+  },
+  "00972": {
+   "id": "00972",
+   "suggestion": "and she arose",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "ותקם",
+     "literal": "and she arose",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "but arose"
+      },
+      {
+       "name": "NEB",
+       "text": "but rose"
+      },
+      {
+       "name": "BJ",
+       "text": "(3e éd.) puis elle se leva"
+      },
+      {
+       "name": "LUT",
+       "text": "und sie stand auf"
+      }
+     ]
+    },
+    {
+     "hebrew": "[ויקם]",
+     "literal": "and he arose",
+     "rating": "",
+     "factors": [
+      "14"
+     ],
+     "versions": [
+      {
+       "name": "BJ",
+       "text": "*(1e, 2e éd.) (Booz) se leva"
+      }
+     ]
+    }
+   ]
+  },
+  "00973": {
+   "id": "00973",
+   "suggestion": "and he went / came",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "ויבא",
+     "literal": "and he came",
+     "rating": "C",
+     "factors": [],
+     "versions": [
+      {
+       "name": "LUT",
+       "text": "und er ging"
+      }
+     ]
+    },
+    {
+     "hebrew": "ותבא",
+     "literal": "and she came",
+     "rating": "",
+     "factors": [
+      "4"
+     ],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "and she went"
+      },
+      {
+       "name": "NEB",
+       "text": "*and she went"
+      },
+      {
+       "name": "BJ",
+       "text": "et elle revint (1e*,2e* éd.), puis elle retourna (3e éd.)"
+      }
+     ]
+    }
+   ]
+  },
+  "00974": {
+   "id": "00974",
+   "suggestion": "and if you do not redeem",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "ואם־לא יגאל",
+     "literal": "and if he does not redeem",
+     "rating": "",
+     "factors": [
+      "1",
+      "12"
+     ],
+     "versions": [
+      {
+       "name": "NEB",
+       "text": "but if not, someone must do it (i.e. act as next-of kin) (?)"
+      }
+     ]
+    },
+    {
+     "hebrew": "ואם־לא תגאל",
+     "literal": "and if you do not redeem",
+     "rating": "D",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "but if you will not (i.e. redeem)"
+      },
+      {
+       "name": "BJ",
+       "text": "(1e*, 2e*, 3e éd.) mais si tu ne le veux pas (c.-à-d. racheter)"
+      },
+      {
+       "name": "LUT",
+       "text": "willst du es aber nicht lösen"
+      }
+     ]
+    }
+   ]
+  },
+  "00975": {
+   "id": "00975",
+   "suggestion": "See Remark",
+   "remark": "<span class=\"hebrew\">מאת</span> in this context means \"on behalf of\" and is somewhat parallel to <span class=\"hebrew\">מיד</span>, \"in the name of\". The phrase may be translated as follows: \"and the day you buy the field (i.e. the rights on the field) in the name of Naomi, you will buy (it) also on behalf of Ruth ...\"",
+   "readings": [
+    {
+     "hebrew": "ומאת רות",
+     "literal": "and from Ruth",
+     "rating": "B",
+     "factors": [],
+     "versions": []
+    },
+    {
+     "hebrew": "[גם את רות]",
+     "literal": "Ruth also",
+     "rating": "",
+     "factors": [
+      "1",
+      "4",
+      "8"
+     ],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "*also ... Ruth"
+      },
+      {
+       "name": "NEB",
+       "text": "*also ... Ruth"
+      },
+      {
+       "name": "BJ",
+       "text": "(1e*, 2e, 3e éd.)aussi Ruth"
+      },
+      {
+       "name": "LUT",
+       "text": "auch Ruth"
+      }
+     ]
+    }
+   ]
+  },
+  "00976": {
+   "id": "00976",
+   "suggestion": "and the elders, \"(we are) witnesses\"",
+   "remark": "",
+   "readings": [
+    {
+     "hebrew": "והזקנים עדים",
+     "literal": "and the elders, \"(we are) witnesses\"",
+     "rating": "B",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "and the elders ... (said,) \"we are witnesses"
+      },
+      {
+       "name": "NEB",
+       "text": "the elders ... (said,) we are witnesses"
+      },
+      {
+       "name": "LUT",
+       "text": "samt den Aeltesten ... (sprach:) Wir sind Zeugen"
+      }
+     ]
+    },
+    {
+     "hebrew": "[עדים ויאמרו הזקנים]",
+     "literal": "\"(we are) witnesses\", and the elders said",
+     "rating": "",
+     "factors": [
+      "1",
+      "4"
+     ],
+     "versions": [
+      {
+       "name": "BJ",
+       "text": "(1e*, 2e* ,3e éd.)\"Nous en sommes témoins.\" Et les anciens répondirent"
+      }
+     ]
+    }
+   ]
+  },
+  "00977": {
+   "id": "00977",
+   "suggestion": "he has not left you without",
+   "remark": "<span class=\"hebrew\">גאל</span>, \"redeemer, goel\" refers here to the child mentioned in vs. 13. <span class=\"hebrew\">שמו</span> may refer to the name of the deceased person, or more likely to the name of this new-born child.",
+   "readings": [
+    {
+     "hebrew": "לא השבית לך",
+     "literal": "he has not left you without",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "(who) has not left you ... without"
+      },
+      {
+       "name": "NEB",
+       "text": "he has not left you without"
+      },
+      {
+       "name": "BJ",
+       "text": "(3e éd.) qui ne t'a pas laissé manquer"
+      },
+      {
+       "name": "LUT",
+       "text": "der dir ... nicht versagt hat"
+      }
+     ]
+    },
+    {
+     "hebrew": "[לא השבית למת]",
+     "literal": "he has not left the dead one without",
+     "rating": "",
+     "factors": [
+      "14"
+     ],
+     "versions": [
+      {
+       "name": "BJ",
+       "text": "*(1e, 2e éd.)(qui) a fait ... que ... ne manquât pas au défunt"
+      }
+     ]
+    }
+   ]
+  },
+  "00978": {
+   "id": "00978",
+   "suggestion": "Salmah",
+   "remark": "Salmah (vs. 20), Salmon (vs. 21) and Salma (1 Chron 2.11) are different names for the same person.",
+   "readings": [
+    {
+     "hebrew": "את־שלמה",
+     "literal": "Salmah",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "LUT",
+       "text": "Salma"
+      }
+     ]
+    },
+    {
+     "hebrew": "את־שלמון",
+     "literal": "Salmon",
+     "rating": "",
+     "factors": [
+      "5"
+     ],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "Salmon"
+      },
+      {
+       "name": "NEB",
+       "text": "*Salmon"
+      },
+      {
+       "name": "BJ",
+       "text": "Salmôn"
+      }
+     ]
+    }
+   ]
+  },
+  "00979": {
+   "id": "00979",
+   "suggestion": "and Salmon",
+   "remark": "See preceding case with its Remark.",
+   "readings": [
+    {
+     "hebrew": "ושלמון",
+     "literal": "and Salmon",
+     "rating": "A",
+     "factors": [],
+     "versions": [
+      {
+       "name": "RSV",
+       "text": "Salmon"
+      },
+      {
+       "name": "NEB",
+       "text": "Salmon"
+      },
+      {
+       "name": "BJ",
+       "text": "Salmôn"
+      }
+     ]
+    },
+    {
+     "hebrew": "ושלמה",
+     "literal": "and Salmah",
+     "rating": "",
+     "factors": [
+      "5"
+     ],
+     "versions": [
+      {
+       "name": "LUT",
+       "text": "Salma"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "images": {
+  "BOT-0016_wheat": {
+   "id": "BOT-0016_wheat",
+   "title": "Wheat",
+   "description": "Heads of wheat",
+   "credit": "Elbert Boot (UBS)",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/BOOT/BOT-0016_wheat.jpg",
+   "articles": []
+  },
+  "BOT-0017_wheat_field": {
+   "id": "BOT-0017_wheat_field",
+   "title": "Wheat in field",
+   "description": "Wheat in field",
+   "credit": "Elbert Boot (UBS)",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/BOOT/BOT-0017_wheat_field.jpg",
+   "articles": []
+  },
+  "BOT-0020_winnowing": {
+   "id": "BOT-0020_winnowing",
+   "title": "Winnowing",
+   "description": "Winnowing grain",
+   "credit": "Elbert Boot © United Bible Societies",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/BOOT/BOT-0020_winnowing.jpg",
+   "articles": [
+    "Realia:1.1.8.3"
+   ]
+  },
+  "PTZ-0070_city_gate": {
+   "id": "PTZ-0070_city_gate",
+   "title": "City gate",
+   "description": "Drawing demonstrating the entrance through an ancient city gate complex",
+   "credit": "© United Bible Societies, 2001",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/PRITZ/PTZ-0070_city_gate.jpg",
+   "articles": [
+    "Realia:3.13.3.5"
+   ]
+  },
+  "PTZ-0135_measures_of_volume": {
+   "id": "PTZ-0135_measures_of_volume",
+   "title": "Measure",
+   "description": "Measures of volume",
+   "credit": "© Ray Pritz by United Bible Societies",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/PRITZ/PTZ-0135_measures_of_volume.jpg",
+   "articles": [
+    "Realia:11.3.1"
+   ]
+  },
+  "PTZ-0136_wheat": {
+   "id": "PTZ-0136_wheat",
+   "title": "Wheat",
+   "description": "Green wheat in field",
+   "credit": "Public domain",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/PRITZ/PTZ-0136_wheat.jpg",
+   "articles": []
+  },
+  "PTZ-0137_wheat_drawing": {
+   "id": "PTZ-0137_wheat_drawing",
+   "title": "Wheat",
+   "description": "Botanical drawing of the wheat grass and its parts (Triticum aestivum)",
+   "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen (List of Koehler Images), Public domain, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/PRITZ/PTZ-0137_wheat_drawing.jpg",
+   "articles": []
+  },
+  "UBS-0006_winnowing_fork": {
+   "id": "UBS-0006_winnowing_fork",
+   "title": "Winnowing fork",
+   "description": "A winnowing fork is used in separating grain from chaff",
+   "credit": "© Deutsche Bibelgesellschaft, Stuttgart by United Bible Societies",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/UBS/UBS-0006_winnowing_fork.jpg",
+   "articles": [
+    "Realia:1.1.8.3"
+   ]
+  },
+  "UBS-0045_bethlehem": {
+   "id": "UBS-0045_bethlehem",
+   "title": "Bethlehem",
+   "description": "Bet Sahur, a village near Bethlehem",
+   "credit": "Maurice Harvey © United Bible Societies",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/UBS/UBS-0045_bethlehem.jpg",
+   "articles": []
+  },
+  "WEB-0049_baby_boy": {
+   "id": "WEB-0049_baby_boy",
+   "title": "Baby",
+   "description": "A baby boy shortly after birth",
+   "credit": "© Fretwurst, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0049_baby_boy.jpg",
+   "articles": []
+  },
+  "WEB-0055_barleyhead": {
+   "id": "WEB-0055_barleyhead",
+   "title": "Barley",
+   "description": "A head of the barley plant",
+   "credit": "© T.Voekler, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0055_barleyhead.jpg",
+   "articles": [
+    "Flora:3.1.1"
+   ]
+  },
+  "WEB-0056_barley_grain": {
+   "id": "WEB-0056_barley_grain",
+   "title": "Grain",
+   "description": "The grain of the barley plant",
+   "credit": "© CSIRO, CC BY 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0056_barley_grain.jpg",
+   "articles": []
+  },
+  "WEB-0057_barley_seeds": {
+   "id": "WEB-0057_barley_seeds",
+   "title": "Barley",
+   "description": "Barley seeds",
+   "credit": "© Rasbak, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0057_barley_seeds.jpg",
+   "articles": [
+    "Flora:3.1.1"
+   ]
+  },
+  "WEB-0072_birth": {
+   "id": "WEB-0072_birth",
+   "title": "Birth",
+   "description": "Wall relief of childbirth in Treasure hall, temple of Edfu, Egypt",
+   "credit": "© I, Rémih, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0072_birth.jpg",
+   "articles": []
+  },
+  "WEB-0129_children_of_kabul": {
+   "id": "WEB-0129_children_of_kabul",
+   "title": "Child",
+   "description": "A brother and sister in Kabul, Afghanistan",
+   "credit": "© Paulrudd, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0129_children_of_kabul.jpg",
+   "articles": []
+  },
+  "WEB-0136_city_gate": {
+   "id": "WEB-0136_city_gate",
+   "title": "City gate",
+   "description": "Arad city gate with towers",
+   "credit": "אסף.צ, Public domain, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0136_city_gate.jpg",
+   "articles": []
+  },
+  "WEB-0154_cornfield": {
+   "id": "WEB-0154_cornfield",
+   "title": "Wheat",
+   "description": "Green wheat in field",
+   "credit": "© מצילומי יהודית גרעין-כל, CC BY 2.5, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0154_cornfield.jpg",
+   "articles": []
+  },
+  "WEB-0322_threshing_floor": {
+   "id": "WEB-0322_threshing_floor",
+   "title": "Threshing",
+   "description": "Threshing floor",
+   "credit": "© Klearchos Kapoutsis, CC BY 2.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0322_threshing_floor.jpg",
+   "articles": [
+    "Realia:1.1.8.1"
+   ]
+  },
+  "WEB-0324_threshing_board": {
+   "id": "WEB-0324_threshing_board",
+   "title": "Threshing board",
+   "description": "Bottom of a threshing board",
+   "credit": "© Renyrt, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0324_threshing_board.jpg",
+   "articles": [
+    "Realia:1.1.8.2"
+   ]
+  },
+  "WEB-0326_winnowing_shovel": {
+   "id": "WEB-0326_winnowing_shovel",
+   "title": "Winnowing shovel",
+   "description": "Wooden Spade, possibly used in winnowing (watercolor and graphite on paper, Archie Thompson, 1938)",
+   "credit": "National Gallery of Art, CC0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0326_winnowing_shovel.jpg",
+   "articles": [
+    "Realia:1.1.8.3"
+   ]
+  },
+  "WEB-0422_city_gate_en": {
+   "id": "WEB-0422_city_gate_en",
+   "title": "City gate",
+   "description": "Reconstructed eastern gate towers of Arad",
+   "credit": "© Gilabrand, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0422_city_gate_en.jpg",
+   "articles": []
+  },
+  "WEB-0507_sandals": {
+   "id": "WEB-0507_sandals",
+   "title": "Sandal",
+   "description": "Leather sandals from the northern palace at Masada, 73 CE",
+   "credit": "Gary Todd, Israel Museum, CC0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0507_sandals.jpg",
+   "articles": [
+    "Realia:6.13"
+   ]
+  },
+  "WEB-0527_bread_tandir": {
+   "id": "WEB-0527_bread_tandir",
+   "title": "Bread",
+   "description": "A stack of flat bread (pita)",
+   "credit": "© jeffreyw, CC BY 2.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0527_bread_tandir.jpg",
+   "articles": []
+  },
+  "WEB-0735_prostrate_figures": {
+   "id": "WEB-0735_prostrate_figures",
+   "title": "Prostrate",
+   "description": "Two prostrate figures on a base",
+   "credit": "Walters Art Museum, Public domain, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0735_prostrate_figures.jpg",
+   "articles": []
+  },
+  "WEB-0742_tomb_of_rachel": {
+   "id": "WEB-0742_tomb_of_rachel",
+   "title": "Rachel",
+   "description": "The traditional site of Rachel's tomb (photo taken in the 1930s)",
+   "credit": "Public domain or CC BY-SA 2.5, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0742_tomb_of_rachel.jpg",
+   "articles": []
+  },
+  "WEB-0743_tomb_of_rachel": {
+   "id": "WEB-0743_tomb_of_rachel",
+   "title": "Rachel",
+   "description": "The traditional site of Rachel's tomb near Bethlehem",
+   "credit": "© אירית לוי, CC BY 2.5, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0743_tomb_of_rachel.jpg",
+   "articles": []
+  },
+  "WEB-0761_rock_cut_tomb": {
+   "id": "WEB-0761_rock_cut_tomb",
+   "title": "Tomb",
+   "description": "Rock-cut tombs (Khirbet Jurish, near Tzur Hadassah in Israel)",
+   "credit": "© Davidbena, CC BY-SA 4.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0761_rock_cut_tomb.jpg",
+   "articles": []
+  },
+  "WEB-0802_threshing_floor": {
+   "id": "WEB-0802_threshing_floor",
+   "title": "Threshing",
+   "description": "Threshing floor, Spain",
+   "credit": "© Ziegler175 (Self-photographed), CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0802_threshing_floor.jpg",
+   "articles": []
+  },
+  "WEB-0837_sheaves_of_barley": {
+   "id": "WEB-0837_sheaves_of_barley",
+   "title": "Barley",
+   "description": "Bundles of sheaves of barley",
+   "credit": "© Mark Robinson (originally posted to Flickr as Summer At Last), CC BY 2.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0837_sheaves_of_barley.jpg",
+   "articles": []
+  },
+  "WEB-0861_tel_arad_judgment_seat": {
+   "id": "WEB-0861_tel_arad_judgment_seat",
+   "title": "Judgment seat",
+   "description": "Judgment seat for the judge and benches for elders inside the city gate at Tel Dan, Israel",
+   "credit": "© Mboesch, CC BY-SA 4.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0861_tel_arad_judgment_seat.jpg",
+   "articles": []
+  },
+  "WEB-0873_threshing_sledge": {
+   "id": "WEB-0873_threshing_sledge",
+   "title": "Threshing",
+   "description": "Men threshing with sledges over harvested cereal crops (John H. Bishop Vincent, 1884)",
+   "credit": "John H. Bishop Vincent, Public domain, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0873_threshing_sledge.jpg",
+   "articles": []
+  },
+  "WEB-0893_making_of_a_vow": {
+   "id": "WEB-0893_making_of_a_vow",
+   "title": "Vow",
+   "description": "Gestures often accompany the making of a vow",
+   "credit": "Public domain, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0893_making_of_a_vow.jpg",
+   "articles": []
+  },
+  "WEB-0894_vow-ruth-naomi": {
+   "id": "WEB-0894_vow-ruth-naomi",
+   "title": "Oath",
+   "description": "Ruth swears her allegiance to Naomi (painting by Jan Victors)",
+   "credit": "Jan Victors, Public domain, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0894_vow-ruth-naomi.jpg",
+   "articles": []
+  },
+  "WEB-0904_wheatfield": {
+   "id": "WEB-0904_wheatfield",
+   "title": "Wheat",
+   "description": "Ripe wheat in the field",
+   "credit": "© Bluemoose, CC BY-SA 3.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0904_wheatfield.jpg",
+   "articles": [
+    "Flora:3.1.4"
+   ]
+  },
+  "WEB-0906_wheat_head": {
+   "id": "WEB-0906_wheat_head",
+   "title": "Wheat",
+   "description": "Wheat head",
+   "credit": "© Magnus Hagdorn, CC BY-SA 2.0, via Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0906_wheat_head.jpg",
+   "articles": [
+    "Flora:3.1.4"
+   ]
+  },
+  "WEB-0934_sheaf": {
+   "id": "WEB-0934_sheaf",
+   "title": "Sheaf",
+   "description": "Sheaves of grain from the harvest",
+   "credit": "Jakub Hałun © Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0934_sheaf.jpg",
+   "articles": [
+    "Realia:1.1.7"
+   ]
+  },
+  "WEB-0945_sandals": {
+   "id": "WEB-0945_sandals",
+   "title": "Sandal",
+   "description": "Sandals with ties",
+   "credit": "© Kritzolina Wikimedia Commons",
+   "aiGenerated": false,
+   "url": "https://d18g7qbkwqqlmo.cloudfront.net/0x0/WEB/WEB-0945_sandals.jpg",
+   "articles": [
+    "Realia:6.13"
+   ]
+  }
+ },
+ "parallels": {},
+ "routes": {
+  "075. Ruth": {
+   "id": "075. Ruth",
+   "title": "75. Ruth",
+   "description": "Elimelech and his family leave Bethlehem during a famine (RUT 1:1). They travel via Jerusalem (called Jebus at that time) and Jericho to cross the River Jordan at Bethabara. After crossing the river, they climb up the mountains and, after crossing another river, the River Arnon, they follow the King’s Highway to reach Moab. It is sad to reflect that the latter part of the journey was the reverse of the Exodus Route in Transjordan (see Map 47. Transjordan). Naomi plans to return to Bethlehem (RUT 1:7). She and Ruth follow the same route back and arrive in Bethlehem (RUT 1:19). The remainder of the events described in the Book of Ruth took place in Bethlehem.",
+   "geojson": "GeoJsonRoutes/075. Ruth.geojson",
+   "fromEvent": false
+  }
+ },
+ "articles": {
+  "Flora:3.1": "Grain",
+  "Flora:3.1.1": "Barley",
+  "Flora:3.1.4": "Wheat",
+  "Realia:1.1.7": "Sheaf",
+  "Realia:1.1.8.1": "Threshing floor",
+  "Realia:1.1.8.3": "Winnowing fork",
+  "Realia:3.13.1": "Street, road, path, way, track",
+  "Realia:3.13.3.5": "City gate",
+  "Realia:5.18": "Containers, vessels",
+  "Realia:5.18.2": "Basket",
+  "Realia:6.2": "Outer garment, cloak, mantle, robe",
+  "Realia:6.2.1": "Hem, corner of a garment",
+  "Realia:6.13": "Sandal, shoe",
+  "Realia:9.1.3": "Vinegar",
+  "Realia:9.4": "Bread",
+  "Realia:11.3.1.3": "Ephah"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "Realia:5.18.2",
+ "title": "Basket",
+ "words": [
+  {
+   "lemma": "אֵיפָה",
+   "language": "Hebrew",
+   "transliteration": "’eyfah"
+  },
+  {
+   "lemma": "דּוּד",
+   "language": "Hebrew",
+   "transliteration": "dud, dudai"
+  },
+  {
+   "lemma": "טֶנֶא",
+   "language": "Hebrew",
+   "transliteration": "tene’"
+  },
+  {
+   "lemma": "כְּלוּב",
+   "language": "Hebrew",
+   "transliteration": "kluv"
+  },
+  {
+   "lemma": "סַל",
+   "language": "Hebrew",
+   "transliteration": "sal, salsiloth"
+  },
+  {
+   "lemma": "תֵּבָה",
+   "language": "Hebrew",
+   "transliteration": "tevah"
+  },
+  {
+   "lemma": "κόφινος",
+   "language": "Greek",
+   "transliteration": "kofinos"
+  },
+  {
+   "lemma": "σαργάνη",
+   "language": "Greek",
+   "transliteration": "sarganē"
+  },
+  {
+   "lemma": "σπυρίς",
+   "language": "Greek",
+   "transliteration": "spuris"
+  }
+ ],
+ "sections": [
+  {
+   "type": "description and usage",
+   "heading": "Description and usage",
+   "paragraphs": [
+    "The basket was a container made of woven material, usually grass or reeds. Baskets could vary widely in size, depending on their intended use. Baskets were used for carrying a great variety of things, including food and produce and even for moving soil from one place to another.",
+    "———"
+   ]
+  },
+  {
+   "type": "translation",
+   "heading": "Translation",
+   "paragraphs": [
+    "The Hebrew word ’eyfah sometimes refers to a volume of measure and sometimes to the basket used to hold that measure. The translator will need to pay special attention to the context.",
+    "In ZEC 5:7 there is reference to something that serves as a lid or cover (kikar in Hebrew) for a basket. This object is said to be made of lead and does not seem to be a normal feature of a basket. Most translations render it “lid made of lead” (GNT) or “lead cover” (CEV, GW).",
+    "The Hebrew word kluv in JER 5:27 seems to refer to a very specialized type of basket, in fact, a cage for holding birds. RSV begins the verse with “Like a basket full of birds,” implying that the birds must be dead. However, instead of the word “basket,” most other translations prefer the word “cage,” which seems to sustain the imagery of the previous verse better. On the other hand, in AMO 8:1 AMO 8:2kluv is no doubt a general term for “receptacle.” The translation should have a general word if possible, one that would be appropriate for showing fruit for sale in the marketplace, carrying it, or storing it. If no kind of basket is suitable, then any container used for such purposes would be acceptable.",
+    "It is impossible to determine precisely the differences in meaning among the three New Testament terms for baskets listed above. In 2CO 11:33, which is the only place where the Greek word sarganē occurs, the basket was evidently rather large, since it was used to let Paul down from an opening in the wall of Damascus. The same basket is referred to in ACT 9:25 with the Greek word spuris.",
+    "Translators often find it difficult to find satisfactory equivalents for the Greek words spuris and kofinos, since in various receptor languages there are highly specific terms for particular kinds of baskets depending upon the type of construction and size. Unfortunately, there is no way of determining from the Greek text precisely the size or type of baskets involved. The translator should be careful not to use a word that indicates a container made of modern materials such as plastic or rubber."
+   ]
+  }
+ ],
+ "license": "CC BY-SA 4.0",
+ "source": "United Bible Societies, https://github.com/ubsicap/ubs-open-license"
+}

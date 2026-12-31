@@ -1,0 +1,73 @@
+{
+ "id": "Flora:3.1.4",
+ "title": "Wheat",
+ "words": [
+  {
+   "lemma": "חִטָּה",
+   "language": "Hebrew",
+   "transliteration": "chittah"
+  },
+  {
+   "lemma": "חִנְטִי?",
+   "language": "Aramaic",
+   "transliteration": "chintan"
+  },
+  {
+   "lemma": "כֻּסֶּמֶת",
+   "language": "Hebrew",
+   "transliteration": "kusemeth"
+  },
+  {
+   "lemma": "πυρός",
+   "language": "Greek",
+   "transliteration": "puros"
+  },
+  {
+   "lemma": "σιτίον",
+   "language": "Greek",
+   "transliteration": "sition"
+  },
+  {
+   "lemma": "σῖτος",
+   "language": "Greek",
+   "transliteration": "sitos"
+  }
+ ],
+ "sections": [
+  {
+   "type": "discussion",
+   "heading": "Discussion",
+   "paragraphs": [
+    "Two kinds of wild wheat have grown in the open deciduous oak woodland in the northern part of the Fertile Crescent for several thousand years: Einkorn Wheat Triticum monococcum and Emmer Wheat Triticum dicoccum. Both came into cultivation together with barley. Just before the time of the Romans, the Naked Bread Wheat or Hard Wheat Triticum durum started replacing the hulled varieties. This then became the favorite type of wheat for bread and macaroni. Spelt is a submember of the Triticum aestivum species. Unfortunately, according to one dictionary, spelt is also used as a local name for emmer wheat.",
+    "In RSV and some other versions, the generic Hebrew word bar has been rendered “wheat” in JER 23:28 AMO 5:11 AMO 8:5 AMO 8:6. This is legitimate, since the grain referred to by bar was probably wheat. However, it might be better to say “grain” in these passages.",
+    "The most important early wheat for the Israelites was emmer, probably the only wheat known in Egypt, and referred to in Hebrew as chittah. However, according to Hepper, the seven-headed wheat of the Egyptian king’s dream (GEN 41:5 GEN 41:6 GEN 41:7) suggests that there may also have been Triticum turgidum (rivet wheat) in the emmer group. The Hebrew word kusemeth probably refers to a type of emmer wheat that the Egyptians called swt. KJV renders kusemeth as “rye” in EXO 9:32 and ISA 28:25 (24), but this is not correct since rye is a European grain that was not known in Israel in Bible times."
+   ]
+  },
+  {
+   "type": "description",
+   "heading": "Description",
+   "paragraphs": [
+    "Wheat is a type of grass like rice and barley, growing to around 75 centimeters (2.5 feet) in height and having a head with many small grains in rows."
+   ]
+  },
+  {
+   "type": "other",
+   "heading": "Special significance",
+   "paragraphs": [
+    "Bread made from wheat was the staple food for the people of ancient Israel, so God punished them by breaking “the staff of bread” (see, for example, EZK 4:16)."
+   ]
+  },
+  {
+   "type": "translation",
+   "heading": "Translation",
+   "paragraphs": [
+    "If wheat is unfamiliar, translators can transliterate from a major language in non-rhetorical contexts (for example, English witi, Portuguese trigo, French ble or froment, Swahili ngano, Arabic kama /alkama). The transliteration may add a generic tag such as “grain.” The New Testament passages are mostly rhetorical, opening the possibility for a metaphorical equivalent.",
+    "EXO 9:32 EXO 9:32: “But the wheat and the spelt were not ruined, for they are late in coming up.” In this verse RSV, NIV, NLT, NJB, and NAB render the Hebrew words chittah as “wheat” and kusemeth as “spelt.” REB has “wheat” and “vetches.” Zohary and Hepper both say that rendering “spelt” as kusemeth is erroneous. Chittah and kusemeth are simply two kinds of wheat. Chittah was the more valued because it was easier to harvest. Kusemeth was still useful since it could grow in drier and less fertile areas.",
+    "In this verse GNB combines chittah and kusemeth as “wheat.” CEV is similar with “wheat crops,” and so is NCV with “wheat crops.” Following the lead of our suggestion for barley and flax in the previous verse (see 3.1.1 Barley), this verse may be rendered “but the crops that ripen later, that is, different kinds of witi, were not spoiled.” A transliteration of the Hebrew word kusemeth is also possible. This word may also be rendered “bush wheat” or “upland wheat” on the analogy of “upland rice.”",
+    "For “flour,” the food product resulting from grinding wheat, see 9.4 Bread."
+   ]
+  }
+ ],
+ "license": "CC BY-SA 4.0",
+ "source": "United Bible Societies, https://github.com/ubsicap/ubs-open-license"
+}
