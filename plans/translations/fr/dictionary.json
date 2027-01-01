@@ -8968,11 +8968,117 @@
    "hosanna"
   ]
  },
+ "hebrew 000015001001000": {
+  "replace": [
+   [
+    "récipient alongé,",
+    "récipient allongé,"
+   ]
+  ]
+ },
+ "hebrew 000055001002000": {
+  "replace": [
+   [
+    "et se flêtrir",
+    "et se flétrir"
+   ],
+   [
+    "changent pas ; ● ",
+    "changent pas ; "
+   ]
+  ]
+ },
+ "hebrew 000147001001000": {
+  "replace": [
+   [
+    "personne prodigant",
+    "personne prodiguant"
+   ]
+  ]
+ },
+ "hebrew 000167001001000": {
+  "Glosses": [
+   "bois d'agar",
+   "bois d'aloès"
+  ]
+ },
+ "hebrew 000186001001000": {
+  "replace": [
+   [
+    " 562 {A:BCE}",
+    " 562 av. J.-C."
+   ]
+  ]
+ },
+ "hebrew 000202001001000": {
+  "replace": [
+   [
+    "avec un maque",
+    "avec un manque"
+   ]
+  ]
+ },
+ "hebrew 000208002001000": {
+  "replace": [
+   [
+    "commestibles,",
+    "comestibles,"
+   ]
+  ]
+ },
+ "hebrew 000256001001000": {
+  "replace": [
+   [
+    "= homme , aussi",
+    "= homme, aussi"
+   ]
+  ]
+ },
+ "hebrew 000309001001000": {
+  "replace": [
+   [
+    "pour drapper",
+    "pour draper"
+   ]
+  ]
+ },
  "hebrew 000372001008000": {
   "replace": [
    [
     "attetivement",
     "attentivement"
+   ]
+  ]
+ },
+ "hebrew 000396001001000": {
+  "replace": [
+   [
+    " tout entier",
+    " tout entiers"
+   ]
+  ]
+ },
+ "hebrew 000396001002000": {
+  "replace": [
+   [
+    " tout entier",
+    " tout entiers"
+   ]
+  ]
+ },
+ "hebrew 000400001001000": {
+  "replace": [
+   [
+    "de août/septembre",
+    "d'août/septembre"
+   ]
+  ]
+ },
+ "hebrew 000565001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
    ]
   ]
  },
@@ -8988,6 +9094,78 @@
    "tisser (un fil) dans (une toile existante)"
   ]
  },
+ "hebrew 000699001001000": {
+  "replace": [
+   [
+    " le controle",
+    " le contrôle"
+   ]
+  ]
+ },
+ "hebrew 000717001001000": {
+  "replace": [
+   [
+    "en puunition,",
+    "en punition,"
+   ]
+  ]
+ },
+ "hebrew 000731001001000": {
+  "replace": [
+   [
+    "= côteaux d'une",
+    "= coteaux d'une"
+   ]
+  ]
+ },
+ "hebrew 000736001001000": {
+  "replace": [
+   [
+    "agréable odeur ; ● ",
+    "agréable odeur ; "
+   ]
+  ]
+ },
+ "hebrew 000742001001000": {
+  "replace": [
+   [
+    "► foundateur",
+    "► fondateur"
+   ]
+  ]
+ },
+ "hebrew 000769002001000": {
+  "replace": [
+   [
+    "accompagné d'une",
+    "accompagné d'un"
+   ]
+  ]
+ },
+ "hebrew 000791002001000": {
+  "replace": [
+   [
+    "seule entitée",
+    "seule entité"
+   ]
+  ]
+ },
+ "hebrew 000824001003000": {
+  "replace": [
+   [
+    "antogonistes",
+    "antagonistes"
+   ]
+  ]
+ },
+ "hebrew 000824001004000": {
+  "replace": [
+   [
+    "antogonistes",
+    "antagonistes"
+   ]
+  ]
+ },
  "hebrew 000824001005000": {
   "replace": [
    [
@@ -8996,11 +9174,127 @@
    ]
   ]
  },
+ "hebrew 000857001001000": {
+  "replace": [
+   [
+    "utilisé dans le ",
+    "utilisé dans la "
+   ]
+  ]
+ },
+ "hebrew 000888002001000": {
+  "replace": [
+   [
+    "= la processus",
+    "= le processus"
+   ]
+  ]
+ },
+ "hebrew 000899001001000": {
+  "replace": [
+   [
+    "de métal das",
+    "de métal dans"
+   ]
+  ]
+ },
  "hebrew 001053001002000": {
   "replace": [
    [
     "lttéralement",
     "littéralement"
+   ]
+  ]
+ },
+ "hebrew 001069001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 001078001001000": {
+  "replace": [
+   [
+    "et rebellion",
+    "et rébellion"
+   ]
+  ]
+ },
+ "hebrew 001122001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 001123001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 001125001002000": {
+  "replace": [
+   [
+    "dans laquelle",
+    "dans lesquelles"
+   ],
+   [
+    "peut être gardé",
+    "peut être gardée"
+   ]
+  ]
+ },
+ "hebrew 001134001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 001202001001000": {
+  "replace": [
+   [
+    "couleur vert ",
+    "couleur verte "
+   ]
+  ]
+ },
+ "hebrew 001252001005000": {
+  "replace": [
+   [
+    "dans une endroit",
+    "dans un endroit"
+   ]
+  ]
+ },
+ "hebrew 001270001001000": {
+  "replace": [
+   [
+    "géographique partculier",
+    "géographique particulier"
+   ]
+  ]
+ },
+ "hebrew 001313001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 001318001002000": {
+  "replace": [
+   [
+    "violemment retiré",
+    "violemment retirée"
    ]
   ]
  },
@@ -9019,12 +9313,44 @@
    ]
   ]
  },
+ "hebrew 001389001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 001415001001000": {
+  "replace": [
+   [
+    "pour le stokage",
+    "pour le stockage"
+   ]
+  ]
+ },
  "hebrew 001486001002000": {
   "Glosses": [
    "attacher à (son) cou > se souvenir toujours"
   ],
   "DefinitionShort": "littéralement : attacher (une qualité) à (son) cou ; d'où : = action par laquelle des humains pensent continuellement à (une qualité)",
   "AIGenerated": true
+ },
+ "hebrew 001523001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 001609001001000": {
+  "replace": [
+   [
+    "jaunâtre ◄ secrétée",
+    "jaunâtre ◄ sécrétée"
+   ]
+  ]
  },
  "hebrew 001625001009000": {
   "Glosses": [
@@ -9036,6 +9362,182 @@
     "sabbat"
    ]
   ]
+ },
+ "hebrew 001677001001000": {
+  "replace": [
+   [
+    "en lesqelles",
+    "en lesquelles"
+   ]
+  ]
+ },
+ "hebrew 001681001001000": {
+  "replace": [
+   [
+    " ≈ sgnifiant",
+    " ≈ signifiant"
+   ]
+  ]
+ },
+ "hebrew 001691001002000": {
+  "Glosses": [
+   "ceci",
+   "cela"
+  ],
+  "DefinitionShort": "= référence à un objet ou à un événement",
+  "AIGenerated": true
+ },
+ "hebrew 001743001001000": {
+  "replace": [
+   [
+    "consistence,",
+    "consistance,"
+   ]
+  ]
+ },
+ "hebrew 001864001001000": {
+  "replace": [
+   [
+    "les ( autres )",
+    "les (autres)"
+   ]
+  ]
+ },
+ "hebrew 001987001003000": {
+  "replace": [
+   [
+    "homme; ◄ filsde",
+    "homme; ◄ fils de"
+   ]
+  ]
+ },
+ "hebrew 001988001004000": {
+  "replace": [
+   [
+    "= homme , aussi",
+    "= homme, aussi"
+   ]
+  ]
+ },
+ "hebrew 002009001001000": {
+  "replace": [
+   [
+    "sept jours (ca.",
+    "sept jours (env."
+   ],
+   [
+    "(env. 876 BCE)",
+    "(env. 876 av. J.-C.)"
+   ]
+  ]
+ },
+ "hebrew 002019001002000": {
+  "replace": [
+   [
+    "inappropriée, défecteuse",
+    "inappropriée, défectueuse"
+   ]
+  ]
+ },
+ "hebrew 002027001001000": {
+  "replace": [
+   [
+    "= processsus",
+    "= processus"
+   ]
+  ]
+ },
+ "hebrew 002027001002000": {
+  "replace": [
+   [
+    "se déteriore",
+    "se détériore"
+   ]
+  ]
+ },
+ "hebrew 002088001001000": {
+  "replace": [
+   [
+    " d'un bâteau",
+    " d'un bateau"
+   ]
+  ]
+ },
+ "hebrew 002099001002000": {
+  "replace": [
+   [
+    "plusieurs choses ●",
+    "plusieurs choses ;"
+   ]
+  ]
+ },
+ "hebrew 002099001003000": {
+  "replace": [
+   [
+    "quelqu’un ; ● ",
+    "quelqu’un ; "
+   ]
+  ]
+ },
+ "hebrew 002099001008000": {
+  "replace": [
+   [
+    "surnaturelle ; ● ",
+    "surnaturelle ; "
+   ]
+  ]
+ },
+ "hebrew 002101001002000": {
+  "replace": [
+   [
+    "surnaturelle ; ● ",
+    "surnaturelle ; "
+   ]
+  ]
+ },
+ "hebrew 002114001001000": {
+  "replace": [
+   [
+    "caractère religieux,",
+    "caractère religieux"
+   ]
+  ]
+ },
+ "hebrew 002114001003000": {
+  "Glosses": [
+   "Fête de la récolte"
+  ],
+  "replace": [
+   [
+    "= action de ",
+    "= désigne la fête des Huttes, fête religieuse célébrée à la fin de "
+   ],
+   [
+    "fin de faire",
+    "fin de l'année,"
+   ],
+   [
+    "l'année, rentrer",
+    "l'année, une"
+   ],
+   [
+    "l'année, une la ",
+    "l'année, une fois "
+   ],
+   [
+    "récolte des champs quand",
+    "toutes"
+   ],
+   [
+    "toutes les plants",
+    "toutes les récoltes"
+   ],
+   [
+    "récoltes sont mûrs",
+    "récoltes rentrées"
+   ]
+  ],
+  "AIGenerated": true
  },
  "hebrew 002114001004000": {
   "Glosses": [
@@ -9066,19 +9568,183 @@
   "DefinitionShort": "littéralement : fête des huttes ; d'où : = fête religieuse célébrée du 15e au 21e jour du 7e mois (Tishri), après la récolte, pendant laquelle les Israélites devaient habiter dans des huttes en souvenir de leur voyage dans le désert",
   "AIGenerated": true
  },
+ "hebrew 002117001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 002118001002000": {
+  "replace": [
+   [
+    "la joie ; ● ",
+    "la joie ; "
+   ]
+  ]
+ },
+ "hebrew 002121001001000": {
+  "replace": [
+   [
+    " la taille ●",
+    " la taille ;"
+   ]
+  ]
+ },
+ "hebrew 002123001002000": {
+  "replace": [
+   [
+    " descandants",
+    " descendants"
+   ]
+  ]
+ },
+ "hebrew 002128001003000": {
+  "replace": [
+   [
+    " de quelq'un",
+    " de quelqu'un"
+   ]
+  ]
+ },
+ "hebrew 002130001003000": {
+  "replace": [
+   [
+    "efficace; ● ",
+    "efficace; "
+   ]
+  ]
+ },
+ "hebrew 002132001001000": {
+  "replace": [
+   [
+    "trouver dans une",
+    "trouver dans un"
+   ],
+   [
+    "bonheur ; ● ",
+    "bonheur ; "
+   ]
+  ]
+ },
+ "hebrew 002132001002000": {
+  "replace": [
+   [
+    "trouver dans une",
+    "trouver dans un"
+   ],
+   [
+    "bonheur ; ● ",
+    "bonheur ; "
+   ]
+  ]
+ },
  "hebrew 002134001001000": {
   "replace": [
    [
-    "débrits",
-    "débris"
+    "= débrits coupants",
+    "= débris coupants"
+   ]
+  ]
+ },
+ "hebrew 002148001002000": {
+  "replace": [
+   [
+    " lune, c-à-d",
+    " lune, c'est-à-dire"
+   ]
+  ]
+ },
+ "hebrew 002151001001000": {
+  "replace": [
+   [
+    "d'autre, et qui est",
+    "d'autre, et qui devra"
+   ],
+   [
+    "qui devra à ",
+    "qui devra finalement "
+   ],
+   [
+    "finalement rendre",
+    "finalement être"
+   ],
+   [
+    "être ultimement",
+    "être rendu"
+   ]
+  ]
+ },
+ "hebrew 002152001001000": {
+  "replace": [
+   [
+    "d'autre, et qui est",
+    "d'autre, et qui devra"
+   ],
+   [
+    "qui devra à ",
+    "qui devra finalement "
+   ],
+   [
+    "finalement rendre",
+    "finalement être"
+   ],
+   [
+    " ultimement\n",
+    " rendu"
    ]
   ]
  },
  "hebrew 002174001001000": {
   "replace": [
    [
-    "terroitoire",
-    "territoire"
+    " terroitoire",
+    " territoire"
+   ]
+  ]
+ },
+ "hebrew 002189001001000": {
+  "replace": [
+   [
+    "d'importante,",
+    "d'important,"
+   ],
+   [
+    "témoin d'une événement",
+    "témoin d'un événement"
+   ]
+  ]
+ },
+ "hebrew 002189001005000": {
+  "replace": [
+   [
+    "= processsus",
+    "= processus"
+   ]
+  ]
+ },
+ "hebrew 002194001002000": {
+  "replace": [
+   [
+    "surnaturelle ; ● ",
+    "surnaturelle ; "
+   ]
+  ]
+ },
+ "hebrew 002196002001000": {
+  "replace": [
+   [
+    "surnaturelle ; ● ",
+    "surnaturelle ; "
+   ]
+  ]
+ },
+ "hebrew 002199001001000": {
+  "replace": [
+   [
+    "surnaturelle ; ● ",
+    "surnaturelle ; "
    ]
   ]
  },
@@ -9095,6 +9761,94 @@
    [
     "littérallement",
     "littéralement"
+   ]
+  ]
+ },
+ "hebrew 002228001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 002231001001000": {
+  "replace": [
+   [
+    " être uilisé",
+    " être utilisé"
+   ]
+  ]
+ },
+ "hebrew 002242001001000": {
+  "replace": [
+   [
+    "et délenchant",
+    "et déclenchant"
+   ]
+  ]
+ },
+ "hebrew 002242001002000": {
+  "replace": [
+   [
+    "► délenchant",
+    "► déclenchant"
+   ]
+  ]
+ },
+ "hebrew 002267001001000": {
+  "replace": [
+   [
+    "compétence ; ● ",
+    "compétence ; "
+   ]
+  ]
+ },
+ "hebrew 002273001001000": {
+  "replace": [
+   [
+    "mais mais aussi",
+    "mais aussi"
+   ]
+  ]
+ },
+ "hebrew 002273001002000": {
+  "replace": [
+   [
+    "la mailleure",
+    "la meilleure"
+   ]
+  ]
+ },
+ "hebrew 002306001001000": {
+  "replace": [
+   [
+    "arbuste buissoneux",
+    "arbuste buissonneux"
+   ]
+  ]
+ },
+ "hebrew 002311001002000": {
+  "replace": [
+   [
+    "auparavant ; ● ",
+    "auparavant ; "
+   ]
+  ]
+ },
+ "hebrew 002311002001000": {
+  "replace": [
+   [
+    " armure ; ● ",
+    " armure ; "
+   ]
+  ]
+ },
+ "hebrew 002311002002000": {
+  "replace": [
+   [
+    "et fort ; ● ",
+    "et fort ; "
    ]
   ]
  },
@@ -9119,12 +9873,251 @@
   "DefinitionShort": "littéralement : ceindre (ses) reins ; d'où : = action par laquelle des humains se préparent à un affrontement",
   "AIGenerated": true
  },
+ "hebrew 002313001005000": {
+  "Glosses": [
+   "reins > corps"
+  ],
+  "DefinitionShort": "littéralement : (les) reins (de quelqu'un) ; d'où : = métonymie désignant le corps humain",
+  "AIGenerated": true
+ },
  "hebrew 002313001006000": {
   "Glosses": [
    "dans l'angoisse"
   ],
   "DefinitionShort": "littéralement : (avoir) la main sur (ses) reins (comme dans les douleurs de l'accouchement) ; d'où : = état dans lequel des humains éprouvent une peur profonde",
   "AIGenerated": true
+ },
+ "hebrew 002314001001000": {
+  "replace": [
+   [
+    "particulier ; ● ",
+    "particulier ; "
+   ]
+  ]
+ },
+ "hebrew 002314001002000": {
+  "replace": [
+   [
+    " partie ; ● ",
+    " partie ; "
+   ]
+  ]
+ },
+ "hebrew 002316001004000": {
+  "replace": [
+   [
+    "endroit donné ; ● ",
+    "endroit donné ; "
+   ]
+  ]
+ },
+ "hebrew 002316001006000": {
+  "replace": [
+   [
+    "particulier ; ● ",
+    "particulier ; "
+   ]
+  ]
+ },
+ "hebrew 002320002001000": {
+  "replace": [
+   [
+    "l'hypocrisie ; ● ",
+    "l'hypocrisie ; "
+   ]
+  ]
+ },
+ "hebrew 002330001001000": {
+  "replace": [
+   [
+    "relativement élévée",
+    "relativement élevée"
+   ]
+  ]
+ },
+ "hebrew 002339001001000": {
+  "replace": [
+   [
+    " élevée ; ● ",
+    " élevée ; "
+   ]
+  ]
+ },
+ "hebrew 002355001002000": {
+  "replace": [
+   [
+    "soi-même ; ● ",
+    "soi-même ; "
+   ]
+  ]
+ },
+ "hebrew 002355001003000": {
+  "replace": [
+   [
+    "indulgent ; ● ",
+    "indulgent ; "
+   ]
+  ]
+ },
+ "hebrew 002371001001000": {
+  "replace": [
+   [
+    "{L:Dishôn<SDBH:דִּישׁוֹן>}; descedant",
+    "{L:Dishôn<SDBH:דִּישׁוֹן>}; descendant"
+   ]
+  ]
+ },
+ "hebrew 002374002001000": {
+  "replace": [
+   [
+    "= zone sitée",
+    "= zone située"
+   ]
+  ]
+ },
+ "hebrew 002388001001000": {
+  "replace": [
+   [
+    "des fruits, ●",
+    "des fruits,"
+   ]
+  ]
+ },
+ "hebrew 002388002001000": {
+  "replace": [
+   [
+    "des épices, ● ",
+    "des épices, "
+   ]
+  ]
+ },
+ "hebrew 002390001001000": {
+  "replace": [
+   [
+    "des épices, ● ",
+    "des épices, "
+   ]
+  ]
+ },
+ "hebrew 002402001004000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 002407001005000": {
+  "replace": [
+   [
+    "pour Dieu ; ● ",
+    "pour Dieu ; "
+   ]
+  ]
+ },
+ "hebrew 002408001001000": {
+  "replace": [
+   [
+    "pour Dieu ; ● ",
+    "pour Dieu ; "
+   ]
+  ]
+ },
+ "hebrew 002409001001000": {
+  "replace": [
+   [
+    "pour Dieu ; ● ",
+    "pour Dieu ; "
+   ]
+  ]
+ },
+ "hebrew 002410001001000": {
+  "replace": [
+   [
+    "pour Dieu ; ● ",
+    "pour Dieu ; "
+   ]
+  ]
+ },
+ "hebrew 002419001001000": {
+  "replace": [
+   [
+    "auparavant ; ● ",
+    "auparavant ; "
+   ]
+  ]
+ },
+ "hebrew 002447001001000": {
+  "replace": [
+   [
+    "littéralement: recouvir",
+    "littéralement: recouvrir"
+   ]
+  ]
+ },
+ "hebrew 002500001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 002530001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 002566001001000": {
+  "replace": [
+   [
+    "totalement consummé",
+    "totalement consumé"
+   ]
+  ]
+ },
+ "hebrew 002574001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 002580001009000": {
+  "replace": [
+   [
+    " qui tiennet",
+    " qui tiennent"
+   ]
+  ]
+ },
+ "hebrew 002593001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 002662001001000": {
+  "replace": [
+   [
+    "cette appelation",
+    "cette appellation"
+   ]
+  ]
+ },
+ "hebrew 002690001001000": {
+  "replace": [
+   [
+    "autrementcomme",
+    "autrement comme"
+   ]
+  ]
  },
  "hebrew 002743001002000": {
   "Glosses": [
@@ -9133,6 +10126,14 @@
   "DefinitionShort": "littéralement : faire que (son) cœur renonce ; d'où : = processus par lequel des humains acceptent qu'une certaine activité ne sert à rien",
   "AIGenerated": true
  },
+ "hebrew 002745001001000": {
+  "replace": [
+   [
+    "{L:Juda<SDBH:יְהוּדָה>} (ca.",
+    "{L:Juda<SDBH:יְהוּדָה>} (env."
+   ]
+  ]
+ },
  "hebrew 002791001079000": {
   "Glosses": [
    "attacher à (sa) main > mettre fidèlement en pratique"
@@ -9140,27 +10141,239 @@
   "DefinitionShort": "littéralement : attacher (les paroles de quelqu'un) à (sa) main ; d'où : = action par laquelle des humains s'engagent à mettre en pratique (les paroles de quelqu'un)",
   "AIGenerated": true
  },
+ "hebrew 002817001001000": {
+  "replace": [
+   [
+    "leurs contûmes,",
+    "leurs coutumes,"
+   ]
+  ]
+ },
  "hebrew 002828001004000": {
   "replace": [
    [
-    "emps",
-    "temps"
+    "guerriers; au emps",
+    "guerriers; au temps"
    ]
   ]
  },
  "hebrew 002830001001000": {
   "replace": [
    [
-    "commandat",
-    "commandant"
+    "puis commandat",
+    "puis commandant"
+   ]
+  ]
+ },
+ "hebrew 002871001002000": {
+  "replace": [
+   [
+    "fonctionaire;",
+    "fonctionnaire;"
+   ]
+  ]
+ },
+ "hebrew 002970001001000": {
+  "replace": [
+   [
+    "hibou tachetée",
+    "hibou tacheté de"
+   ]
+  ]
+ },
+ "hebrew 003057001001000": {
+  "replace": [
+   [
+    "est récueilli",
+    "est recueilli"
+   ]
+  ]
+ },
+ "hebrew 003068001001000": {
+  "replace": [
+   [
+    "l'aggression",
+    "l'agression"
+   ]
+  ]
+ },
+ "hebrew 003178001001000": {
+  "replace": [
+   [
+    "depuis un teps",
+    "depuis un temps"
+   ]
+  ]
+ },
+ "hebrew 003188001010000": {
+  "replace": [
+   [
+    "éthique ; ● ",
+    "éthique ; "
+   ]
+  ]
+ },
+ "hebrew 003190001004000": {
+  "replace": [
+   [
+    "éthique ; ● ",
+    "éthique ; "
+   ]
+  ]
+ },
+ "hebrew 003191001001000": {
+  "replace": [
+   [
+    "éthique ; ● ",
+    "éthique ; "
+   ]
+  ]
+ },
+ "hebrew 003191001002000": {
+  "replace": [
+   [
+    "éthique ; ● ",
+    "éthique ; "
+   ]
+  ]
+ },
+ "hebrew 003195001001000": {
+  "replace": [
+   [
+    "éthique ; ● ",
+    "éthique ; "
+   ]
+  ]
+ },
+ "hebrew 003197001001000": {
+  "replace": [
+   [
+    " en âge ; ● ",
+    " en âge ; "
+   ]
+  ]
+ },
+ "hebrew 003208001004000": {
+  "replace": [
+   [
+    " autres ; ● ",
+    " autres ; "
+   ]
+  ]
+ },
+ "hebrew 003208001005000": {
+  "replace": [
+   [
+    "qualité ; ● ",
+    "qualité ; "
+   ]
+  ]
+ },
+ "hebrew 003208001006000": {
+  "replace": [
+   [
+    "normale ; ● ",
+    "normale ; "
+   ]
+  ]
+ },
+ "hebrew 003208002002000": {
+  "replace": [
+   [
+    "s’affaisse ●",
+    "s’affaisse ;"
+   ]
+  ]
+ },
+ "hebrew 003228001001000": {
+  "replace": [
+   [
+    "richesse ( עֹשֶׁר )",
+    "richesse (עֹשֶׁר)"
+   ]
+  ]
+ },
+ "hebrew 003241001001000": {
+  "replace": [
+   [
+    "d'un {mouton},",
+    "d'un mouton,"
+   ]
+  ]
+ },
+ "hebrew 003266001008000": {
+  "replace": [
+   [
+    "lequel le {cœur}",
+    "lequel le cœur"
+   ],
+   [
+    "ou l'{esprit}",
+    "ou l'esprit"
+   ]
+  ]
+ },
+ "hebrew 003294001001000": {
+  "replace": [
+   [
+    "{L:שִׁקּוּץ<SDBH:שִׁקּוּץ>}, référece",
+    "{L:שִׁקּוּץ<SDBH:שִׁקּוּץ>}, référence"
+   ]
+  ]
+ },
+ "hebrew 003324001001000": {
+  "replace": [
+   [
+    "et fort ; ● ",
+    "et fort ; "
+   ]
+  ]
+ },
+ "hebrew 003375001001000": {
+  "replace": [
+   [
+    "sagesse ; ● ",
+    "sagesse ; "
+   ]
+  ]
+ },
+ "hebrew 003377002001000": {
+  "replace": [
+   [
+    "qu’en Dieu ; ● ",
+    "qu’en Dieu ; "
+   ]
+  ]
+ },
+ "hebrew 003394001001000": {
+  "replace": [
+   [
+    "d’autre ; ● ",
+    "d’autre ; "
+   ]
+  ]
+ },
+ "hebrew 003394001002000": {
+  "replace": [
+   [
+    "attitude ; ● ",
+    "attitude ; "
+   ]
+  ]
+ },
+ "hebrew 003395001001000": {
+  "replace": [
+   [
+    "d’autre ; ● ",
+    "d’autre ; "
    ]
   ]
  },
  "hebrew 003398001009000": {
   "replace": [
    [
-    "intégre",
-    "intègre"
+    " vie intégre",
+    " vie intègre"
    ]
   ]
  },
@@ -9171,12 +10384,278 @@
   "DefinitionShort": "littéralement : attacher (une qualité) sur (son) cœur ; d'où : = action par laquelle des humains pensent continuellement à (une qualité)",
   "AIGenerated": true
  },
+ "hebrew 003513001001000": {
+  "replace": [
+   [
+    "blanche ; ● ",
+    "blanche ; "
+   ]
+  ]
+ },
+ "hebrew 003515002001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 003548001001000": {
+  "replace": [
+   [
+    "enterrement;",
+    "enterrement"
+   ]
+  ]
+ },
+ "hebrew 003566001001000": {
+  "Glosses": [
+   "laper"
+  ]
+ },
+ "hebrew 003588001003000": {
+  "replace": [
+   [
+    "traiter quelq'un",
+    "traiter quelqu'un"
+   ]
+  ]
+ },
+ "hebrew 003596001001000": {
+  "replace": [
+   [
+    " compotement",
+    " comportement"
+   ]
+  ]
+ },
+ "hebrew 003599001001000": {
+  "replace": [
+   [
+    "environnement donné ; ● ",
+    "environnement donné ; "
+   ]
+  ]
+ },
+ "hebrew 003599001002000": {
+  "replace": [
+   [
+    "particulière ●",
+    "particulière ;"
+   ]
+  ]
+ },
+ "hebrew 003623001001000": {
+  "Glosses": [
+   "laper"
+  ]
+ },
+ "hebrew 003660001001000": {
+  "replace": [
+   [
+    " à part ; ● ",
+    " à part ; "
+   ]
+  ]
+ },
+ "hebrew 003701001001000": {
+  "replace": [
+   [
+    "l’appelation",
+    "l’appellation"
+   ]
+  ]
+ },
+ "hebrew 003731001002000": {
+  "replace": [
+   [
+    "siècles {A:BCE}",
+    "siècles av. J.-C."
+   ]
+  ]
+ },
+ "hebrew 003752001001000": {
+  "replace": [
+   [
+    "I<sup>er</sup>)",
+    "Ier)"
+   ]
+  ]
+ },
+ "hebrew 003774001003000": {
+  "Glosses": [
+   "vaciller",
+   "chanceler",
+   "tituber"
+  ]
+ },
+ "hebrew 003824001001000": {
+  "replace": [
+   [
+    " inanimée, ●",
+    " inanimée,"
+   ]
+  ]
+ },
+ "hebrew 003854001001000": {
+  "replace": [
+   [
+    "récipient métalique",
+    "récipient métallique"
+   ]
+  ]
+ },
+ "hebrew 003862001001000": {
+  "replace": [
+   [
+    "un gauffrier",
+    "un gaufrier"
+   ]
+  ]
+ },
+ "hebrew 003862001002000": {
+  "replace": [
+   [
+    "un gauffrier",
+    "un gaufrier"
+   ]
+  ]
+ },
+ "hebrew 003864001001000": {
+  "replace": [
+   [
+    "ou un partie",
+    "ou une partie"
+   ]
+  ]
+ },
+ "hebrew 003935001001000": {
+  "replace": [
+   [
+    "pièce d'etoffe",
+    "pièce d'étoffe"
+   ]
+  ]
+ },
+ "hebrew 003940001001000": {
+  "Glosses": [
+   "matrice",
+   "de Matri"
+  ]
+ },
+ "hebrew 003941001001000": {
+  "replace": [
+   [
+    "divinité; parfoir",
+    "divinité; parfois"
+   ]
+  ]
+ },
+ "hebrew 003949001001000": {
+  "replace": [
+   [
+    "homme ; ◄ region",
+    "homme ; ◄ région"
+   ]
+  ]
+ },
+ "hebrew 004072001001000": {
+  "replace": [
+   [
+    "troupeaux de animaux",
+    "troupeaux d'animaux"
+   ]
+  ]
+ },
+ "hebrew 004160001001000": {
+  "replace": [
+   [
+    "representation",
+    "représentation"
+   ]
+  ]
+ },
+ "hebrew 004165001002000": {
+  "replace": [
+   [
+    " : autoroute",
+    " : grande route"
+   ]
+  ]
+ },
+ "hebrew 004165001004000": {
+  "replace": [
+   [
+    " : autoroute",
+    " : grande route"
+   ]
+  ]
+ },
+ "hebrew 004165001005000": {
+  "replace": [
+   [
+    " : autoroute",
+    " : grande route"
+   ]
+  ]
+ },
+ "hebrew 004216001006000": {
+  "replace": [
+   [
+    " ► consubine",
+    " ► concubine"
+   ]
+  ]
+ },
  "hebrew 004294001002000": {
   "Glosses": [
    "fête des Pains sans levain"
   ],
   "DefinitionShort": "littéralement : fête des pains sans levain ; d'où : = fête religieuse célébrée juste après la Pâque, pendant laquelle il ne fallait manger aucun aliment contenant du levain ; du 15e au 21e jour du 1er mois (Nisan)",
   "AIGenerated": true
+ },
+ "hebrew 004574001004000": {
+  "Glosses": [
+   "rentrer son manteau dans sa ceinture"
+  ]
+ },
+ "hebrew 004607001001000": {
+  "replace": [
+   [
+    " 562 av. J.C",
+    " 562 av. J.-C."
+   ]
+  ]
+ },
+ "hebrew 004658001005000": {
+  "replace": [
+   [
+    "( quelqu'un )",
+    "(quelqu'un)"
+   ]
+  ]
+ },
+ "hebrew 004895002001000": {
+  "replace": [
+   [
+    "qui a reçu un ",
+    "qui a reçu une "
+   ]
+  ]
+ },
+ "hebrew 004962001001000": {
+  "Glosses": [
+   "serviteurs du temple",
+   "employés du temple"
+  ]
+ },
+ "hebrew 005038001010000": {
+  "replace": [
+   [
+    "d'une certains",
+    "d'une certaine"
+   ]
+  ]
  },
  "hebrew 005068001002000": {
   "Glosses": [
@@ -9186,6 +10665,96 @@
   "DefinitionShort": "littéralement : fête des huttes ; d'où : = fête religieuse célébrée du 15e au 21e jour du 7e mois (Tishri), après la récolte, pendant laquelle les Israélites devaient habiter dans des huttes en souvenir de leur voyage dans le désert",
   "AIGenerated": true
  },
+ "hebrew 005141001001000": {
+  "replace": [
+   [
+    " spéficique,",
+    " spécifique,"
+   ]
+  ]
+ },
+ "hebrew 005287001002000": {
+  "replace": [
+   [
+    "être févorable",
+    "être favorable"
+   ]
+  ]
+ },
+ "hebrew 005296003001000": {
+  "replace": [
+   [
+    "habitants de Avva,",
+    "habitants d'Avva,"
+   ]
+  ]
+ },
+ "hebrew 005298002001000": {
+  "Glosses": [
+   "nourrir de son lait",
+   "allaiter"
+  ]
+ },
+ "hebrew 005323001006000": {
+  "Glosses": [
+   "se voûter"
+  ],
+  "replace": [
+   [
+    "= ",
+    "littéralement : devenir courbé ; d'où : = "
+   ],
+   [
+    "action causative",
+    "processus"
+   ],
+   [
+    "par laquelle",
+    "par lequel"
+   ],
+   [
+    "humains amènent",
+    "humains se"
+   ],
+   [
+    "humains se un",
+    "humains se tiennent"
+   ],
+   [
+    "tiennent objet",
+    "tiennent debout"
+   ],
+   [
+    "tiennent debout qui",
+    "tiennent debout ou"
+   ],
+   [
+    "fonctionnait",
+    "marchent"
+   ],
+   [
+    "correctement",
+    "le haut du dos et les épaules penchés en avant, souvent"
+   ],
+   [
+    " fonctionner",
+    " cause"
+   ],
+   [
+    "façon incorrecte",
+    "l'âge"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "hebrew 005329001004000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
  "hebrew 005341001005000": {
   "replace": [
    [
@@ -9194,11 +10763,123 @@
    ]
   ]
  },
+ "hebrew 005376001005000": {
+  "replace": [
+   [
+    "par lesqyelles",
+    "par lesquelles"
+   ]
+  ]
+ },
  "hebrew 005433001001000": {
   "replace": [
    [
-    "méditerranée",
-    "Méditerranée"
+    "méditerranée;",
+    "Méditerranée;"
+   ]
+  ]
+ },
+ "hebrew 005615003001000": {
+  "replace": [
+   [
+    "les yeux ( sur",
+    "les yeux (sur"
+   ]
+  ]
+ },
+ "hebrew 005634001004000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 005643001001000": {
+  "replace": [
+   [
+    "terrestre pouvu",
+    "terrestre pourvu"
+   ]
+  ]
+ },
+ "hebrew 005750001002000": {
+  "replace": [
+   [
+    "ethnique, ◄ descrit",
+    "ethnique, ◄ décrit"
+   ]
+  ]
+ },
+ "hebrew 005774001001000": {
+  "replace": [
+   [
+    " fruits ; ● ",
+    " fruits ; "
+   ]
+  ]
+ },
+ "hebrew 005774002001000": {
+  "replace": [
+   [
+    "personnes/divinités); ● ",
+    "personnes/divinités); "
+   ]
+  ]
+ },
+ "hebrew 005774002003000": {
+  "replace": [
+   [
+    "splendeur ; ● ",
+    "splendeur ; "
+   ]
+  ]
+ },
+ "hebrew 005782001001000": {
+  "replace": [
+   [
+    "un autre ; ● ",
+    "un autre ; "
+   ]
+  ]
+ },
+ "hebrew 005782001002000": {
+  "replace": [
+   [
+    "un autre ; ● ",
+    "un autre ; "
+   ]
+  ]
+ },
+ "hebrew 005782001003000": {
+  "replace": [
+   [
+    "blesser ; ● ",
+    "blesser ; "
+   ]
+  ]
+ },
+ "hebrew 005782001004000": {
+  "replace": [
+   [
+    "objet donné ; ● ",
+    "objet donné ; "
+   ]
+  ]
+ },
+ "hebrew 005792001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 005890001002000": {
+  "replace": [
+   [
+    "{L:Gallim<SDBH:גַּלִּים>}; ► marrié",
+    "{L:Gallim<SDBH:גַּלִּים>}; ► marié"
    ]
   ]
  },
@@ -9210,11 +10891,142 @@
    ]
   ]
  },
+ "hebrew 005928001001000": {
+  "replace": [
+   [
+    " du cramousi",
+    " du cramoisi"
+   ]
+  ]
+ },
  "hebrew 005931001001000": {
   "replace": [
    [
-    "marriés",
-    "mariés"
+    " non marriés",
+    " non mariés"
+   ]
+  ]
+ },
+ "hebrew 005947001001000": {
+  "replace": [
+   [
+    "acouchement ",
+    "accouchement"
+   ]
+  ]
+ },
+ "hebrew 005994001001000": {
+  "replace": [
+   [
+    "ou par laquel",
+    "ou par lequel"
+   ]
+  ]
+ },
+ "hebrew 006022001001000": {
+  "replace": [
+   [
+    "Jean-le-Blanc )",
+    "Jean-le-Blanc)"
+   ]
+  ]
+ },
+ "hebrew 006034001001000": {
+  "replace": [
+   [
+    "l'abondance y",
+    "l'abondance de son"
+   ]
+  ]
+ },
+ "hebrew 006034001002000": {
+  "replace": [
+   [
+    "dans un mur;",
+    "dans un mur, une"
+   ],
+   [
+    "dans un sol;",
+    "dans le sol;"
+   ]
+  ]
+ },
+ "hebrew 006034001012000": {
+  "replace": [
+   [
+    " fréquement ",
+    " fréquemment"
+   ]
+  ]
+ },
+ "hebrew 006044001004000": {
+  "replace": [
+   [
+    "humains performent",
+    "humains accomplissent"
+   ]
+  ]
+ },
+ "hebrew 006081001003000": {
+  "replace": [
+   [
+    "après l'éxil ",
+    "après l'exil"
+   ]
+  ]
+ },
+ "hebrew 006106002001000": {
+  "replace": [
+   [
+    "et corpulante",
+    "et corpulente"
+   ]
+  ]
+ },
+ "hebrew 006135001003000": {
+  "replace": [
+   [
+    " que d'atres",
+    " que d'autres"
+   ]
+  ]
+ },
+ "hebrew 006144001001000": {
+  "replace": [
+   [
+    "fournit un abris ",
+    "fournit un abri"
+   ]
+  ]
+ },
+ "hebrew 006151001006000": {
+  "Glosses": [
+   "établir"
+  ],
+  "DefinitionShort": "littéralement : commander ; d'où : = action causative par laquelle des divinités confient à des humains une certaine tâche ou responsabilité",
+  "AIGenerated": true
+ },
+ "hebrew 006153001001000": {
+  "replace": [
+   [
+    "par la joie ou",
+    "par la joie,"
+   ]
+  ]
+ },
+ "hebrew 006169001001000": {
+  "replace": [
+   [
+    " contruction",
+    " construction"
+   ]
+  ]
+ },
+ "hebrew 006209002003000": {
+  "replace": [
+   [
+    "obtenir un status",
+    "obtenir un statut"
    ]
   ]
  },
@@ -9226,19 +11038,107 @@
   "DefinitionShort": "littéralement : faire pousser une corne ; d'où : = processus causatif par lequel une divinité fait que la descendance de quelqu'un continue",
   "AIGenerated": true
  },
+ "hebrew 006276001001000": {
+  "replace": [
+   [
+    "par lequel une",
+    "par lequel un"
+   ]
+  ]
+ },
  "hebrew 006277001001000": {
   "replace": [
    [
-    "21e and 22e",
-    "21e et 22e"
+    " des 21e and",
+    " des 21e et"
+   ]
+  ]
+ },
+ "hebrew 006285002002000": {
+  "replace": [
+   [
+    "un révêtement",
+    "un revêtement"
+   ]
+  ]
+ },
+ "hebrew 006306001001000": {
+  "replace": [
+   [
+    "nom egyptien",
+    "nom égyptien"
+   ]
+  ]
+ },
+ "hebrew 006312001001000": {
+  "replace": [
+   [
+    "éclosent en tétards",
+    "éclosent en têtards"
+   ]
+  ]
+ },
+ "hebrew 006346001003000": {
+  "replace": [
+   [
+    "complétement",
+    "complètement"
+   ]
+  ]
+ },
+ "hebrew 006360001002000": {
+  "replace": [
+   [
+    "quelqu'un ; ● ",
+    "quelqu'un ; "
+   ]
+  ]
+ },
+ "hebrew 006368001001000": {
+  "replace": [
+   [
+    "d{L:'Éphraïm<SDBH:אֶפְרַיִם>};",
+    "d'{L:Éphraïm<SDBH:אֶפְרַיִם>};"
+   ]
+  ]
+ },
+ "hebrew 006376001005000": {
+  "replace": [
+   [
+    "littéralement ; saint",
+    "littéralement : saint"
+   ]
+  ]
+ },
+ "hebrew 006380001003000": {
+  "replace": [
+   [
+    "littéralement ; saint",
+    "littéralement : saint"
    ]
   ]
  },
  "hebrew 006388001001000": {
   "replace": [
    [
-    "cla",
-    "clan"
+    "assigné au cla",
+    "assigné au clan"
+   ]
+  ]
+ },
+ "hebrew 006396001001000": {
+  "replace": [
+   [
+    " sombre ; ● ",
+    " sombre ; "
+   ]
+  ]
+ },
+ "hebrew 006401001004000": {
+  "replace": [
+   [
+    "du Taberncale",
+    "du Tabernacle"
    ]
   ]
  },
@@ -9248,19 +11148,115 @@
   ],
   "AIGenerated": true
  },
+ "hebrew 006421001001000": {
+  "replace": [
+   [
+    "Mesopotamie,",
+    "Mésopotamie,"
+   ]
+  ]
+ },
+ "hebrew 006422001001000": {
+  "replace": [
+   [
+    "reptiles ; ◄ sous",
+    "reptiles ; ◄ sous-espèce"
+   ],
+   [
+    "espèce varié",
+    "variée"
+   ]
+  ]
+ },
+ "hebrew 006447001001000": {
+  "replace": [
+   [
+    "bâtiment ; ● ",
+    "bâtiment ; "
+   ]
+  ]
+ },
+ "hebrew 006464001001000": {
+  "replace": [
+   [
+    "récoltées et queles",
+    "récoltées et quels"
+   ]
+  ]
+ },
+ "hebrew 006473001003000": {
+  "replace": [
+   [
+    "{L:Lévi<SDBH:לֵוִי>}; ► levite;",
+    "{L:Lévi<SDBH:לֵוִי>}; ► lévite;"
+   ]
+  ]
+ },
+ "hebrew 006473001004000": {
+  "replace": [
+   [
+    " ► un levite",
+    " ► un lévite"
+   ]
+  ]
+ },
+ "hebrew 006474001001000": {
+  "replace": [
+   [
+    " d'Esdraelon",
+    " d'Esdrelon"
+   ]
+  ]
+ },
+ "hebrew 006479001001000": {
+  "replace": [
+   [
+    " fièvre ; ● ",
+    " fièvre ; "
+   ]
+  ]
+ },
+ "hebrew 006479001002000": {
+  "replace": [
+   [
+    "être mangé : ● ",
+    "être mangé : "
+   ]
+  ]
+ },
  "hebrew 006497001001000": {
   "replace": [
    [
-    "éfilées",
-    "effilées"
+    "dents éfilées",
+    "dents effilées"
    ]
   ]
  },
  "hebrew 006506001002000": {
   "replace": [
    [
-    "; de ce fait :",
-    "; d'où : ="
+    "poignées; de ce fait",
+    "poignées; d'où"
+   ],
+   [
+    "poignées; d'où : en",
+    "poignées; d'où : = en"
+   ]
+  ]
+ },
+ "hebrew 006516001001000": {
+  "replace": [
+   [
+    "groupe éthnique",
+    "groupe ethnique"
+   ]
+  ]
+ },
+ "hebrew 006533001001000": {
+  "replace": [
+   [
+    " terreur ; ●",
+    " terreur ;"
    ]
   ]
  },
@@ -9271,19 +11267,47 @@
   "DefinitionShort": "littéralement : fête de la moisson ; d'où : = désigne la fête des Semaines",
   "AIGenerated": true
  },
+ "hebrew 006548002001000": {
+  "replace": [
+   [
+    "= un nouvelle",
+    "= une nouvelle"
+   ]
+  ]
+ },
+ "hebrew 006550001003000": {
+  "replace": [
+   [
+    " énervée;  ●",
+    " énervée;"
+   ]
+  ]
+ },
+ "hebrew 006580001001000": {
+  "replace": [
+   [
+    " sur le tête",
+    " sur la tête"
+   ]
+  ]
+ },
  "hebrew 006591001001000": {
   "replace": [
    [
-    "and {L:Baalé-Juda",
-    "et {L:Baalé-Juda"
+    "{L:Baala<SDBH:בַּעֲלָה>},",
+    "{L:Baala<SDBH:בַּעֲלָה>}"
+   ],
+   [
+    "{L:Baala<SDBH:בַּעֲלָה>} and",
+    "{L:Baala<SDBH:בַּעֲלָה>} et"
    ]
   ]
  },
  "hebrew 006594001002000": {
   "replace": [
    [
-    "réfuge",
-    "refuge"
+    "ville réfuge",
+    "ville refuge"
    ]
   ]
  },
@@ -9305,24 +11329,120 @@
  "hebrew 006603001004000": {
   "replace": [
    [
-    "délà",
-    "delà"
+    "yeux au-délà",
+    "yeux au-delà"
+   ]
+  ]
+ },
+ "hebrew 006604001002000": {
+  "replace": [
+   [
+    "la pauvrété ",
+    "la pauvreté"
    ]
   ]
  },
  "hebrew 006605001001000": {
   "replace": [
    [
-    "lergèrement",
-    "légèrement"
+    " lergèrement",
+    " légèrement"
    ]
   ]
  },
  "hebrew 006614001001000": {
   "replace": [
    [
-    "réfuge",
-    "refuge"
+    "ville réfuge",
+    "ville refuge"
+   ]
+  ]
+ },
+ "hebrew 006615001001000": {
+  "replace": [
+   [
+    "d'autre célérale",
+    "d'autre céréale"
+   ]
+  ]
+ },
+ "hebrew 006621001003000": {
+  "replace": [
+   [
+    "quelque chose ; ● ",
+    "quelque chose ; "
+   ]
+  ]
+ },
+ "hebrew 006621001004000": {
+  "replace": [
+   [
+    "vouloir céder ; ● ",
+    "vouloir céder ; "
+   ]
+  ]
+ },
+ "hebrew 006621001005000": {
+  "replace": [
+   [
+    "pas céder ; ● ",
+    "pas céder ; "
+   ]
+  ]
+ },
+ "hebrew 006621001006000": {
+  "replace": [
+   [
+    "pas céder ; ● ",
+    "pas céder ; "
+   ]
+  ]
+ },
+ "hebrew 006621001007000": {
+  "replace": [
+   [
+    "physiques ; ● ",
+    "physiques ; "
+   ]
+  ]
+ },
+ "hebrew 006621001008000": {
+  "replace": [
+   [
+    "un joug ; ● ",
+    "un joug ; "
+   ]
+  ]
+ },
+ "hebrew 006621001009000": {
+  "replace": [
+   [
+    "intensité forte ; ● ",
+    "intensité forte ; "
+   ]
+  ]
+ },
+ "hebrew 006624001001000": {
+  "replace": [
+   [
+    "pas céder ; ● ",
+    "pas céder ; "
+   ]
+  ]
+ },
+ "hebrew 006624001002000": {
+  "replace": [
+   [
+    "compassion ; ● ",
+    "compassion ; "
+   ]
+  ]
+ },
+ "hebrew 006628001001000": {
+  "replace": [
+   [
+    "coupable ; ● ",
+    "coupable ; "
    ]
   ]
  },
@@ -9354,19 +11474,158 @@
   "DefinitionShort": "littéralement : attacher (une qualité) à (son) cou ; d'où : = action par laquelle des humains pensent continuellement à (une qualité)",
   "AIGenerated": true
  },
+ "hebrew 006634001001000": {
+  "Glosses": [
+   "corsets, bandes (surtout de femmes)"
+  ],
+  "replace": [
+   [
+    "tenue feminine,",
+    "tenue féminine,"
+   ]
+  ]
+ },
+ "hebrew 006677001001000": {
+  "replace": [
+   [
+    " des quatres",
+    " des quatre"
+   ]
+  ]
+ },
+ "hebrew 006678001001000": {
+  "replace": [
+   [
+    " des quatres",
+    " des quatre"
+   ]
+  ]
+ },
+ "hebrew 006679001005000": {
+  "replace": [
+   [
+    "lieu determiné",
+    "lieu déterminé"
+   ]
+  ]
+ },
+ "hebrew 006684001001000": {
+  "replace": [
+   [
+    "émotions ; ● ",
+    "émotions ; "
+   ]
+  ]
+ },
+ "hebrew 006684001002000": {
+  "replace": [
+   [
+    " autres ; ● ",
+    " autres ; "
+   ]
+  ]
+ },
+ "hebrew 006684001004000": {
+  "replace": [
+   [
+    "imprudent ; ● ",
+    "imprudent ; "
+   ]
+  ]
+ },
+ "hebrew 006684001005000": {
+  "replace": [
+   [
+    "en colère ; ●",
+    "en colère ;"
+   ]
+  ]
+ },
+ "hebrew 006687001001000": {
+  "replace": [
+   [
+    "émotions ; ● ",
+    "émotions ; "
+   ]
+  ]
+ },
+ "hebrew 006687001002000": {
+  "replace": [
+   [
+    "châtiment ; ● ",
+    "châtiment ; "
+   ]
+  ]
+ },
+ "hebrew 006687001003000": {
+  "replace": [
+   [
+    " colère ; ● ",
+    " colère ; "
+   ]
+  ]
+ },
+ "hebrew 006688001001000": {
+  "replace": [
+   [
+    "confiance ; ● ",
+    "confiance ; "
+   ]
+  ]
+ },
+ "hebrew 006715001001000": {
+  "replace": [
+   [
+    " la deverser",
+    " la déverser"
+   ]
+  ]
+ },
+ "hebrew 006763001001000": {
+  "replace": [
+   [
+    " l'afféction",
+    " l'affection"
+   ]
+  ]
+ },
+ "hebrew 006801001003000": {
+  "replace": [
+   [
+    "humains attelent",
+    "humains attellent"
+   ]
+  ]
+ },
  "hebrew 007032001010000": {
   "replace": [
    [
-    "pérpétuer",
-    "perpétuer"
+    "pour pérpétuer",
+    "pour perpétuer"
+   ]
+  ]
+ },
+ "hebrew 007247001001000": {
+  "replace": [
+   [
+    "= lannières ",
+    "= lanières "
    ]
   ]
  },
  "hebrew 007263002001000": {
   "replace": [
    [
-    "region",
-    "région"
+    "= region ou ",
+    "= région ou "
+   ]
+  ]
+ },
+ "hebrew 007458001002000": {
+  "replace": [
+   [
+    "par lequelles",
+    "par lesquelles"
    ]
   ]
  },
@@ -9375,6 +11634,86 @@
    "pâlir",
    "devenir pâle",
    "blêmir"
+  ]
+ },
+ "hebrew 007595002001000": {
+  "replace": [
+   [
+    "sous le régne",
+    "sous le règne"
+   ]
+  ]
+ },
+ "hebrew 007623001002000": {
+  "replace": [
+   [
+    "complétement",
+    "complètement"
+   ]
+  ]
+ },
+ "hebrew 007628001001000": {
+  "replace": [
+   [
+    " la deverser",
+    " la déverser"
+   ]
+  ]
+ },
+ "hebrew 007680001001000": {
+  "replace": [
+   [
+    "tempêtueuses",
+    "tempétueuses"
+   ]
+  ]
+ },
+ "hebrew 007734001001000": {
+  "replace": [
+   [
+    "son habilleté",
+    "son habileté"
+   ]
+  ]
+ },
+ "hebrew 007770001001000": {
+  "replace": [
+   [
+    "blessure ; ● ",
+    "blessure ; "
+   ]
+  ]
+ },
+ "hebrew 007847001001000": {
+  "replace": [
+   [
+    " {L:servants",
+    " {L:serviteurs"
+   ]
+  ]
+ },
+ "hebrew 007926001001000": {
+  "replace": [
+   [
+    " un un objet",
+    " un objet"
+   ]
+  ]
+ },
+ "hebrew 007931001001000": {
+  "replace": [
+   [
+    "autorité ; ● ",
+    "autorité ; "
+   ]
+  ]
+ },
+ "hebrew 007949001002000": {
+  "replace": [
+   [
+    " d'un bâteau",
+    " d'un bateau"
+   ]
   ]
  }
 }
