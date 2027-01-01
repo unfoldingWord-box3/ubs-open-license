@@ -21,9 +21,9 @@ Read these before working with the data:
 python3 plans/build_versification_map.py          # rebuild plans/versification-map.tsv
 python3 plans/build_versification_map.py --check  # verify the TSV is current, writes nothing
 
-# Research cards: one Markdown card per verse, written into a clone of en_resources or es-419_resources
+# Research cards: one Markdown card per verse, written into a clone of en_resources, es-419_resources, pt-br_resources or fr_resources
 python3 plans/build_research_cards.py RUT TIT --out <folder> --image-cache <folder>   # any books
-python3 plans/build_research_cards.py RUT TIT --lang es-419 --out <folder> --image-cache <folder>   # in Spanish
+python3 plans/build_research_cards.py RUT TIT --lang es-419 --out <folder> --image-cache <folder>   # in Spanish; pt-br for Portuguese, fr for French
 python3 plans/build_research_data.py RUT TIT      # the same data as JSON, in plans/phase-2-sample/
 
 # Word links for parallel passages, needed only when the passages, UHB or UGNT change (about 10 seconds)
@@ -82,10 +82,10 @@ Datasets join on these codes, not on file structure.
 
 ## Research cards
 
-The output is two public Door43 repos, [en_resources](https://git.door43.org/unfoldingWord/en_resources) and [es-419_resources](https://git.door43.org/unfoldingWord/es-419_resources) (Latin American Spanish), planned for a research card in gateway-edit. Their files are generated: fix the script here, rebuild, and never edit cards by hand.
+The output is four public Door43 repos, [en_resources](https://git.door43.org/unfoldingWord/en_resources), [es-419_resources](https://git.door43.org/unfoldingWord/es-419_resources) (Latin American Spanish), [pt-br_resources](https://git.door43.org/unfoldingWord/pt-br_resources) (Brazilian Portuguese) and [fr_resources](https://git.door43.org/unfoldingWord/fr_resources) (French), planned for a research card in gateway-edit. Their files are generated: fix the script here, rebuild, and never edit cards by hand.
 
 - `build_research_data.py` reads the UBS files, converts references with `versification-map.tsv`, and gathers what each verse has. `build_research_cards.py` imports it and writes the Markdown.
-- **Build all 66 books together for a release.** Links are written only to files in the same run, so building a few books into either repo would remove links to the rest. Build partial sets in another folder.
+- **Build all 66 books together for a release.** Links are written only to files in the same run, so building a few books into any of them would remove links to the rest. Build partial sets in another folder.
 - The script overwrites files but never deletes them. If a change means a card, article or word file is no longer written, remove the old one yourself.
 - **No data, no file.** A missing verse or chapter file tells tools there is no research data. Every card that exists has the `Textual notes` and `Background articles` sections, with a line saying so when there are none.
 - **Left-out images:** `LICENSED` decides by reading the credit line. Do not widen it without a person reviewing the terms.
@@ -102,9 +102,9 @@ The output is two public Door43 repos, [en_resources](https://git.door43.org/unf
 
 `--lang <code>` reads `plans/translations/<code>/` through `card_language.py`. `plans/translations/README.md` describes the files.
 
-- **The English data decides what goes on a card,** so file names and choices are the same in every language. After changing the script, build both languages.
+- **The English data decides what goes on a card,** so file names and choices are the same in every language. After changing the script, build every language.
 - **Missing text stops the build,** and so does UBS text whose English has changed, because `text.json` is keyed by the exact English. Translate the texts it lists; do not bypass the check.
 - **The output repo's `README.md` and `LICENSE.md` are written by hand,** so the build does not notice if they are still in English. Translate both for each new language.
 - **Pictures change when rebuilt on another macOS version,** because `sips` compresses them differently. If only text changed, leave the output repo's `images/` as it is.
-- **Dictionary text comes from UBS's own Spanish edition.** `dictionary.json` fills its gaps and mends faults. If the build stops because a correction no longer fits, compare it with the new UBS text before changing it.
+- **Dictionary text comes from UBS's own edition in that language.** `dictionary.json` fills its gaps and mends faults. If the build stops because a correction no longer fits, compare it with the new UBS text before changing it.
 - **Say what AI wrote.** Everything in `text.json` is our AI translation, and the cards say so. Dictionary entries marked `AIGenerated`, by UBS or in `dictionary.json`, show *(IA)* in idioms and places. Keep these labels until a person has reviewed the text.

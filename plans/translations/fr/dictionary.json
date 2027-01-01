@@ -1,0 +1,9380 @@
+{
+ "greek 000005001001000": {
+  "replace": [
+   [
+    "simplement Père ",
+    "simplement "
+   ]
+  ]
+ },
+ "greek 000017001001000": {
+  "replace": [
+   [
+    "(dérivé de of",
+    "(dérivé de"
+   ]
+  ]
+ },
+ "greek 000018001001000": {
+  "replace": [
+   [
+    "qualification \"full",
+    "qualification \"plein"
+   ],
+   [
+    "qualification \"plein of\"",
+    "qualification \"plein de\""
+   ]
+  ]
+ },
+ "greek 000019001001000": {
+  "replace": [
+   [
+    "qualification \"full",
+    "qualification \"plein"
+   ],
+   [
+    "qualification \"plein of\"",
+    "qualification \"plein de\""
+   ]
+  ]
+ },
+ "greek 000021001001000": {
+  "Comments": "Dans {S:04400202600016}, il peut être impossible de dire « ma langue se réjouit ». On peut toutefois traduire dans certaines langues par « je crie parce que je suis tellement heureux ».",
+  "AIGenerated": true
+ },
+ "greek 000038001001000": {
+  "replace": [
+   [
+    " être fidéle",
+    " être fidèle"
+   ],
+   [
+    "{S:04600100200018} ,",
+    "{S:04600100200018},"
+   ]
+  ]
+ },
+ "greek 000040001003000": {
+  "replace": [
+   [
+    "être sermonées",
+    "être exhortées"
+   ],
+   [
+    "à{L:ἀδελφός<SDBG:ἀδελφός:000001>}[[b]",
+    "à {L:ἀδελφός<SDBG:ἀδελφός:000001>}[b]"
+   ]
+  ]
+ },
+ "greek 000064001001000": {
+  "replace": [
+   [
+    "'chasser, pièger',",
+    "'chasser, piéger',"
+   ]
+  ]
+ },
+ "greek 000071001007000": {
+  "replace": [
+   [
+    "{L:παρίστημι<SDBG:παρίστημι:000009>}..",
+    "{L:παρίστημι<SDBG:παρίστημι:000009>}."
+   ]
+  ]
+ },
+ "greek 000074001001000": {
+  "replace": [
+   [
+    "détresse et angoise",
+    "détresse et angoisse"
+   ]
+  ]
+ },
+ "greek 000080001002000": {
+  "replace": [
+   [
+    " ἀδελφός[[b]",
+    " ἀδελφός[b]"
+   ]
+  ]
+ },
+ "greek 000109001001000": {
+  "replace": [
+   [
+    "εἰς εἰς ἀέρα ",
+    "εἰς ἀέρα "
+   ],
+   [
+    "βαλλόντων εἰς ",
+    "βαλλόντων "
+   ]
+  ]
+ },
+ "greek 000123001001000": {
+  "replace": [
+   [
+    "taille, quadripède",
+    "taille, quadrupède"
+   ]
+  ]
+ },
+ "greek 000130001002000": {
+  "replace": [
+   [
+    "{L:ἐκχέω<SDBG:ἐκχέω:000009>}..",
+    "{L:ἐκχέω<SDBG:ἐκχέω:000009>}."
+   ]
+  ]
+ },
+ "greek 000159001001000": {
+  "Comments": "Dans un certain nombre de contextes, il y a une idée de soudaineté inattendue, mais celle-ci semble venir de l'ensemble du contexte et ne pas faire partie du sens des mots eux-mêmes.",
+  "AIGenerated": true
+ },
+ "greek 000164001002000": {
+  "replace": [
+   [
+    "constestable",
+    "contestable"
+   ]
+  ]
+ },
+ "greek 000164001010000": {
+  "replace": [
+   [
+    "littérallement:",
+    "littéralement:"
+   ]
+  ]
+ },
+ "greek 000179001001000": {
+  "replace": [
+   [
+    "exigences{N:001}",
+    "exigences"
+   ]
+  ]
+ },
+ "greek 000179001002000": {
+  "replace": [
+   [
+    "foule{N:002}",
+    "foule{N:001}"
+   ]
+  ]
+ },
+ "greek 000186001002000": {
+  "replace": [
+   [
+    "des oreilles ?",
+    "des oreilles ?\""
+   ]
+  ]
+ },
+ "greek 000196001001000": {
+  "replace": [
+   [
+    "d'être alongée",
+    "d'être allongée"
+   ],
+   [
+    "sauterelles/crousses,",
+    "sauterelles/criquets,"
+   ]
+  ]
+ },
+ "greek 000209001001000": {
+  "replace": [
+   [
+    "{L:ἀλαζονεία<SDBG:ἀλαζονεία:000000>} \"orgeuil",
+    "{L:ἀλαζονεία<SDBG:ἀλαζονεία:000000>} \"orgueil"
+   ]
+  ]
+ },
+ "greek 000211001001000": {
+  "replace": [
+   [
+    " qui ne pas ",
+    " qui ne peut "
+   ]
+  ]
+ },
+ "greek 000218001005000": {
+  "replace": [
+   [
+    " Paul{N:002}",
+    " Paul{N:001}"
+   ]
+  ]
+ },
+ "greek 000231001001000": {
+  "replace": [
+   [
+    "le caractére",
+    "le caractère"
+   ]
+  ]
+ },
+ "greek 000247001001000": {
+  "replace": [
+   [
+    "résine arômatique",
+    "résine aromatique"
+   ]
+  ]
+ },
+ "greek 000250001001000": {
+  "replace": [
+   [
+    "realtif au fait",
+    "relatif au fait"
+   ]
+  ]
+ },
+ "greek 000256001001000": {
+  "replace": [
+   [
+    "soit brun-jaûne",
+    "soit brun-jaune"
+   ]
+  ]
+ },
+ "greek 000299001001000": {
+  "Glosses": [
+   "épice",
+   "cardamome"
+  ]
+ },
+ "greek 000338001001000": {
+  "replace": [
+   [
+    "se débarasser",
+    "se débarrasser"
+   ]
+  ]
+ },
+ "greek 000339001001000": {
+  "replace": [
+   [
+    "se débarasser",
+    "se débarrasser"
+   ]
+  ]
+ },
+ "greek 000340001001000": {
+  "Glosses": [
+   "innocent",
+   "non-coupable"
+  ]
+ },
+ "greek 000342001001000": {
+  "replace": [
+   [
+    "un précedent",
+    "un précédent"
+   ]
+  ]
+ },
+ "greek 000343001002000": {
+  "replace": [
+   [
+    "un précedent",
+    "un précédent"
+   ]
+  ]
+ },
+ "greek 000351001001000": {
+  "replace": [
+   [
+    "et un évaluation",
+    "et une évaluation"
+   ]
+  ]
+ },
+ "greek 000358001001000": {
+  "replace": [
+   [
+    "façon rigueuse",
+    "façon rigoureuse"
+   ]
+  ]
+ },
+ "greek 000369001001000": {
+  "Glosses": [
+   "ne peut être nié",
+   "sans conteste",
+   "sans objection",
+   "indéniable"
+  ]
+ },
+ "greek 000370001001000": {
+  "Glosses": [
+   "ne peut être nié",
+   "sans conteste",
+   "sans objection",
+   "indéniable"
+  ]
+ },
+ "greek 000386001001000": {
+  "replace": [
+   [
+    "l'inquiètude",
+    "l'inquiétude"
+   ]
+  ]
+ },
+ "greek 000394001001000": {
+  "Glosses": [
+   "organiser (un récit)",
+   "arranger, compiler",
+   "mettre ensemble"
+  ]
+ },
+ "greek 000397001002000": {
+  "Comments": "Dans la plupart des langues, l'est et l'ouest sont liés au lever ou au coucher du soleil, bien que, dans certaines langues, un élément géographique local puisse indiquer la direction, par exemple l'emplacement d'une montagne particulière, de l'océan ou d'un fleuve. Pour le nord, certaines langues emploient ‘à gauche du soleil levant’, c'est-à-dire que la direction est donnée par rapport à la main gauche d'une personne tournée vers le soleil levant. De même, le sud serait ‘à droite du soleil levant’.",
+  "replace": [
+   [
+    "caractérisques",
+    "caractéristiques"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000414001001000": {
+  "replace": [
+   [
+    " qui ne pas ",
+    " qui ne peut "
+   ]
+  ]
+ },
+ "greek 000435001001000": {
+  "replace": [
+   [
+    "ont la forment",
+    "ont la forme"
+   ]
+  ]
+ },
+ "greek 000447001001000": {
+  "replace": [
+   [
+    "(normallement",
+    "(normalement"
+   ]
+  ]
+ },
+ "greek 000449001002000": {
+  "replace": [
+   [
+    "ou abondonner",
+    "ou abandonner"
+   ]
+  ]
+ },
+ "greek 000451001004000": {
+  "replace": [
+   [
+    "pour lire ( ",
+    "pour lire (les "
+   ],
+   [
+    "les Escritures)",
+    "Écritures)"
+   ]
+  ]
+ },
+ "greek 000451001007000": {
+  "Glosses": [
+   "revenir à la vie",
+   "revivre",
+   "être ressuscité",
+   "résurrection"
+  ]
+ },
+ "greek 000460001002000": {
+  "replace": [
+   [
+    "avec la Loi.",
+    "avec la Loi\"."
+   ]
+  ]
+ },
+ "greek 000468001001000": {
+  "replace": [
+   [
+    "à une engagement",
+    "à un engagement"
+   ]
+  ]
+ },
+ "greek 000482001003000": {
+  "replace": [
+   [
+    " de quelqu'un",
+    " quelqu'un"
+   ]
+  ]
+ },
+ "greek 000533001002000": {
+  "replace": [
+   [
+    " \"Tais-toi\".",
+    " 'Tais-toi'\"."
+   ]
+  ]
+ },
+ "greek 000534001001000": {
+  "replace": [
+   [
+    "que le résutat",
+    "que le résultat"
+   ]
+  ]
+ },
+ "greek 000568001001000": {
+  "Glosses": [
+   "sincérité",
+   "pureté des intentions"
+  ]
+ },
+ "greek 000597001001000": {
+  "Glosses": [
+   "révéler",
+   "dévoiler",
+   "faire connaître",
+   "révélation"
+  ]
+ },
+ "greek 000598001001000": {
+  "Glosses": [
+   "révéler",
+   "dévoiler",
+   "faire connaître",
+   "révélation"
+  ]
+ },
+ "greek 000611001001000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ]
+  ]
+ },
+ "greek 000614001001000": {
+  "replace": [
+   [
+    "une problable",
+    "une probable"
+   ]
+  ]
+ },
+ "greek 000624001001000": {
+  "replace": [
+   [
+    "dans{S:04200203800032}",
+    "dans"
+   ],
+   [
+    "requis dans , ",
+    "requis dans {S:04200203800032}, "
+   ]
+  ]
+ },
+ "greek 000626001001000": {
+  "replace": [
+   [
+    "se débarraser",
+    "se débarrasser"
+   ]
+  ]
+ },
+ "greek 000630001001000": {
+  "Glosses": [
+   "tromper",
+   "égarer",
+   "fausser complètement l'opinion"
+  ]
+ },
+ "greek 000631001001000": {
+  "replace": [
+   [
+    "large en bâteau",
+    "large en bateau"
+   ]
+  ]
+ },
+ "greek 000634001001000": {
+  "Glosses": [
+   "être perdu",
+   "être indécis",
+   "être inquiet",
+   "être dans le doute",
+   "désarroi"
+  ]
+ },
+ "greek 000635001001000": {
+  "Glosses": [
+   "être perdu",
+   "être indécis",
+   "être inquiet",
+   "être dans le doute",
+   "désarroi"
+  ]
+ },
+ "greek 000646001001000": {
+  "replace": [
+   [
+    "dans le proclamation",
+    "dans la proclamation"
+   ]
+  ]
+ },
+ "greek 000667001001000": {
+  "replace": [
+   [
+    "{L:ἀποχωρίζω<SDBG:ἀποχωρίζω:000001>}..",
+    "{L:ἀποχωρίζω<SDBG:ἀποχωρίζω:000001>}."
+   ]
+  ]
+ },
+ "greek 000668001001000": {
+  "replace": [
+   [
+    "{L:ἀποψύχω<SDBG:ἀποψύχω:000001>}..",
+    "{L:ἀποψύχω<SDBG:ἀποψύχω:000001>}."
+   ]
+  ]
+ },
+ "greek 000677001002000": {
+  "replace": [
+   [
+    " du parfum ?",
+    " du parfum ?\""
+   ]
+  ]
+ },
+ "greek 000679001001000": {
+  "replace": [
+   [
+    "conditionnelles",
+    "conditionnelles)"
+   ]
+  ]
+ },
+ "greek 000679001002000": {
+  "replace": [
+   [
+    "de probalité",
+    "de probabilité"
+   ]
+  ]
+ },
+ "greek 000680001001000": {
+  "replace": [
+   [
+    "aux quesitons,",
+    "aux questions,"
+   ]
+  ]
+ },
+ "greek 000686001002000": {
+  "replace": [
+   [
+    "défavorable que dansle",
+    "défavorable que dans le"
+   ]
+  ]
+ },
+ "greek 000695001001000": {
+  "replace": [
+   [
+    "Juifs : \"C'est",
+    "Juifs : 'C'est"
+   ],
+   [
+    "'C'est bien\".",
+    "'C'est bien'\"."
+   ]
+  ]
+ },
+ "greek 000699001001000": {
+  "replace": [
+   [
+    "langue eskimo.",
+    "langue esquimaude."
+   ]
+  ]
+ },
+ "greek 000710001001000": {
+  "replace": [
+   [
+    "sauvage quadripède",
+    "sauvage quadrupède"
+   ]
+  ]
+ },
+ "greek 000716001004000": {
+  "replace": [
+   [
+    " \"Tais-toi\".",
+    " 'Tais-toi'\"."
+   ]
+  ]
+ },
+ "greek 000720001001000": {
+  "replace": [
+   [
+    "{S:04200906200024}, see",
+    "{S:04200906200024}, voir"
+   ]
+  ]
+ },
+ "greek 000728001001000": {
+  "replace": [
+   [
+    "({L:μαλακός<SDBG:μαλακός:000001>})..",
+    "({L:μαλακός<SDBG:μαλακός:000001>})."
+   ]
+  ]
+ },
+ "greek 000748001001000": {
+  "Glosses": [
+   "président de synagogue",
+   "chef de la synagogue"
+  ]
+ },
+ "greek 000753001004000": {
+  "replace": [
+   [
+    "juridique, judicaire",
+    "juridique, judiciaire"
+   ]
+  ]
+ },
+ "greek 000758001001000": {
+  "replace": [
+   [
+    "peut s'éteindre",
+    "peut éteindre"
+   ]
+  ]
+ },
+ "greek 000771001001000": {
+  "replace": [
+   [
+    "est aujourdhui",
+    "est aujourd'hui"
+   ]
+  ]
+ },
+ "greek 000778001001000": {
+  "replace": [
+   [
+    "de saluation,",
+    "de salutation,"
+   ]
+  ]
+ },
+ "greek 000779001001000": {
+  "replace": [
+   [
+    "de saluation,",
+    "de salutation,"
+   ]
+  ]
+ },
+ "greek 000794001001000": {
+  "Glosses": [
+   "luire",
+   "éblouir",
+   "briller",
+   "étinceler"
+  ]
+ },
+ "greek 000815001001000": {
+  "Glosses": [
+   "traiter de façon honteuse",
+   "maltraiter"
+  ]
+ },
+ "greek 000827001001000": {
+  "replace": [
+   [
+    "Contrôler d'une",
+    "\"Contrôler d'une"
+   ]
+  ]
+ },
+ "greek 000858001002000": {
+  "replace": [
+   [
+    "processus permament,",
+    "processus permanent,"
+   ]
+  ]
+ },
+ "greek 000885001001000": {
+  "replace": [
+   [
+    " probalement",
+    " probablement"
+   ]
+  ]
+ },
+ "greek 000898001001000": {
+  "replace": [
+   [
+    " surperficie",
+    " superficie"
+   ]
+  ]
+ },
+ "greek 000898001004000": {
+  "replace": [
+   [
+    "{L:κατώτερος<SDBG:κατώτερος:000000>})..",
+    "{L:κατώτερος<SDBG:κατώτερος:000000>})."
+   ]
+  ]
+ },
+ "greek 000898001005000": {
+  "Glosses": [
+   "puissances du monde d'en bas"
+  ],
+  "AIGenerated": true
+ },
+ "greek 000906001001000": {
+  "replace": [
+   [
+    "{L:000000>}[a]",
+    "{L:βαπτισμός<SDBG:βαπτισμός>}"
+   ]
+  ]
+ },
+ "greek 000914001001000": {
+  "replace": [
+   [
+    "{S:04500101400008} ,",
+    "{S:04500101400008},"
+   ]
+  ]
+ },
+ "greek 000924001004000": {
+  "replace": [
+   [
+    "est maveillant",
+    "est malveillant"
+   ]
+  ]
+ },
+ "greek 000925001001000": {
+  "replace": [
+   [
+    "certains cas une ",
+    "certains cas un "
+   ],
+   [
+    "cas un barême",
+    "cas un barème"
+   ]
+  ]
+ },
+ "greek 000933001002000": {
+  "Glosses": [
+   "régner",
+   "avoir la complète maîtrise"
+  ]
+ },
+ "greek 000937001002000": {
+  "replace": [
+   [
+    "\"ensorceler\" (see",
+    "\"ensorceler\" (voir"
+   ]
+  ]
+ },
+ "greek 000940001001000": {
+  "replace": [
+   [
+    "(grenouille tâchetée)",
+    "(grenouille tachetée)"
+   ]
+  ]
+ },
+ "greek 000955001001000": {
+  "replace": [
+   [
+    "{L:εὖ<SDBG:εὖ:000001>}[b],",
+    "{L:εὖ<SDBG:εὖ:000001>}[b]"
+   ],
+   [
+    "{L:εὖ<SDBG:εὖ:000001>}[b] and",
+    "{L:εὖ<SDBG:εὖ:000001>}[b] et"
+   ]
+  ]
+ },
+ "greek 000957001001000": {
+  "replace": [
+   [
+    "Hérode Agripa",
+    "Hérode Agrippa"
+   ]
+  ]
+ },
+ "greek 000991001001000": {
+  "Glosses": [
+   "dangereux"
+  ]
+ },
+ "greek 000997001001000": {
+  "Glosses": [
+   "insultant",
+   "calomniateur",
+   "blasphématoire"
+  ]
+ },
+ "greek 001014001001000": {
+  "replace": [
+   [
+    "({S:06100201500022}, apparatus)",
+    "({S:06100201500022}, apparat)"
+   ]
+  ]
+ },
+ "greek 001021001001000": {
+  "replace": [
+   [
+    "plannification",
+    "planification"
+   ]
+  ]
+ },
+ "greek 001037001001000": {
+  "replace": [
+   [
+    "comme un locution",
+    "comme une locution"
+   ]
+  ]
+ },
+ "greek 001040001001000": {
+  "replace": [
+   [
+    " seulement\",",
+    " seulement\"),"
+   ]
+  ]
+ },
+ "greek 001041001001000": {
+  "Glosses": [
+   "comestible"
+  ]
+ },
+ "greek 001042001003000": {
+  "replace": [
+   [
+    " seulement\",",
+    " seulement\"),"
+   ]
+  ]
+ },
+ "greek 001045001001000": {
+  "Glosses": [
+   "tanneur",
+   "artisan du cuir"
+  ]
+ },
+ "greek 001048001001000": {
+  "replace": [
+   [
+    "un piedestal",
+    "un piédestal"
+   ]
+  ]
+ },
+ "greek 001049001001000": {
+  "replace": [
+   [
+    "NT : \"Iωάννου",
+    "NT : Ἰωάννου"
+   ]
+  ]
+ },
+ "greek 001055001001000": {
+  "replace": [
+   [
+    "constitutent",
+    "constituent"
+   ]
+  ]
+ },
+ "greek 001059001003000": {
+  "replace": [
+   [
+    "une homme de",
+    "un homme de"
+   ]
+  ]
+ },
+ "greek 001064001001000": {
+  "replace": [
+   [
+    "s'est applanie\",",
+    "s'est aplanie\","
+   ]
+  ]
+ },
+ "greek 001076001001000": {
+  "Comments": "Souvent, ce mot n'est pas traduit, mais l'ordre des mots peut en rendre compte.",
+  "AIGenerated": true
+ },
+ "greek 001081001001000": {
+  "replace": [
+   [
+    "{S:05900400900014} ,",
+    "{S:05900400900014},"
+   ]
+  ]
+ },
+ "greek 001095001001000": {
+  "replace": [
+   [
+    "traductionnelle.",
+    "de traduction."
+   ]
+  ]
+ },
+ "greek 001109001010000": {
+  "replace": [
+   [
+    "ἐγένετο{N:004}",
+    "ἐγένετο){N:004}"
+   ]
+  ]
+ },
+ "greek 001134001004000": {
+  "replace": [
+   [
+    "un relévé écrit",
+    "un relevé écrit"
+   ]
+  ]
+ },
+ "greek 001142001002000": {
+  "Glosses": [
+   "s'entraîner",
+   "exercer une discipline"
+  ]
+ },
+ "greek 001149001002000": {
+  "replace": [
+   [
+    "({L:γυνή<SDBG:γυνή:000000>}) and",
+    "({L:γυνή<SDBG:γυνή:000000>}) et"
+   ]
+  ]
+ },
+ "greek 001150001001000": {
+  "replace": [
+   [
+    " énygmatique",
+    " énigmatique"
+   ]
+  ]
+ },
+ "greek 001185001001000": {
+  "replace": [
+   [
+    "avec un homne",
+    "avec un homme"
+   ]
+  ]
+ },
+ "greek 001199001001000": {
+  "replace": [
+   [
+    "'acceptable to' ",
+    "'acceptable pour' "
+   ],
+   [
+    "ou 'pleasing",
+    "ou 'agréable"
+   ],
+   [
+    "'agréable to'.",
+    "'agréable à'."
+   ]
+  ]
+ },
+ "greek 001203001003000": {
+  "replace": [
+   [
+    "impliquant en plus un",
+    "impliquant en plus une"
+   ]
+  ]
+ },
+ "greek 001225001004000": {
+  "Glosses": [
+   "contraindre",
+   "mettre sous (l'instance de)"
+  ]
+ },
+ "greek 001238001013000": {
+  "replace": [
+   [
+    "court{N:004}",
+    "court{N:003}"
+   ]
+  ]
+ },
+ "greek 001254001001000": {
+  "Glosses": [
+   "successeur"
+  ]
+ },
+ "greek 001261001001000": {
+  "replace": [
+   [
+    "réfiter ",
+    "réfuter "
+   ],
+   [
+    "complétement",
+    "complètement"
+   ]
+  ]
+ },
+ "greek 001275001001000": {
+  "replace": [
+   [
+    "façon rigueuse",
+    "façon rigoureuse"
+   ]
+  ]
+ },
+ "greek 001276001001000": {
+  "replace": [
+   [
+    "façon rigueuse",
+    "façon rigoureuse"
+   ]
+  ]
+ },
+ "greek 001287001003000": {
+  "replace": [
+   [
+    "littéralement : ourvrir",
+    "littéralement : ouvrir"
+   ]
+  ]
+ },
+ "greek 001309001003000": {
+  "replace": [
+   [
+    "habituellement un mauvias",
+    "habituellement un mauvais"
+   ]
+  ]
+ },
+ "greek 001317001001000": {
+  "replace": [
+   [
+    " dispositons",
+    " dispositions"
+   ]
+  ]
+ },
+ "greek 001340001009000": {
+  "replace": [
+   [
+    " représaille",
+    " représailles"
+   ]
+  ]
+ },
+ "greek 001345001002000": {
+  "replace": [
+   [
+    "particulièrment",
+    "particulièrement"
+   ]
+  ]
+ },
+ "greek 001359001002000": {
+  "replace": [
+   [
+    "dans un relation",
+    "dans une relation"
+   ]
+  ]
+ },
+ "greek 001360001001000": {
+  "replace": [
+   [
+    "est dans un ",
+    "est dans une "
+   ]
+  ]
+ },
+ "greek 001363001001000": {
+  "replace": [
+   [
+    "est dans un ",
+    "est dans une "
+   ]
+  ]
+ },
+ "greek 001377001002000": {
+  "replace": [
+   [
+    "{L:ὑπό<SDBG:ὑπό:000003>})",
+    "{L:ὑπό<SDBG:ὑπό:000003>}"
+   ]
+  ]
+ },
+ "greek 001378001001000": {
+  "replace": [
+   [
+    "qui est blamé",
+    "qui est blâmé"
+   ]
+  ]
+ },
+ "greek 001382001001000": {
+  "Glosses": [
+   "innombrable",
+   "incalculable",
+   "un grand nombre de"
+  ]
+ },
+ "greek 001393001001000": {
+  "replace": [
+   [
+    "plannifier de",
+    "planifier de"
+   ],
+   [
+    " harcelement",
+    " harcèlement"
+   ]
+  ]
+ },
+ "greek 001395001002000": {
+  "Glosses": [
+   "accélérer",
+   "courir",
+   "presser de l'avant",
+   "poursuivre"
+  ]
+ },
+ "greek 001395001003000": {
+  "replace": [
+   [
+    "plannifier de",
+    "planifier de"
+   ],
+   [
+    " harcelement",
+    " harcèlement"
+   ]
+  ]
+ },
+ "greek 001411001003000": {
+  "replace": [
+   [
+    "marquée de glorie",
+    "marquée de gloire"
+   ]
+  ]
+ },
+ "greek 001422001001000": {
+  "Glosses": [
+   "asservir",
+   "réduire en esclavage"
+  ]
+ },
+ "greek 001422001002000": {
+  "Glosses": [
+   "se rendre maître de",
+   "rendre esclave de",
+   "faire que quelqu'un soit asservi à",
+   "traiter comme un esclave"
+  ]
+ },
+ "greek 001441001001000": {
+  "DefinitionShort": "ouest (dans la direction du coucher du soleil)",
+  "AIGenerated": true
+ },
+ "greek 001444001001000": {
+  "DefinitionShort": "ouest (dans la direction du coucher du soleil)",
+  "AIGenerated": true
+ },
+ "greek 001450001001000": {
+  "Glosses": [
+   "les douze tribus",
+   "le peuple d'Israël"
+  ]
+ },
+ "greek 001451001001000": {
+  "replace": [
+   [
+    "({S:04001002700040}) est un ",
+    "({S:04001002700040}) est une "
+   ]
+  ]
+ },
+ "greek 001457001001000": {
+  "replace": [
+   [
+    "(apparatus).",
+    "(apparat)."
+   ]
+  ]
+ },
+ "greek 001459001002000": {
+  "replace": [
+   [
+    " simultannée",
+    " simultanée"
+   ]
+  ]
+ },
+ "greek 001469001001000": {
+  "replace": [
+   [
+    "La adición de",
+    "L'ajout de"
+   ],
+   [
+    "γράμμασιν en ",
+    "γράμμασιν dans "
+   ],
+   [
+    "dans algunos",
+    "dans certains"
+   ],
+   [
+    " manuscritos",
+    " manuscrits"
+   ],
+   [
+    "manuscrits se ",
+    "manuscrits s'applique "
+   ],
+   [
+    "s'applique aplica",
+    "s'applique littéralement"
+   ],
+   [
+    "literalmente",
+    "aux"
+   ],
+   [
+    "littéralement aux a ",
+    "littéralement aux lettres "
+   ],
+   [
+    " lettres las",
+    " lettres hébraïques,"
+   ],
+   [
+    "hébraïques, letras",
+    "hébraïques, bien"
+   ],
+   [
+    "bien hebreas,",
+    "bien qu'il"
+   ],
+   [
+    "qu'il aunque",
+    "qu'il semble désigner"
+   ],
+   [
+    "la referencia",
+    "la langue,"
+   ],
+   [
+    "langue, parece",
+    "langue, probablement"
+   ],
+   [
+    "probablement ser",
+    "probablement l'araméen."
+   ],
+   [
+    "a el idioma, probablemente arameo. En",
+    "Dans"
+   ],
+   [
+    "04402601400028}",
+    "04402601400028},"
+   ],
+   [
+    "04402601400028}, se ",
+    "04402601400028}, on "
+   ],
+   [
+    "04402601400028}, on produce",
+    "04402601400028}, on trouve"
+   ],
+   [
+    "on trouve una",
+    "on trouve une"
+   ],
+   [
+    "trouve une forma",
+    "trouve une forme"
+   ],
+   [
+    "forme peculiar",
+    "forme particulière"
+   ],
+   [
+    "Ἑβραϊκός, es ",
+    "Ἑβραϊκός, à "
+   ],
+   [
+    "Ἑβραϊκός, à decir,",
+    "Ἑβραϊκός, à savoir"
+   ],
+   [
+    "Ἑβραΐδι. Los",
+    "Ἑβραΐδι. Les"
+   ],
+   [
+    " académicos,",
+    " spécialistes"
+   ],
+   [
+    "spécialistes sin",
+    "spécialistes l'expliquent"
+   ],
+   [
+    "l'expliquent embargo,",
+    "l'expliquent cependant"
+   ],
+   [
+    "lo explican a",
+    "à"
+   ],
+   [
+    "{L:Ἑβραΐς<SDBG:Ἑβραΐς:000000>},",
+    "Ἑβραΐς,"
+   ],
+   [
+    "relacionándolo",
+    "en"
+   ],
+   [
+    "Ἑβραΐς, en con",
+    "Ἑβραΐς, en la rattachant à"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001475001002000": {
+  "replace": [
+   [
+    " ou alongée,",
+    " ou allongée,"
+   ]
+  ]
+ },
+ "greek 001475001007000": {
+  "replace": [
+   [
+    "et la vigeur",
+    "et la vigueur"
+   ]
+  ]
+ },
+ "greek 001479001001000": {
+  "replace": [
+   [
+    " chose veint",
+    " chose vient"
+   ]
+  ]
+ },
+ "greek 001482001002000": {
+  "replace": [
+   [
+    "ou abondonner",
+    "ou abandonner"
+   ]
+  ]
+ },
+ "greek 001499001001000": {
+  "Glosses": [
+   "raser",
+   "jeter à terre",
+   "détruire"
+  ]
+ },
+ "greek 001501001001000": {
+  "replace": [
+   [
+    "d'être fermenent",
+    "d'être fermement"
+   ]
+  ]
+ },
+ "greek 001511001003000": {
+  "replace": [
+   [
+    "marqueur de le",
+    "marqueur de la"
+   ]
+  ]
+ },
+ "greek 001522001002000": {
+  "replace": [
+   [
+    "du ciel.'|En",
+    "du ciel\".|En"
+   ]
+  ]
+ },
+ "greek 001529001002000": {
+  "replace": [
+   [
+    "et du toument",
+    "et du tourment"
+   ]
+  ]
+ },
+ "greek 001530001001000": {
+  "replace": [
+   [
+    "et du toument",
+    "et du tourment"
+   ]
+  ]
+ },
+ "greek 001533001014000": {
+  "replace": [
+   [
+    "de subsistuts",
+    "de substituts"
+   ]
+  ]
+ },
+ "greek 001533001017000": {
+  "replace": [
+   [
+    "{S:04100900900028})),",
+    "{S:04100900900028}),"
+   ],
+   [
+    "jusqu'à \".'|Pour",
+    "jusqu'à \".|Pour"
+   ]
+  ]
+ },
+ "greek 001544001001000": {
+  "Glosses": [
+   "entrer en courant",
+   "courir dans"
+  ],
+  "AIGenerated": true
+ },
+ "greek 001549001020000": {
+  "Glosses": [
+   "complètement, entièrement",
+   "uniquement un sujet de"
+  ]
+ },
+ "greek 001570001002000": {
+  "replace": [
+   [
+    "plannifier de",
+    "planifier de"
+   ],
+   [
+    " harcelement",
+    " harcèlement"
+   ]
+  ]
+ },
+ "greek 001581001001000": {
+  "Glosses": [
+   "étonné",
+   "complètement stupéfait",
+   "inquiet"
+  ]
+ },
+ "greek 001594001001000": {
+  "Glosses": [
+   "prêter une attention particulière à",
+   "examiner avec soin"
+  ]
+ },
+ "greek 001599001001000": {
+  "replace": [
+   [
+    "une situaton",
+    "une situation"
+   ]
+  ]
+ },
+ "greek 001602001001000": {
+  "replace": [
+   [
+    "jusqu'à défailler",
+    "jusqu'à défaillir"
+   ]
+  ]
+ },
+ "greek 001609001001000": {
+  "replace": [
+   [
+    "à une moment",
+    "à un moment"
+   ]
+  ]
+ },
+ "greek 001613001001000": {
+  "Glosses": [
+   "étendre",
+   "allonger",
+   "atteindre"
+  ]
+ },
+ "greek 001620001001000": {
+  "replace": [
+   [
+    "ἐκπνέω 'expirer\",",
+    "ἐκπνέω 'expirer',"
+   ]
+  ]
+ },
+ "greek 001625001002000": {
+  "replace": [
+   [
+    "psychique extactique",
+    "psychique extatique"
+   ]
+  ]
+ },
+ "greek 001628001001000": {
+  "Glosses": [
+   "étendre",
+   "allonger",
+   "atteindre"
+  ]
+ },
+ "greek 001638001001000": {
+  "replace": [
+   [
+    "alimnetaiton",
+    "alimentation"
+   ]
+  ]
+ },
+ "greek 001645001003000": {
+  "replace": [
+   [
+    "figuré de of",
+    "figuré de"
+   ]
+  ]
+ },
+ "greek 001645001004000": {
+  "replace": [
+   [
+    "figuré de of",
+    "figuré de"
+   ]
+  ]
+ },
+ "greek 001655001002000": {
+  "replace": [
+   [
+    "diminer de statut",
+    "diminuer de statut"
+   ]
+  ]
+ },
+ "greek 001660001001000": {
+  "Glosses": [
+   "Éléazar"
+  ]
+ },
+ "greek 001687001001000": {
+  "replace": [
+   [
+    "de{S:04500101400002}",
+    "de {S:04500101400002}"
+   ]
+  ]
+ },
+ "greek 001687001002000": {
+  "replace": [
+   [
+    "élargi de of",
+    "élargi de"
+   ]
+  ]
+ },
+ "greek 001695001003000": {
+  "replace": [
+   [
+    "langues par ‘car",
+    "langues par \"car"
+   ]
+  ]
+ },
+ "greek 001702001001000": {
+  "replace": [
+   [
+    "en possesion",
+    "en possession"
+   ],
+   [
+    " le context,",
+    " le contexte,"
+   ]
+  ]
+ },
+ "greek 001706001001000": {
+  "Glosses": [
+   "vomir"
+  ],
+  "AIGenerated": true
+ },
+ "greek 001730001001000": {
+  "replace": [
+   [
+    "(derivé de {L:ἐμφανίζω<SDBG:ἐμφανίζω:000000>}[a]",
+    "(dérivé de {L:ἐμφανίζω<SDBG:ἐμφανίζω:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 001731001002000": {
+  "Glosses": [
+   "faire connaître",
+   "rendre clair",
+   "dévoiler",
+   "mettre en lumière",
+   "divulguer",
+   "révélation"
+  ]
+ },
+ "greek 001735001015000": {
+  "replace": [
+   [
+    "de subsistuts",
+    "de substituts"
+   ]
+  ]
+ },
+ "greek 001761001001000": {
+  "replace": [
+   [
+    "{L:θεμέλιος<SDBG:θεμέλιος:000000>}).",
+    "{L:θεμέλιος<SDBG:θεμέλιος:000000>}."
+   ]
+  ]
+ },
+ "greek 001774001003000": {
+  "replace": [
+   [
+    "comparaison : Ne",
+    "comparaison : \"Ne"
+   ]
+  ]
+ },
+ "greek 001786001002000": {
+  "replace": [
+   [
+    "la contraite",
+    "la contrainte"
+   ]
+  ]
+ },
+ "greek 001807001001000": {
+  "replace": [
+   [
+    "luxure, souvant",
+    "luxure, souvent"
+   ],
+   [
+    "intémpérée.\n",
+    "intempérée."
+   ]
+  ]
+ },
+ "greek 001813001001000": {
+  "replace": [
+   [
+    "communicaiton{N:001}",
+    "communication{N:001}"
+   ]
+  ]
+ },
+ "greek 001825001001000": {
+  "Comments": "Dans un certain nombre de contextes, il y a une idée de soudaineté inattendue, mais celle-ci semble venir de l'ensemble du contexte et ne pas faire partie du sens des mots eux-mêmes.",
+  "AIGenerated": true
+ },
+ "greek 001834001001000": {
+  "Comments": "Dans un certain nombre de contextes, il y a une idée de soudaineté inattendue, mais celle-ci semble venir de l'ensemble du contexte et ne pas faire partie du sens des mots eux-mêmes.",
+  "AIGenerated": true
+ },
+ "greek 001838001001000": {
+  "Glosses": [
+   "luire",
+   "éblouir",
+   "briller",
+   "étinceler"
+  ]
+ },
+ "greek 001839001001000": {
+  "Comments": "Dans un certain nombre de contextes, il y a une idée de soudaineté inattendue, mais celle-ci semble venir de l'ensemble du contexte et ne pas faire partie du sens des mots eux-mêmes.",
+  "AIGenerated": true
+ },
+ "greek 001857001002000": {
+  "replace": [
+   [
+    "en toi.'|Pour",
+    "en toi\".|Pour"
+   ]
+  ]
+ },
+ "greek 001857001005000": {
+  "replace": [
+   [
+    "les ciattions",
+    "les citations"
+   ]
+  ]
+ },
+ "greek 001937001003000": {
+  "replace": [
+   [
+    "{S:04402302800006}.{N:002}.",
+    "{S:04402302800006}.{N:002}"
+   ]
+  ]
+ },
+ "greek 001964001001000": {
+  "replace": [
+   [
+    "d'une assiatnce",
+    "d'une assistance"
+   ]
+  ]
+ },
+ "greek 001973001001000": {
+  "replace": [
+   [
+    " ou complèxe",
+    " ou complexe"
+   ]
+  ]
+ },
+ "greek 001999001001000": {
+  "replace": [
+   [
+    "apirituellement",
+    "spirituellement"
+   ]
+  ]
+ },
+ "greek 002004001001000": {
+  "replace": [
+   [
+    "de dissimiler",
+    "de dissimuler"
+   ]
+  ]
+ },
+ "greek 002007001001000": {
+  "replace": [
+   [
+    "Pour jne autre",
+    "Pour une autre"
+   ]
+  ]
+ },
+ "greek 002071001001000": {
+  "replace": [
+   [
+    "fois aux males",
+    "fois aux mâles"
+   ]
+  ]
+ },
+ "greek 002072001001000": {
+  "replace": [
+   [
+    "fois aux males",
+    "fois aux mâles"
+   ]
+  ]
+ },
+ "greek 002078001001000": {
+  "replace": [
+   [
+    "00100103000000}",
+    "00100103000000})"
+   ]
+  ]
+ },
+ "greek 002083001001000": {
+  "replace": [
+   [
+    "{L:ἐσθίω<SDBG:ἐσθίω:000001>}[b] boire",
+    "{L:ἐσθίω<SDBG:ἐσθίω:000001>}[b] (boire"
+   ],
+   [
+    " ( goulûment",
+    " (goulûment"
+   ]
+  ]
+ },
+ "greek 002090001002000": {
+  "replace": [
+   [
+    "croyants ? Notez",
+    "croyants ?\" Notez"
+   ]
+  ]
+ },
+ "greek 002090001003000": {
+  "replace": [
+   [
+    "l'intérieur (la",
+    "l'intérieur ou la"
+   ],
+   [
+    "intérieure))",
+    "intérieure)"
+   ]
+  ]
+ },
+ "greek 002129002001000": {
+  "replace": [
+   [
+    "temps différe",
+    "temps diffère"
+   ],
+   [
+    "l'auteur interprête",
+    "l'auteur interprète"
+   ]
+  ]
+ },
+ "greek 002147001004000": {
+  "replace": [
+   [
+    "responsabiltés",
+    "responsabilités"
+   ]
+  ]
+ },
+ "greek 002160001001000": {
+  "replace": [
+   [
+    "tempête soufflaant",
+    "tempête soufflant"
+   ]
+  ]
+ },
+ "greek 002183001001000": {
+  "replace": [
+   [
+    "très gentil.",
+    "très gentil\"."
+   ]
+  ]
+ },
+ "greek 002226001001000": {
+  "replace": [
+   [
+    "façon détérminée",
+    "façon déterminée"
+   ]
+  ]
+ },
+ "greek 002227001002000": {
+  "replace": [
+   [
+    "façon détérminée",
+    "façon déterminée"
+   ]
+  ]
+ },
+ "greek 002230001002000": {
+  "Glosses": [
+   "sombres enfers",
+   "ténèbres noires"
+  ]
+ },
+ "greek 002283001001000": {
+  "replace": [
+   [
+    "par ἦχος[a] .",
+    "par ἦχος[a]."
+   ]
+  ]
+ },
+ "greek 002316001002000": {
+  "replace": [
+   [
+    "fondation{N:001}",
+    "fondation{N:002}"
+   ]
+  ]
+ },
+ "greek 002321001001000": {
+  "replace": [
+   [
+    "θεός[a] .|Un",
+    "θεός[a].|Un"
+   ],
+   [
+    "équivalents traductionnels de",
+    "équivalents de traduction de"
+   ],
+   [
+    "traductionnels",
+    "de traduction"
+   ],
+   [
+    "descriptifs : Celui",
+    "descriptifs : \" Celui"
+   ]
+  ]
+ },
+ "greek 002321001004000": {
+  "replace": [
+   [
+    "comparer{L:υἱός<SDBG:υἱός:000004>})",
+    "comparer {L:υἱός<SDBG:υἱός:000004>})"
+   ]
+  ]
+ },
+ "greek 002324001001000": {
+  "Glosses": [
+   "celui qui hait de Dieu",
+   "haïssant Dieu"
+  ]
+ },
+ "greek 002344001002000": {
+  "replace": [
+   [
+    "supposant un élement",
+    "supposant un élément"
+   ]
+  ]
+ },
+ "greek 002345001001000": {
+  "replace": [
+   [
+    "chasser, pièger,",
+    "chasser, piéger,"
+   ]
+  ]
+ },
+ "greek 002349001001000": {
+  "replace": [
+   [
+    "bonnes choses\"",
+    "bonnes choses\")"
+   ]
+  ]
+ },
+ "greek 002368001005000": {
+  "replace": [
+   [
+    "d'où s'excerce",
+    "d'où s'exerce"
+   ]
+  ]
+ },
+ "greek 002371001003000": {
+  "replace": [
+   [
+    "(sens élargé",
+    "(sens élargi"
+   ]
+  ]
+ },
+ "greek 002375001002000": {
+  "replace": [
+   [
+    " odorifiques",
+    " odorantes"
+   ]
+  ]
+ },
+ "greek 002377001001000": {
+  "replace": [
+   [
+    " odorifiques",
+    " odorantes"
+   ]
+  ]
+ },
+ "greek 002378001002000": {
+  "replace": [
+   [
+    "inteprétation",
+    "interprétation"
+   ]
+  ]
+ },
+ "greek 002379001001000": {
+  "replace": [
+   [
+    "débordements fougeux ",
+    "débordements fougueux"
+   ]
+  ]
+ },
+ "greek 002381001001000": {
+  "replace": [
+   [
+    " un portail ",
+    " un portail)"
+   ]
+  ]
+ },
+ "greek 002421001001000": {
+  "replace": [
+   [
+    "inteprétation",
+    "interprétation"
+   ]
+  ]
+ },
+ "greek 002430001001000": {
+  "replace": [
+   [
+    "{L:ἱκανός<SDBG:ἱκανός:000002>}[c] \"adequat\",",
+    "{L:ἱκανός<SDBG:ἱκανός:000002>}[c] \"adéquat\","
+   ]
+  ]
+ },
+ "greek 002445001001000": {
+  "replace": [
+   [
+    "d'un but pour ",
+    "d'un but "
+   ]
+  ]
+ },
+ "greek 002445001002000": {
+  "replace": [
+   [
+    "ont-ils péché ?",
+    "ont-ils péché ?\""
+   ]
+  ]
+ },
+ "greek 002445001003000": {
+  "replace": [
+   [
+    "particuièrement",
+    "particulièrement"
+   ]
+  ]
+ },
+ "greek 002449001001000": {
+  "replace": [
+   [
+    "la secrétion",
+    "la sécrétion"
+   ]
+  ]
+ },
+ "greek 002451001001000": {
+  "Glosses": [
+   "vivre à la façon d'un Juif",
+   "pratiquer le judaïsme"
+  ]
+ },
+ "greek 002452001001000": {
+  "replace": [
+   [
+    "(dérivé de of",
+    "(dérivé de"
+   ]
+  ]
+ },
+ "greek 002453001001000": {
+  "replace": [
+   [
+    "(dérivé de of",
+    "(dérivé de"
+   ]
+  ]
+ },
+ "greek 002454002001000": {
+  "replace": [
+   [
+    "(dérivé de of",
+    "(dérivé de"
+   ]
+  ]
+ },
+ "greek 002454003001000": {
+  "replace": [
+   [
+    "(dérivé de of",
+    "(dérivé de"
+   ]
+  ]
+ },
+ "greek 002487001003000": {
+  "Glosses": [
+   "imiter",
+   "faire comme les autres"
+  ],
+  "DefinitionShort": "(expression idiomatique, litt. : suivre les traces) se comporter de la même manière que quelqu'un d'autre",
+  "AIGenerated": true
+ },
+ "greek 002510001001000": {
+  "replace": [
+   [
+    "que prémière",
+    "que première"
+   ],
+   [
+    "apparaisserait",
+    "apparaîtrait"
+   ],
+   [
+    "Cependant, preserver",
+    "Cependant, préserver"
+   ],
+   [
+    "est préferable",
+    "est préférable"
+   ]
+  ]
+ },
+ "greek 002517001002000": {
+  "replace": [
+   [
+    "d'impuretés .",
+    "d'impuretés."
+   ],
+   [
+    "comme réfletant",
+    "comme reflétant"
+   ],
+   [
+    " bien appélé",
+    " bien appelé"
+   ],
+   [
+    "appelé taboo positif,",
+    "appelé tabou positif,"
+   ],
+   [
+    "saintété.|Dans",
+    "sainteté.|Dans"
+   ],
+   [
+    "négatif taboo",
+    "négatif tabou"
+   ],
+   [
+    "être considéréé",
+    "être considérée"
+   ],
+   [
+    "innaceptable",
+    "inacceptable"
+   ]
+  ]
+ },
+ "greek 002517001003000": {
+  "replace": [
+   [
+    "plus précisement en",
+    "plus précisément en"
+   ],
+   [
+    " précisement",
+    " précisément"
+   ]
+  ]
+ },
+ "greek 002518001001000": {
+  "replace": [
+   [
+    "d'impuretés .",
+    "d'impuretés."
+   ],
+   [
+    "comme réfletant",
+    "comme reflétant"
+   ],
+   [
+    " bien appélé",
+    " bien appelé"
+   ],
+   [
+    "appelé taboo",
+    "appelé tabou"
+   ],
+   [
+    "de saintété.",
+    "de sainteté."
+   ]
+  ]
+ },
+ "greek 002519001002000": {
+  "replace": [
+   [
+    "Dieu\". .’|Dans",
+    "Dieu\".|Dans"
+   ]
+  ]
+ },
+ "greek 002520001001000": {
+  "replace": [
+   [
+    "d'impuretés .",
+    "d'impuretés."
+   ],
+   [
+    "comme réfletant",
+    "comme reflétant"
+   ],
+   [
+    " bien appélé",
+    " bien appelé"
+   ],
+   [
+    "appelé taboo",
+    "appelé tabou"
+   ],
+   [
+    "de saintété.",
+    "de sainteté."
+   ]
+  ]
+ },
+ "greek 002521001001000": {
+  "replace": [
+   [
+    "les matérieux",
+    "les matériaux"
+   ]
+  ]
+ },
+ "greek 002522001001000": {
+  "Glosses": [
+   "s'asseoir",
+   "siéger",
+   "être assis"
+  ]
+ },
+ "greek 002527001001000": {
+  "Glosses": [
+   "s'asseoir",
+   "siéger",
+   "être assis"
+  ]
+ },
+ "greek 002529001001000": {
+  "Glosses": [
+   "s'asseoir",
+   "siéger",
+   "être assis"
+  ]
+ },
+ "greek 002531001001000": {
+  "replace": [
+   [
+    "quelqu'un : \"Tu",
+    "quelqu'un : 'Tu"
+   ],
+   [
+    "aux autres\".",
+    "aux autres'\"."
+   ]
+  ]
+ },
+ "greek 002546001001000": {
+  "replace": [
+   [
+    " nécéssaire.",
+    " nécessaire."
+   ],
+   [
+    "Par example ",
+    "Par exemple "
+   ],
+   [
+    " à recolter,",
+    " à récolter,"
+   ],
+   [
+    "mais qui esr",
+    "mais qui est"
+   ],
+   [
+    "example,<br>\"quand",
+    "exemple,<br>\"quand"
+   ],
+   [
+    "livré\" .|Bien",
+    "livré\".|Bien"
+   ],
+   [
+    " de language",
+    " de langage"
+   ],
+   [
+    " simplesment",
+    " simplement"
+   ],
+   [
+    "(littérallement",
+    "(littéralement"
+   ]
+  ]
+ },
+ "greek 002546001004000": {
+  "replace": [
+   [
+    "{S:04402402500044} simplesment comme",
+    "{S:04402402500044} simplement comme"
+   ],
+   [
+    "une \"ocasion\"",
+    "une \"occasion\""
+   ],
+   [
+    " simplesment",
+    " simplement"
+   ],
+   [
+    "t'appelerai\". ",
+    "t'appellerai\"."
+   ]
+  ]
+ },
+ "greek 002547001002000": {
+  "replace": [
+   [
+    " pas simples",
+    " pas simple"
+   ],
+   [
+    " désignances",
+    " désignations"
+   ],
+   [
+    "telles comme \"",
+    "telles que \""
+   ],
+   [
+    "Par example,",
+    "Par exemple,"
+   ],
+   [
+    " l'authorité",
+    " l'autorité"
+   ]
+  ]
+ },
+ "greek 002555001002000": {
+  "replace": [
+   [
+    "trouver un moyer",
+    "trouver un moyen"
+   ]
+  ]
+ },
+ "greek 002557001001000": {
+  "replace": [
+   [
+    " injustifier",
+    " injustifiée"
+   ]
+  ]
+ },
+ "greek 002568001001000": {
+  "replace": [
+   [
+    "tiges séches",
+    "tiges sèches"
+   ],
+   [
+    " précisement",
+    " précisément"
+   ]
+  ]
+ },
+ "greek 002570001004000": {
+  "replace": [
+   [
+    " simplesment",
+    " simplement"
+   ],
+   [
+    "nouvelle à les",
+    "nouvelle aux"
+   ],
+   [
+    "gens là-bas.",
+    "gens là-bas\"."
+   ]
+  ]
+ },
+ "greek 002579001001000": {
+  "replace": [
+   [
+    "été imprunté",
+    "été emprunté"
+   ],
+   [
+    "deux prémières",
+    "deux premières"
+   ],
+   [
+    " simplesment",
+    " simplement"
+   ],
+   [
+    "simplement appélé",
+    "simplement appelé"
+   ],
+   [
+    "bossu\". Cépendant,",
+    "bossu\". Cependant,"
+   ],
+   [
+    "des nombreaux",
+    "des nombreux"
+   ],
+   [
+    "cela n'etait",
+    "cela n'était"
+   ],
+   [
+    " comme \"vest",
+    " comme \"veste"
+   ]
+  ]
+ },
+ "greek 002580001001000": {
+  "replace": [
+   [
+    "les minérais",
+    "les minerais"
+   ]
+  ]
+ },
+ "greek 002582001001000": {
+  "replace": [
+   [
+    "santé et vigor,",
+    "santé et vigueur,"
+   ],
+   [
+    " précisement",
+    " précisément"
+   ],
+   [
+    "faiblesse. Fréquement",
+    "faiblesse. Fréquemment"
+   ],
+   [
+    " inserction,",
+    " insertion,"
+   ]
+  ]
+ },
+ "greek 002592001005000": {
+  "replace": [
+   [
+    "Cette expréssion",
+    "Cette expression"
+   ]
+  ]
+ },
+ "greek 002592001009000": {
+  "replace": [
+   [
+    "puisse réproduire",
+    "puisse reproduire"
+   ],
+   [
+    "de quelqu'un est",
+    "de quelqu'un\" est"
+   ]
+  ]
+ },
+ "greek 002594001001000": {
+  "replace": [
+   [
+    "fruit pulpeau",
+    "fruit pulpeux"
+   ],
+   [
+    "les bananas,",
+    "les bananes,"
+   ],
+   [
+    "dans chanque",
+    "dans chaque"
+   ],
+   [
+    "applicable au context",
+    "applicable au contexte"
+   ]
+  ]
+ },
+ "greek 002594001007000": {
+  "replace": [
+   [
+    "donne) le maturité",
+    "donne) la maturité"
+   ]
+  ]
+ },
+ "greek 002605001001000": {
+  "replace": [
+   [
+    "un prejudice",
+    "un préjudice"
+   ]
+  ]
+ },
+ "greek 002606001001000": {
+  "replace": [
+   [
+    "l'équivalent de of ",
+    "l'équivalent de "
+   ],
+   [
+    "βεβαρημένοι (or",
+    "βεβαρημένοι (ou"
+   ]
+  ]
+ },
+ "greek 002624001001000": {
+  "Glosses": [
+   "se rendre maître de",
+   "rendre esclave de",
+   "faire que quelqu'un soit asservi à",
+   "traiter comme un esclave"
+  ]
+ },
+ "greek 002632001003000": {
+  "replace": [
+   [
+    "être récliné",
+    "être allongé"
+   ],
+   [
+    " se récliner ",
+    " s'allonger "
+   ],
+   [
+    " simplesment",
+    " simplement"
+   ],
+   [
+    "position réclinable",
+    "position allongée"
+   ],
+   [
+    " extremement",
+    " extrêmement"
+   ],
+   [
+    "\"se récliner",
+    "\"s'allonger"
+   ],
+   [
+    " conotations",
+    " connotations"
+   ],
+   [
+    "‘se récliner",
+    "‘s'allonger"
+   ]
+  ]
+ },
+ "greek 002637001001000": {
+  "replace": [
+   [
+    "apparaîssent",
+    "apparaissent"
+   ],
+   [
+    "une innondation qui",
+    "une inondation qui"
+   ],
+   [
+    " innondation",
+    " inondation"
+   ]
+  ]
+ },
+ "greek 002638001001000": {
+  "replace": [
+   [
+    "apparaîssent",
+    "apparaissent"
+   ],
+   [
+    "une innondation qui",
+    "une inondation qui"
+   ],
+   [
+    " innondation",
+    " inondation"
+   ]
+  ]
+ },
+ "greek 002653001001000": {
+  "replace": [
+   [
+    "tuer en jettant",
+    "tuer en jetant"
+   ]
+  ]
+ },
+ "greek 002654001001000": {
+  "replace": [
+   [
+    "nouveau \"ou\"",
+    "nouveau un » ou «"
+   ],
+   [
+    " séparation.",
+    " séparation"
+   ],
+   [
+    "séparation \"Un",
+    "séparation ». Un"
+   ]
+  ]
+ },
+ "greek 002655001001000": {
+  "replace": [
+   [
+    "nouveau \"ou\"",
+    "nouveau un » ou «"
+   ],
+   [
+    " séparation.",
+    " séparation"
+   ],
+   [
+    "séparation \"Un",
+    "séparation ». Un"
+   ]
+  ]
+ },
+ "greek 002694001001000": {
+  "replace": [
+   [
+    "{L:κατασκοπέω<SDBG:κατασκοπέω:000000>}) )",
+    "{L:κατασκοπέω<SDBG:κατασκοπέω:000000>})"
+   ]
+  ]
+ },
+ "greek 002707001001000": {
+  "DefinitionShort": "faire l'expérience de, avec l'idée que quelque chose a été accordé",
+  "AIGenerated": true
+ },
+ "greek 002713001001000": {
+  "replace": [
+   [
+    "nombreuses societés",
+    "nombreuses sociétés"
+   ],
+   [
+    "cassificateur",
+    "classificateur"
+   ],
+   [
+    " simplesment",
+    " simplement"
+   ]
+  ]
+ },
+ "greek 002745001002000": {
+  "replace": [
+   [
+    "xtension vers",
+    "extension vers"
+   ]
+  ]
+ },
+ "greek 002746001001000": {
+  "replace": [
+   [
+    "la discusion",
+    "la discussion"
+   ]
+  ]
+ },
+ "greek 002768001004000": {
+  "replace": [
+   [
+    "{L:κενός<SDBG:κενός:000004>} and",
+    "{L:κενός<SDBG:κενός:000004>} et"
+   ]
+  ]
+ },
+ "greek 002768001005000": {
+  "Glosses": [
+   "erroné",
+   "manquant de véracité"
+  ]
+ },
+ "greek 002771001002000": {
+  "replace": [
+   [
+    "{κέντρον}[b]",
+    "κέντρον[b]"
+   ],
+   [
+    "πρὸς {κέντρον}",
+    "πρὸς κέντρον"
+   ]
+  ]
+ },
+ "greek 002779001002000": {
+  "replace": [
+   [
+    "{L:κεράννυμι<SDBG:κεράννυμι:000000>}). ,",
+    "{L:κεράννυμι<SDBG:κεράννυμι:000000>}),"
+   ]
+  ]
+ },
+ "greek 002783001001000": {
+  "replace": [
+   [
+    "dérivé de ",
+    "(dérivé de "
+   ],
+   [
+    "{{L:κερδαίνω<SDBG:κερδαίνω:000000>}}[a]",
+    "{L:κερδαίνω<SDBG:κερδαίνω:000000>}[a]"
+   ],
+   [
+    "gain moneatire",
+    "gain monétaire"
+   ],
+   [
+    "faire reférence",
+    "faire référence"
+   ]
+  ]
+ },
+ "greek 002787001004000": {
+  "replace": [
+   [
+    "se coucher Dans",
+    "se coucher\". Dans"
+   ]
+  ]
+ },
+ "greek 002789001001000": {
+  "replace": [
+   [
+    "exemple, 'letter ,",
+    "exemple, 'letter,"
+   ]
+  ]
+ },
+ "greek 002799001001000": {
+  "replace": [
+   [
+    "{{L:Πέτρος<SDBG:Πέτρος:000000>}}",
+    "{L:Πέτρος<SDBG:Πέτρος:000000>}"
+   ]
+  ]
+ },
+ "greek 002800001002000": {
+  "replace": [
+   [
+    "tout receptacle",
+    "tout réceptacle"
+   ],
+   [
+    " qu'élaboré,",
+    " qu'élaboré"
+   ],
+   [
+    "qu'élaboré fait référence",
+    "qu'élaboré (fait référence"
+   ]
+  ]
+ },
+ "greek 002805001001000": {
+  "replace": [
+   [
+    "être dans un",
+    "être dans une"
+   ],
+   [
+    " ciconstance",
+    " circonstance"
+   ]
+  ]
+ },
+ "greek 002814001001000": {
+  "replace": [
+   [
+    "briser le pain. ",
+    "briser le pain)"
+   ]
+  ]
+ },
+ "greek 002815001001000": {
+  "replace": [
+   [
+    "{{L:κλάω<SDBG:κλάω:000000>}}",
+    "{L:κλάω<SDBG:κλάω:000000>}"
+   ],
+   [
+    "résulte d'une",
+    "résulte de"
+   ],
+   [
+    " de action  ",
+    " de l'action de rompre"
+   ]
+  ]
+ },
+ "greek 002816001001000": {
+  "replace": [
+   [
+    "{{L:Καῦδα<SDBG:Καῦδα:000000>}},",
+    "{L:Καῦδα<SDBG:Καῦδα:000000>},"
+   ]
+  ]
+ },
+ "greek 002820001001000": {
+  "replace": [
+   [
+    "partage du pain",
+    "partage du pain)"
+   ]
+  ]
+ },
+ "greek 002820001002000": {
+  "replace": [
+   [
+    "du contexte. ",
+    "du contexte. « "
+   ]
+  ]
+ },
+ "greek 002821001001000": {
+  "replace": [
+   [
+    "de l'abîme. '",
+    "de l'abîme\"."
+   ]
+  ]
+ },
+ "greek 002828001001000": {
+  "Glosses": [
+   "branche (principalement de branches de vignes)"
+  ]
+ },
+ "greek 002829001001000": {
+  "replace": [
+   [
+    "un memebre de",
+    "un membre de"
+   ]
+  ]
+ },
+ "greek 002834001001000": {
+  "replace": [
+   [
+    "supernatural",
+    "surnaturel"
+   ]
+  ]
+ },
+ "greek 002835001003000": {
+  "replace": [
+   [
+    "fut appélé.'",
+    "fut appelé\"."
+   ],
+   [
+    "que se référe ",
+    "que se réfère "
+   ]
+  ]
+ },
+ "greek 002836001001000": {
+  "Glosses": [
+   "appelé"
+  ],
+  "replace": [
+   [
+    " été appélé ",
+    " été appelé"
+   ],
+   [
+    "{L:προσκαλέω<SDBG:προσκαλέω:000001>} and",
+    "{L:προσκαλέω<SDBG:προσκαλέω:000001>} et"
+   ],
+   [
+    "être necéssaire",
+    "être nécessaire"
+   ],
+   [
+    "ajustement semantique",
+    "ajustement sémantique"
+   ],
+   [
+    " κλητός[a] .",
+    " κλητός[a]."
+   ],
+   [
+    "Par example,",
+    "Par exemple,"
+   ]
+  ]
+ },
+ "greek 002836001002000": {
+  "replace": [
+   [
+    "rélatif à avoir",
+    "relatif à avoir"
+   ],
+   [
+    "certains problémes",
+    "certains problèmes"
+   ]
+  ]
+ },
+ "greek 002837001001000": {
+  "replace": [
+   [
+    "plantes séches",
+    "plantes sèches"
+   ],
+   [
+    " lieu chaufé",
+    " lieu chauffé"
+   ]
+  ]
+ },
+ "greek 002839001001000": {
+  "replace": [
+   [
+    "Dans un cetain",
+    "Dans un certain"
+   ],
+   [
+    "pouvaient se réposer",
+    "pouvaient se reposer"
+   ]
+  ]
+ },
+ "greek 002841001001000": {
+  "replace": [
+   [
+    "Dans un cetain",
+    "Dans un certain"
+   ],
+   [
+    "pouvaient se réposer",
+    "pouvaient se reposer"
+   ]
+  ]
+ },
+ "greek 002842001004000": {
+  "replace": [
+   [
+    "voir{L:κλίνω<SDBG:κλίνω:000002>},",
+    "voir {L:κλίνω<SDBG:κλίνω:000002>},"
+   ]
+  ]
+ },
+ "greek 002848001001000": {
+  "replace": [
+   [
+    "une expression,",
+    "(une expression,"
+   ],
+   [
+    "vis-à-vis de l’ouïe,",
+    "vis-à-vis de l’ouïe)"
+   ]
+  ]
+ },
+ "greek 002851001003000": {
+  "replace": [
+   [
+    "\"compassion\".",
+    "\"compassion\","
+   ],
+   [
+    "\"compassion\", , 'selon",
+    "\"compassion\", selon"
+   ]
+  ]
+ },
+ "greek 002851001005000": {
+  "replace": [
+   [
+    "comme \"hereuse",
+    "comme \"heureuse"
+   ],
+   [
+    "référence litérale",
+    "référence littérale"
+   ]
+  ]
+ },
+ "greek 002852001002000": {
+  "replace": [
+   [
+    "une extension",
+    "(une extension"
+   ]
+  ]
+ },
+ "greek 002854001004000": {
+  "replace": [
+   [
+    " mutuel (see",
+    " mutuel (voir"
+   ]
+  ]
+ },
+ "greek 002858001001000": {
+  "replace": [
+   [
+    "{{L:κοινωνέω<SDBG:κοινωνέω:000000>}}[a]",
+    "{L:κοινωνέω<SDBG:κοινωνέω:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 002865001001000": {
+  "Glosses": [
+   "discours flatteur, flatterie"
+  ]
+ },
+ "greek 002866001001000": {
+  "replace": [
+   [
+    " punition. ,",
+    " punition,"
+   ]
+  ]
+ },
+ "greek 002868001001000": {
+  "replace": [
+   [
+    "une assocation",
+    "une association"
+   ]
+  ]
+ },
+ "greek 002877001001000": {
+  "replace": [
+   [
+    "pousser\"  ou '",
+    "pousser\"  ou \""
+   ]
+  ]
+ },
+ "greek 002879001002000": {
+  "replace": [
+   [
+    "l'experience",
+    "l'expérience"
+   ]
+  ]
+ },
+ "greek 002879001004000": {
+  "replace": [
+   [
+    "précedemment",
+    "précédemment"
+   ]
+  ]
+ },
+ "greek 002883001001000": {
+  "replace": [
+   [
+    "en reférence",
+    "en référence"
+   ]
+  ]
+ },
+ "greek 002886001001000": {
+  "Glosses": [
+   "un travail dur, labeur, travailler dur, peiner, travailler"
+  ]
+ },
+ "greek 002887001002000": {
+  "replace": [
+   [
+    " carcatérisé",
+    " caractérisé"
+   ]
+  ]
+ },
+ "greek 002888001001000": {
+  "replace": [
+   [
+    "dérivé de ",
+    "(dérivé de "
+   ],
+   [
+    "{{L:κόπριον<SDBG:κόπριον:000000>}}",
+    "{L:κόπριον<SDBG:κόπριον:000000>}"
+   ]
+  ]
+ },
+ "greek 002891001001000": {
+  "replace": [
+   [
+    " à se nourir",
+    " à se nourrir"
+   ]
+  ]
+ },
+ "greek 002896001002000": {
+  "replace": [
+   [
+    "suffisament,",
+    "suffisamment,"
+   ]
+  ]
+ },
+ "greek 002897001001000": {
+  "replace": [
+   [
+    "dériivé de ",
+    "(dérivé de "
+   ],
+   [
+    "{{L:Κόρινθος<SDBG:Κόρινθος:000000>}}",
+    "{L:Κόρινθος<SDBG:Κόρινθος:000000>}"
+   ]
+  ]
+ },
+ "greek 002899001001000": {
+  "replace": [
+   [
+    "Pierre a préché ",
+    "Pierre a prêché"
+   ]
+  ]
+ },
+ "greek 002900001001000": {
+  "replace": [
+   [
+    "mesure hébraique",
+    "mesure hébraïque"
+   ]
+  ]
+ },
+ "greek 002901001001000": {
+  "Glosses": [
+   "embellir, orner, décorer, ornement"
+  ]
+ },
+ "greek 002905001001000": {
+  "replace": [
+   [
+    " que structure",
+    " structure"
+   ]
+  ]
+ },
+ "greek 002907001001000": {
+  "replace": [
+   [
+    "position réclinée ",
+    "position allongée"
+   ]
+  ]
+ },
+ "greek 002915001001000": {
+  "replace": [
+   [
+    "long vétement",
+    "long vêtement"
+   ],
+   [
+    "du vêtement .",
+    "du vêtement."
+   ]
+  ]
+ },
+ "greek 002915001002000": {
+  "replace": [
+   [
+    "leur vétement",
+    "leur vêtement"
+   ]
+  ]
+ },
+ "greek 002916001001000": {
+  "replace": [
+   [
+    "dérivé de ",
+    "(dérivé de "
+   ],
+   [
+    "{{L:κράτος<SDBG:κράτος:000000>}}[a]",
+    "{L:κράτος<SDBG:κράτος:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 002919001001000": {
+  "replace": [
+   [
+    "avoir un status",
+    "avoir un statut"
+   ],
+   [
+    "et authorité,",
+    "et autorité,"
+   ]
+  ]
+ },
+ "greek 002923001001000": {
+  "replace": [
+   [
+    "comme norriture ",
+    "comme nourriture"
+   ]
+  ]
+ },
+ "greek 002927001001000": {
+  "replace": [
+   [
+    "{{L:Κρήτη<SDBG:Κρήτη:000000>}}",
+    "{L:Κρήτη<SDBG:Κρήτη:000000>}"
+   ]
+  ]
+ },
+ "greek 002934001006000": {
+  "Glosses": [
+   "juger coupable",
+   "condamner",
+   "condamnation"
+  ],
+  "AIGenerated": true
+ },
+ "greek 002935001006000": {
+  "replace": [
+   [
+    "soient justes. '",
+    "soient justes»."
+   ]
+  ]
+ },
+ "greek 002939001001000": {
+  "Glosses": [
+   "apte à juger, avoir la capacité d'émettre un jugement"
+  ],
+  "replace": [
+   [
+    "dérivé de {L:κρίνω<SDBG:κρίνω:000004>}[e]",
+    "(dérivé de {L:κρίνω<SDBG:κρίνω:000004>}[e]"
+   ],
+   [
+    "qui relevent",
+    "qui relèvent"
+   ]
+  ]
+ },
+ "greek 002942001002000": {
+  "replace": [
+   [
+    "phrases ὁ ἔσω and",
+    "phrases ὁ ἔσω et"
+   ]
+  ]
+ },
+ "greek 002943001001000": {
+  "Glosses": [
+   "garder sauve, faire protéger, protéger, cacher"
+  ]
+ },
+ "greek 002948001001000": {
+  "replace": [
+   [
+    "acquerir la ",
+    "acquérir la "
+   ]
+  ]
+ },
+ "greek 002948001003000": {
+  "replace": [
+   [
+    "un euphemisme",
+    "un euphémisme"
+   ]
+  ]
+ },
+ "greek 002951001001000": {
+  "replace": [
+   [
+    "dérivé de ",
+    "(dérivé de "
+   ],
+   [
+    "{{L:κτάομαι<SDBG:κτάομαι:000000>}}",
+    "{L:κτάομαι<SDBG:κτάομαι:000000>}"
+   ]
+  ]
+ },
+ "greek 002955001001000": {
+  "replace": [
+   [
+    "dérivé de ",
+    "(dérivé de "
+   ],
+   [
+    "{{L:κτίζω<SDBG:κτίζω:000000>}}",
+    "{L:κτίζω<SDBG:κτίζω:000000>}"
+   ]
+  ]
+ },
+ "greek 002956001001000": {
+  "replace": [
+   [
+    "littéralement reférence",
+    "littéralement référence"
+   ]
+  ]
+ },
+ "greek 002961001001000": {
+  "replace": [
+   [
+    "être extemement",
+    "être extrêmement"
+   ],
+   [
+    "usuellement necessaire",
+    "usuellement nécessaire"
+   ]
+  ]
+ },
+ "greek 002979001003000": {
+  "replace": [
+   [
+    "dirige et excerce",
+    "dirige et exerce"
+   ]
+  ]
+ },
+ "greek 002980001001000": {
+  "replace": [
+   [
+    "(derivé de {L:κύριος<SDBG:κύριος:000002>}[c]",
+    "(dérivé de {L:κύριος<SDBG:κύριος:000002>}[c]"
+   ],
+   [
+    "termes de reglès",
+    "termes de règles"
+   ]
+  ]
+ },
+ "greek 002981001001000": {
+  "replace": [
+   [
+    "n'existe pas",
+    "n'existe pas\""
+   ],
+   [
+    "n'existe pas\" »ou,",
+    "n'existe pas\" ou,"
+   ],
+   [
+    "certaines langues,«",
+    "certaines langues,"
+   ],
+   [
+    "langues, si un",
+    "langues, \"si un"
+   ],
+   [
+    "le délier ».",
+    "le délier\"."
+   ]
+  ]
+ },
+ "greek 002981001002000": {
+  "replace": [
+   [
+    "quelqu'un reconaisse",
+    "quelqu'un reconnaisse"
+   ]
+  ]
+ },
+ "greek 002983001001000": {
+  "Glosses": [
+   "corps mort, cadavre"
+  ],
+  "replace": [
+   [
+    "spéciallement",
+    "spécialement"
+   ]
+  ]
+ },
+ "greek 003000001001000": {
+  "replace": [
+   [
+    "expression (araméene)",
+    "expression (araméenne)"
+   ]
+  ]
+ },
+ "greek 003001001004000": {
+  "Glosses": [
+   "recevoir (avec intérêt), récolter (les taxes)"
+  ],
+  "replace": [
+   [
+    "recolter ce ",
+    "récolter ce "
+   ]
+  ]
+ },
+ "greek 003001001007000": {
+  "replace": [
+   [
+    "élargi au figure",
+    "élargi au figuré"
+   ]
+  ]
+ },
+ "greek 003001001010000": {
+  "replace": [
+   [
+    "mettre un pièce",
+    "mettre une pièce"
+   ],
+   [
+    " de vetêment",
+    " de vêtement"
+   ]
+  ]
+ },
+ "greek 003001001016000": {
+  "replace": [
+   [
+    "impossible.. ",
+    "impossible."
+   ]
+  ]
+ },
+ "greek 003004001003000": {
+  "replace": [
+   [
+    " esplendide,",
+    " splendide,"
+   ],
+   [
+    "superfitiel ",
+    "superficiel"
+   ]
+  ]
+ },
+ "greek 003006001001000": {
+  "Glosses": [
+   "de façon luxueuse, avec ostentation, exhibant"
+  ]
+ },
+ "greek 003008001001000": {
+  "Glosses": [
+   "passer inaperçu",
+   "rester caché"
+  ]
+ },
+ "greek 003008001003000": {
+  "replace": [
+   [
+    "puisse échaper",
+    "puisse échapper"
+   ]
+  ]
+ },
+ "greek 003009001001000": {
+  "replace": [
+   [
+    "roc ou créusé",
+    "roc ou creusé"
+   ]
+  ]
+ },
+ "greek 003011001001000": {
+  "replace": [
+   [
+    "dérivé de {L:Λαοδίκεια<SDBG:Λαοδίκεια:000000>}",
+    "(dérivé de {L:Λαοδίκεια<SDBG:Λαοδίκεια:000000>}"
+   ],
+   [
+    " ‘Laodicée,’",
+    " ‘Laodicée’,"
+   ]
+  ]
+ },
+ "greek 003019001001000": {
+  "Glosses": [
+   "Lebbée"
+  ],
+  "replace": [
+   [
+    "générallement",
+    "généralement"
+   ]
+  ]
+ },
+ "greek 003023001001000": {
+  "Glosses": [
+   "reste, petite partie"
+  ],
+  "replace": [
+   [
+    " qui contine",
+    " qui continue"
+   ]
+  ]
+ },
+ "greek 003024001001000": {
+  "replace": [
+   [
+    "( cest-à-dire",
+    "(c'est-à-dire"
+   ],
+   [
+    "contours ruguex",
+    "contours rugueux"
+   ]
+  ]
+ },
+ "greek 003035001001000": {
+  "replace": [
+   [
+    "({S:04100201400008}, apparat. ",
+    "({S:04100201400008}, apparat)"
+   ]
+  ]
+ },
+ "greek 003036001001000": {
+  "Glosses": [
+   "Lévi"
+  ],
+  "DefinitionShort": "autre forme de Λευί[a], {D:93.231} ({S:04100301800034}, apparat critique)",
+  "AIGenerated": true
+ },
+ "greek 003043001001000": {
+  "Glosses": [
+   "lion"
+  ],
+  "replace": [
+   [
+    " ; les males",
+    " ; les mâles"
+   ]
+  ]
+ },
+ "greek 003049001001000": {
+  "replace": [
+   [
+    "dégré général,",
+    "degré général,"
+   ]
+  ]
+ },
+ "greek 003054001001000": {
+  "replace": [
+   [
+    "tuer en jettant",
+    "tuer en jetant"
+   ]
+  ]
+ },
+ "greek 003056001001000": {
+  "replace": [
+   [
+    "tuer en jettant",
+    "tuer en jetant"
+   ]
+  ]
+ },
+ "greek 003061001001000": {
+  "replace": [
+   [
+    " Génésareth)",
+    " Gennésareth)"
+   ]
+  ]
+ },
+ "greek 003065001001000": {
+  "Glosses": [
+   "splendide, luxueux, somptueux"
+  ]
+ },
+ "greek 003073001002000": {
+  "replace": [
+   [
+    "et falacieux,",
+    "et fallacieux,"
+   ]
+  ]
+ },
+ "greek 003074001001000": {
+  "Glosses": [
+   "querelle des mots, argumentation sur les mots"
+  ]
+ },
+ "greek 003075001001000": {
+  "Glosses": [
+   "querelle des mots, argumenter sur les mots"
+  ]
+ },
+ "greek 003080001001000": {
+  "replace": [
+   [
+    "dérivé de {L:λοιδορέω<SDBG:λοιδορέω:000000>}",
+    "(dérivé de {L:λοιδορέω<SDBG:λοιδορέω:000000>}"
+   ]
+  ]
+ },
+ "greek 003082001004000": {
+  "Glosses": [
+   "finalement, en résumé",
+   "enfin",
+   "au-delà de ça"
+  ]
+ },
+ "greek 003092001001000": {
+  "replace": [
+   [
+    "sauvage quadripède",
+    "sauvage quadrupède"
+   ]
+  ]
+ },
+ "greek 003093001002000": {
+  "replace": [
+   [
+    "l'église.'|Il",
+    "l'église\".|Il"
+   ]
+  ]
+ },
+ "greek 003094001001000": {
+  "replace": [
+   [
+    "{{L:λύπη<SDBG:λύπη:000000>}}[b]",
+    "{L:λύπη<SDBG:λύπη:000000>}[b]"
+   ]
+  ]
+ },
+ "greek 003114001001000": {
+  "replace": [
+   [
+    "{{L:Μαγαδάν<SDBG:Μαγαδάν:000000>}},",
+    "{L:Μαγαδάν<SDBG:Μαγαδάν:000000>},"
+   ],
+   [
+    "{{L:Μαγδαλά<SDBG:Μαγδαλά:000000>}},",
+    "{L:Μαγδαλά<SDBG:Μαγδαλά:000000>},"
+   ]
+  ]
+ },
+ "greek 003115001001000": {
+  "replace": [
+   [
+    "femme de Magdala",
+    "femme de Magdala)"
+   ]
+  ]
+ },
+ "greek 003120001001000": {
+  "replace": [
+   [
+    "dimensions séculiaire",
+    "dimensions séculières"
+   ]
+  ]
+ },
+ "greek 003123001002000": {
+  "replace": [
+   [
+    "\"les exhoter",
+    "\"les exhorter"
+   ]
+  ]
+ },
+ "greek 003131001001000": {
+  "Glosses": [
+   "considérer comme heureux, considérer comme chanceux"
+  ]
+ },
+ "greek 003133001001000": {
+  "replace": [
+   [
+    "traduire 'vous",
+    "traduire \"vous"
+   ]
+  ]
+ },
+ "greek 003137001001000": {
+  "replace": [
+   [
+    "{L:εἰς<SDBG:εἰς:000000>}).",
+    "{L:εἰς<SDBG:εἰς:000000>}."
+   ]
+  ]
+ },
+ "greek 003141001001000": {
+  "replace": [
+   [
+    "(derivatif de",
+    "(dérivé de"
+   ]
+  ]
+ },
+ "greek 003142001001000": {
+  "replace": [
+   [
+    "une duration",
+    "une durée"
+   ]
+  ]
+ },
+ "greek 003142001002000": {
+  "replace": [
+   [
+    " quelquonque",
+    " quelconque"
+   ]
+  ]
+ },
+ "greek 003143001001000": {
+  "replace": [
+   [
+    "une duration",
+    "une durée"
+   ]
+  ]
+ },
+ "greek 003147001001000": {
+  "replace": [
+   [
+    "point très élévé",
+    "point très élevé"
+   ]
+  ]
+ },
+ "greek 003150001001000": {
+  "replace": [
+   [
+    "possible conotation",
+    "possible connotation"
+   ],
+   [
+    "d'afféction) ",
+    "d'affection)"
+   ]
+  ]
+ },
+ "greek 003154001001000": {
+  "Glosses": [
+   "apprendre, être instruit, être enseigné"
+  ]
+ },
+ "greek 003154001002000": {
+  "replace": [
+   [
+    "de refléxion ",
+    "de réflexion"
+   ]
+  ]
+ },
+ "greek 003154001003000": {
+  "replace": [
+   [
+    "(voir{L:μανθάνω<SDBG:μανθάνω:000000>}).",
+    "(voir"
+   ],
+   [
+    "‘apprendre’ (voir ",
+    "‘apprendre’ (voir {L:μανθάνω<SDBG:μανθάνω:000000>})."
+   ]
+  ]
+ },
+ "greek 003157001001000": {
+  "replace": [
+   [
+    "un prédicteur",
+    "un devin"
+   ]
+  ]
+ },
+ "greek 003162001004000": {
+  "replace": [
+   [
+    " mère de of ",
+    " mère de "
+   ]
+  ]
+ },
+ "greek 003184001002000": {
+  "Glosses": [
+   "guerre",
+   "combat",
+   "conflit"
+  ]
+ },
+ "greek 003184001005000": {
+  "replace": [
+   [
+    "avoir la facuté",
+    "avoir la faculté"
+   ]
+  ]
+ },
+ "greek 003193001001000": {
+  "replace": [
+   [
+    "large, implicant",
+    "large, impliquant"
+   ]
+  ]
+ },
+ "greek 003193001004000": {
+  "replace": [
+   [
+    "à être gradn",
+    "à être grand"
+   ],
+   [
+    "termes de status ",
+    "termes de statut"
+   ]
+  ]
+ },
+ "greek 003193001006000": {
+  "replace": [
+   [
+    "un dégré qui",
+    "un degré qui"
+   ]
+  ]
+ },
+ "greek 003193001007000": {
+  "replace": [
+   [
+    "statut élévé",
+    "statut élevé"
+   ]
+  ]
+ },
+ "greek 003193001010000": {
+  "replace": [
+   [
+    "une duration",
+    "une durée"
+   ]
+  ]
+ },
+ "greek 003198001003000": {
+  "replace": [
+   [
+    "changement complèt",
+    "changement complet"
+   ]
+  ]
+ },
+ "greek 003198001004000": {
+  "replace": [
+   [
+    "transference",
+    "transfert"
+   ]
+  ]
+ },
+ "greek 003202001002000": {
+  "replace": [
+   [
+    " bière ((les",
+    " bière (les"
+   ],
+   [
+    "implication ur",
+    "implication sur"
+   ]
+  ]
+ },
+ "greek 003210001001000": {
+  "replace": [
+   [
+    "est subsequent",
+    "est subséquent"
+   ]
+  ]
+ },
+ "greek 003210001002000": {
+  "replace": [
+   [
+    " inevitable,",
+    " inévitable,"
+   ],
+   [
+    "dévéloppements",
+    "développements"
+   ]
+  ]
+ },
+ "greek 003212001003000": {
+  "DefinitionShort": "le père d'Aminadam dans la généalogie de Jésus ({S:04200303300000}, apparat critique)",
+  "AIGenerated": true
+ },
+ "greek 003214001002000": {
+  "replace": [
+   [
+    "{L:μεμβράνα<SDBG:μεμβράνα:000000>}[a])",
+    "{L:μεμβράνα<SDBG:μεμβράνα:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 003216001001000": {
+  "replace": [
+   [
+    "une tendence",
+    "une tendance"
+   ],
+   [
+    "de constament",
+    "de constamment"
+   ]
+  ]
+ },
+ "greek 003217001001000": {
+  "Comments": "Souvent, ce mot n'est pas traduit.",
+  "AIGenerated": true
+ },
+ "greek 003217001005000": {
+  "Glosses": [
+   "d'une part … mais d'autre part"
+  ],
+  "DefinitionShort": "marqueur d'ensembles d'éléments opposés les uns aux autres",
+  "AIGenerated": true
+ },
+ "greek 003217001006000": {
+  "Glosses": [
+   "d'une part … mais d'autre part"
+  ],
+  "DefinitionShort": "marqueur d'ensembles d'éléments opposés les uns aux autres",
+  "AIGenerated": true
+ },
+ "greek 003219001001000": {
+  "replace": [
+   [
+    " enphatique ",
+    " emphatique"
+   ]
+  ]
+ },
+ "greek 003220001001000": {
+  "replace": [
+   [
+    " enphatique\n",
+    " emphatique"
+   ]
+  ]
+ },
+ "greek 003221001001000": {
+  "replace": [
+   [
+    "irrespective",
+    "indépendamment"
+   ]
+  ]
+ },
+ "greek 003225001001000": {
+  "Glosses": [
+   "être préoccupé par, être anxieux par"
+  ]
+ },
+ "greek 003233001001000": {
+  "replace": [
+   [
+    "le millieu de",
+    "le milieu de"
+   ]
+  ]
+ },
+ "greek 003235001001000": {
+  "Glosses": [
+   "parmi",
+   "chez",
+   "au milieu de"
+  ]
+ },
+ "greek 003235001002000": {
+  "replace": [
+   [
+    "large){N:002}",
+    "large){N:003}"
+   ]
+  ]
+ },
+ "greek 003238001001000": {
+  "Glosses": [
+   "être au milieu de, avoir quelque chose à moitié"
+  ],
+  "replace": [
+   [
+    "être au millieu",
+    "être au milieu"
+   ]
+  ]
+ },
+ "greek 003239001001000": {
+  "replace": [
+   [
+    "nom de Jésus;",
+    "nom de Jésus"
+   ],
+   [
+    "de Jésus voir",
+    "de Jésus (voir"
+   ]
+  ]
+ },
+ "greek 003240001001000": {
+  "replace": [
+   [
+    "espace au délà",
+    "espace au delà"
+   ]
+  ]
+ },
+ "greek 003241001001000": {
+  "replace": [
+   [
+    "exceptionnelement",
+    "exceptionnellement"
+   ]
+  ]
+ },
+ "greek 003242001004000": {
+  "replace": [
+   [
+    " circnstance",
+    " circonstance"
+   ]
+  ]
+ },
+ "greek 003242001006000": {
+  "replace": [
+   [
+    "intéraction ",
+    "interaction"
+   ]
+  ]
+ },
+ "greek 003242001008000": {
+  "replace": [
+   [
+    "choses{N:005}",
+    "choses{N:004}"
+   ]
+  ]
+ },
+ "greek 003242001009000": {
+  "Glosses": [
+   "au-delà, derrière"
+  ]
+ },
+ "greek 003242001011000": {
+  "replace": [
+   [
+    "{{L:μετά<SDBG:μετά:000000>}}[d]",
+    "{L:μετά<SDBG:μετά:000000>}[d]"
+   ]
+  ]
+ },
+ "greek 003245001001000": {
+  "replace": [
+   [
+    "bouger d'un leiu",
+    "bouger d'un lieu"
+   ]
+  ]
+ },
+ "greek 003248001001000": {
+  "replace": [
+   [
+    "{{L:πορεύομαι<SDBG:πορεύομαι:000000>}}[c]",
+    "{L:πορεύομαι<SDBG:πορεύομαι:000000>}[c]"
+   ],
+   [
+    "{{L:ἄγω<SDBG:ἄγω:000000>}}[c]",
+    "{L:ἄγω<SDBG:ἄγω:000000>}[c]"
+   ]
+  ]
+ },
+ "greek 003258001002000": {
+  "replace": [
+   [
+    "associatiation",
+    "association"
+   ]
+  ]
+ },
+ "greek 003272001001000": {
+  "replace": [
+   [
+    "équivaut à quarente",
+    "équivaut à quarante"
+   ]
+  ]
+ },
+ "greek 003278001005000": {
+  "Glosses": [
+   "afin que … ne … pas",
+   "pour que … ne … pas",
+   "de peur que"
+  ],
+  "DefinitionShort": "marqueur de but négatif, impliquant souvent une appréhension",
+  "AIGenerated": true
+ },
+ "greek 003279001001000": {
+  "replace": [
+   [
+    "{L:οὐ<SDBG:οὐ:000000>},  et et",
+    "{L:οὐ<SDBG:οὐ:000000>},  et"
+   ],
+   [
+    " séparement.",
+    " séparément."
+   ]
+  ]
+ },
+ "greek 003282001001000": {
+  "replace": [
+   [
+    "une reférence",
+    "une référence"
+   ]
+  ]
+ },
+ "greek 003288001001000": {
+  "replace": [
+   [
+    "longueur, restrint",
+    "longueur, restreint"
+   ]
+  ]
+ },
+ "greek 003290001001000": {
+  "replace": [
+   [
+    "une periode ",
+    "une période "
+   ],
+   [
+    "temps mésurée",
+    "temps mesurée"
+   ]
+  ]
+ },
+ "greek 003291001001000": {
+  "Glosses": [
+   "informer, révéler"
+  ]
+ },
+ "greek 003292001001000": {
+  "replace": [
+   [
+    "moment indefini",
+    "moment indéfini"
+   ]
+  ]
+ },
+ "greek 003292001003000": {
+  "replace": [
+   [
+    "d'apréhension ",
+    "d'appréhension"
+   ]
+  ]
+ },
+ "greek 003296001002000": {
+  "replace": [
+   [
+    "une parentée",
+    "une parenté"
+   ]
+  ]
+ },
+ "greek 003304001001000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ]
+  ]
+ },
+ "greek 003345001003000": {
+  "Glosses": [
+   "seulement",
+   "seul",
+   "sauf"
+  ],
+  "DefinitionShort": "particule indiquant qu'un constituant représente un nombre limité d'entités",
+  "AIGenerated": true
+ },
+ "greek 003345001004000": {
+  "Glosses": [
+   "seulement > si"
+  ],
+  "DefinitionShort": "particule qui marque une proposition comme une condition, et qui limite ainsi la portée ou l'effet de ce qui a été dit auparavant en le faisant dépendre d'un autre événement",
+  "AIGenerated": true
+ },
+ "greek 003345001005000": {
+  "Glosses": [
+   "seulement > mais"
+  ],
+  "DefinitionShort": "particule qui marque une proposition comme contrastive, et qui limite ainsi la portée ou l'effet de ce qui a été dit auparavant",
+  "AIGenerated": true
+ },
+ "greek 003348001001000": {
+  "Glosses": [
+   "nature, caractère"
+  ]
+ },
+ "greek 003349001001000": {
+  "Glosses": [
+   "former la nature de"
+  ],
+  "replace": [
+   [
+    "charactère\",",
+    "caractère\","
+   ]
+  ]
+ },
+ "greek 003354001001000": {
+  "replace": [
+   [
+    "dur, inpliquant",
+    "dur,"
+   ]
+  ]
+ },
+ "greek 003356001001000": {
+  "replace": [
+   [
+    "une experience",
+    "une expérience"
+   ]
+  ]
+ },
+ "greek 003362001002000": {
+  "replace": [
+   [
+    "grosse pierre ",
+    "grosse pierre ronde et "
+   ]
+  ]
+ },
+ "greek 003364001002000": {
+  "Glosses": [
+   "innombrable, beaucoup"
+  ]
+ },
+ "greek 003370001001000": {
+  "replace": [
+   [
+    " extremement",
+    " extrêmement"
+   ]
+  ]
+ },
+ "greek 003371001001000": {
+  "replace": [
+   [
+    "d'être sevèrement",
+    "d'être sévèrement"
+   ]
+  ]
+ },
+ "greek 003382001001000": {
+  "replace": [
+   [
+    "Ναζορηνός, Ναζωρηνός,",
+    "Ναζορηνός, Ναζωρηνός"
+   ],
+   [
+    "Ναζωρηνός and",
+    "Ναζωρηνός et"
+   ],
+   [
+    "({S:04101004700012}, apparatus)",
+    "({S:04101004700012}, apparat)"
+   ],
+   [
+    "pronociations",
+    "prononciations"
+   ],
+   [
+    "accidentales<br>",
+    "accidentelles<br>"
+   ]
+  ]
+ },
+ "greek 003386001001000": {
+  "replace": [
+   [
+    " affirmativa",
+    " affirmative"
+   ]
+  ]
+ },
+ "greek 003387001001000": {
+  "replace": [
+   [
+    "l'armée syriènne",
+    "l'armée syrienne"
+   ]
+  ]
+ },
+ "greek 003389001001000": {
+  "replace": [
+   [
+    " où où Dieu ",
+    " où Dieu "
+   ]
+  ]
+ },
+ "greek 003395001001000": {
+  "replace": [
+   [
+    "proprietaire",
+    "propriétaire"
+   ]
+  ]
+ },
+ "greek 003396001001000": {
+  "replace": [
+   [
+    "ναῦς apparaït",
+    "ναῦς apparaît"
+   ]
+  ]
+ },
+ "greek 003402001001000": {
+  "replace": [
+   [
+    "sans l'esprit',",
+    "sans l'esprit\","
+   ]
+  ]
+ },
+ "greek 003412001001000": {
+  "replace": [
+   [
+    "une extension",
+    "(une extension"
+   ]
+  ]
+ },
+ "greek 003419001001000": {
+  "replace": [
+   [
+    "du nourrison",
+    "du nourrisson"
+   ]
+  ]
+ },
+ "greek 003429001001000": {
+  "replace": [
+   [
+    "sens de {νήφω}",
+    "sens de νήφω"
+   ]
+  ]
+ },
+ "greek 003430001001000": {
+  "replace": [
+   [
+    "nom additionel",
+    "nom additionnel"
+   ]
+  ]
+ },
+ "greek 003444001001000": {
+  "Glosses": [
+   "illégitime, bâtard"
+  ]
+ },
+ "greek 003453001001000": {
+  "replace": [
+   [
+    "dérivé de {L:νομοθετέω<SDBG:νομοθετέω:000000>}",
+    "(dérivé de {L:νομοθετέω<SDBG:νομοθετέω:000000>}"
+   ]
+  ]
+ },
+ "greek 003458001001000": {
+  "replace": [
+   [
+    "oiseaux éclots",
+    "oiseaux éclos"
+   ]
+  ]
+ },
+ "greek 003463001002000": {
+  "replace": [
+   [
+    "consequences",
+    "conséquences"
+   ]
+  ]
+ },
+ "greek 003464001002000": {
+  "Glosses": [
+   "admonester, reprocher"
+  ],
+  "replace": [
+   [
+    "attitude érronée ",
+    "attitude erronée"
+   ]
+  ]
+ },
+ "greek 003464001003000": {
+  "replace": [
+   [
+    "consequences",
+    "conséquences"
+   ]
+  ]
+ },
+ "greek 003472001003000": {
+  "Comments": "Souvent, ce mot n'est pas traduit.",
+  "AIGenerated": true
+ },
+ "greek 003473001003000": {
+  "replace": [
+   [
+    "((ἡμέρας τεσσεράκοντα",
+    "(ἡμέρας τεσσεράκοντα"
+   ]
+  ]
+ },
+ "greek 003474001001000": {
+  "replace": [
+   [
+    "{L:ἐκκεντέω<SDBG:{L:ἐκκεντέω<SDBG:ἐκκεντέω:000000>}>}",
+    "{L:ἐκκεντέω<SDBG:ἐκκεντέω:000000>}"
+   ]
+  ]
+ },
+ "greek 003481001001000": {
+  "Glosses": [
+   "chambre d'invité, hébergement pour invité, endroit où loger"
+  ]
+ },
+ "greek 003482001002000": {
+  "replace": [
+   [
+    "bée\" ou «avoir",
+    "bée\" ou \"avoir"
+   ]
+  ]
+ },
+ "greek 003484002001000": {
+  "replace": [
+   [
+    "appartient à une",
+    "appartient à un"
+   ]
+  ]
+ },
+ "greek 003486001004000": {
+  "replace": [
+   [
+    "raide partout»",
+    "raide partout\""
+   ]
+  ]
+ },
+ "greek 003489001002000": {
+  "replace": [
+   [
+    "que matiériau",
+    "que matériau"
+   ]
+  ]
+ },
+ "greek 003495001001000": {
+  "replace": [
+   [
+    "un précedent",
+    "un précédent"
+   ]
+  ]
+ },
+ "greek 003497001001000": {
+  "replace": [
+   [
+    " appropriéé ",
+    " appropriée"
+   ]
+  ]
+ },
+ "greek 003498001002000": {
+  "replace": [
+   [
+    " la guidance",
+    " la direction"
+   ]
+  ]
+ },
+ "greek 003504001001000": {
+  "replace": [
+   [
+    "emotiennelle",
+    "émotionnelle"
+   ]
+  ]
+ },
+ "greek 003506001001000": {
+  "Glosses": [
+   "Ozias"
+  ]
+ },
+ "greek 003512001001000": {
+  "replace": [
+   [
+    "(derivé de {L:οἶκος<SDBG:οἶκος:000001>}[b]",
+    "(dérivé de {L:οἶκος<SDBG:οἶκος:000001>}[b]"
+   ]
+  ]
+ },
+ "greek 003516001001000": {
+  "replace": [
+   [
+    "(normallement",
+    "(normalement"
+   ]
+  ]
+ },
+ "greek 003517001001000": {
+  "Glosses": [
+   "lieu de demeure, maison"
+  ],
+  "replace": [
+   [
+    "(derivé de {L:οἰκέω<SDBG:οἰκέω:000000>}[a]",
+    "(dérivé de {L:οἰκέω<SDBG:οἰκέω:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 003518001002000": {
+  "replace": [
+   [
+    "le même toît",
+    "le même toit"
+   ]
+  ]
+ },
+ "greek 003519001001000": {
+  "replace": [
+   [
+    "(derivé de {L:οἶκος<SDBG:οἶκος:000001>}[b]",
+    "(dérivé de {L:οἶκος<SDBG:οἶκος:000001>}[b]"
+   ]
+  ]
+ },
+ "greek 003521001001000": {
+  "replace": [
+   [
+    "serviteurs et els",
+    "serviteurs et les"
+   ]
+  ]
+ },
+ "greek 003524001001000": {
+  "replace": [
+   [
+    "dérivé de {L:οἰκοδομέω<SDBG:οἰκοδομέω:000000>}[a]",
+    "(dérivé de {L:οἰκοδομέω<SDBG:οἰκοδομέω:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 003526001002000": {
+  "Glosses": [
+   "but, schéma, plan, accord"
+  ],
+  "replace": [
+   [
+    "le NTconcerne",
+    "le NT concerne"
+   ],
+   [
+    " l'histoire ",
+    " l'histoire)"
+   ]
+  ]
+ },
+ "greek 003527001002000": {
+  "replace": [
+   [
+    " l'authorité",
+    " l'autorité"
+   ]
+  ]
+ },
+ "greek 003528001001000": {
+  "replace": [
+   [
+    "par extention",
+    "par extension"
+   ]
+  ]
+ },
+ "greek 003528001002000": {
+  "replace": [
+   [
+    "le même toît",
+    "le même toit"
+   ]
+  ]
+ },
+ "greek 003528001007000": {
+  "Glosses": [
+   "demeure"
+  ],
+  "replace": [
+   [
+    "de démeure. ",
+    "de demeure."
+   ]
+  ]
+ },
+ "greek 003532001001000": {
+  "replace": [
+   [
+    "dérivé de {L:οἰκτίρω<SDBG:οἰκτίρω:000000>}",
+    "(dérivé de {L:οἰκτίρω<SDBG:οἰκτίρω:000000>}"
+   ]
+  ]
+ },
+ "greek 003534001001000": {
+  "replace": [
+   [
+    "beaucoup eet",
+    "beaucoup et"
+   ]
+  ]
+ },
+ "greek 003541001001000": {
+  "replace": [
+   [
+    "{L:ὀκτώ<SDBG:ὀκτώ:000000>}. huit ",
+    "{L:ὀκτώ<SDBG:ὀκτώ:000000>}. \"huit "
+   ]
+  ]
+ },
+ "greek 003553001001000": {
+  "replace": [
+   [
+    "santé complèt",
+    "santé complet"
+   ]
+  ]
+ },
+ "greek 003557001001000": {
+  "Glosses": [
+   "complètement, totalement, entièrement, intégralement"
+  ],
+  "replace": [
+   [
+    "un dégré de ",
+    "un degré de "
+   ]
+  ]
+ },
+ "greek 003560001001000": {
+  "replace": [
+   [
+    "un dégré de ",
+    "un degré de "
+   ]
+  ]
+ },
+ "greek 003560001002000": {
+  "replace": [
+   [
+    "générallement",
+    "généralement"
+   ]
+  ]
+ },
+ "greek 003566001001000": {
+  "Glosses": [
+   "brouillard, brume"
+  ]
+ },
+ "greek 003579001001000": {
+  "replace": [
+   [
+    "{L:ὁμολογέω<SDBG:ὁμολογέω:000001>}[b] ‘admettre’",
+    "{L:ὁμολογέω<SDBG:ὁμολογέω:000001>}[b] ‘admettre’,"
+   ],
+   [
+    "({L:ἐξομολογέω<SDBG:ἐξομολογέω:000002>},",
+    "{L:ἐξομολογέω<SDBG:ἐξομολογέω:000002>},"
+   ]
+  ]
+ },
+ "greek 003586001002000": {
+  "replace": [
+   [
+    " être blâmer",
+    " être blâmé"
+   ]
+  ]
+ },
+ "greek 003588001001000": {
+  "Glosses": [
+   "disgrâce, honte"
+  ],
+  "replace": [
+   [
+    "charactérisé",
+    "caractérisé"
+   ]
+  ]
+ },
+ "greek 003591001001000": {
+  "replace": [
+   [
+    "(derivé de {L:ὄνος<SDBG:ὄνος:000000>}",
+    "(dérivé de {L:ὄνος<SDBG:ὄνος:000000>}"
+   ]
+  ]
+ },
+ "greek 003593001003000": {
+  "replace": [
+   [
+    " êtes mort.'",
+    " êtes mort\"."
+   ]
+  ]
+ },
+ "greek 003594001005000": {
+  "replace": [
+   [
+    "figuré de of",
+    "figuré de"
+   ]
+  ]
+ },
+ "greek 003601001003000": {
+  "Glosses": [
+   "après"
+  ],
+  "DefinitionShort": "marqueur d'un moment étroitement lié à un moment antérieur",
+  "AIGenerated": true
+ },
+ "greek 003602001001000": {
+  "replace": [
+   [
+    "une extension",
+    "(une extension"
+   ]
+  ]
+ },
+ "greek 003606001002000": {
+  "replace": [
+   [
+    "une reférence",
+    "une référence"
+   ]
+  ]
+ },
+ "greek 003606001004000": {
+  "replace": [
+   [
+    "un marquer d'un",
+    "un marqueur d'un"
+   ]
+  ]
+ },
+ "greek 003615001005000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ]
+  ]
+ },
+ "greek 003615001010000": {
+  "replace": [
+   [
+    "forte enphase,",
+    "forte emphase,"
+   ],
+   [
+    "emphase, indicant",
+    "emphase, indiquant"
+   ]
+  ]
+ },
+ "greek 003624001002000": {
+  "replace": [
+   [
+    "conformité avec une",
+    "conformité avec un"
+   ]
+  ]
+ },
+ "greek 003626001001000": {
+  "replace": [
+   [
+    "(derivé de ὄρθρος[a]",
+    "(dérivé de ὄρθρος[a]"
+   ]
+  ]
+ },
+ "greek 003632001001000": {
+  "Glosses": [
+   "mettre sous serment, insister à ce que un serment soit prêté, demander un jurement."
+  ],
+  "replace": [
+   [
+    "frères chrétiens.",
+    "frères chrétiens\"."
+   ],
+   [
+    "chrétiens\". 'Et",
+    "chrétiens\". Et"
+   ],
+   [
+    "peut traduire'",
+    "peut traduire"
+   ],
+   [
+    "traduire au ",
+    "traduire \"au "
+   ],
+   [
+    "êtes. '|Dans",
+    "êtes\".|Dans"
+   ],
+   [
+    "termes, , ὁρκίζω,",
+    "termes, ὁρκίζω,"
+   ]
+  ]
+ },
+ "greek 003636001001000": {
+  "replace": [
+   [
+    "une extension",
+    "(une extension"
+   ]
+  ]
+ },
+ "greek 003636001002000": {
+  "Glosses": [
+   "prendre une décision, décider, déterminer"
+  ],
+  "replace": [
+   [
+    "sur l'mpulse",
+    "sur l'impulsion"
+   ]
+  ]
+ },
+ "greek 003637001001000": {
+  "Glosses": [
+   "violence soudaine, force subite"
+  ]
+ },
+ "greek 003643001001000": {
+  "replace": [
+   [
+    "tranchant ( par",
+    "tranchant (par"
+   ]
+  ]
+ },
+ "greek 003644001002000": {
+  "replace": [
+   [
+    "figuré de of",
+    "figuré de"
+   ]
+  ]
+ },
+ "greek 003646001001000": {
+  "replace": [
+   [
+    "une reférence",
+    "une référence"
+   ]
+  ]
+ },
+ "greek 003652001003000": {
+  "replace": [
+   [
+    "un dégré d'extension",
+    "un degré d'extension"
+   ],
+   [
+    "correlative ",
+    "corrélative"
+   ],
+   [
+    "les anges.'|On",
+    "les anges\".|On"
+   ],
+   [
+    "meilleure.'|Dans",
+    "meilleure\".|Dans"
+   ]
+  ]
+ },
+ "greek 003652001004000": {
+  "replace": [
+   [
+    " ἐπί (dégré,",
+    " ἐπί (degré,"
+   ]
+  ]
+ },
+ "greek 003654001001000": {
+  "Glosses": [
+   "quiconque, n'importe lequel, peu importe (bien que souvent traduit par qui, lequel, ou quoi, puisque ces pronoms en anglais sont souvent indéfinis)"
+  ],
+  "Comments": "Souvent traduit par « qui », « lequel » ou « ce que », car en anglais ces pronoms ont souvent un sens indéfini.",
+  "replace": [
+   [
+    "entité indéfinit,",
+    "entité indéfinie,"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 003661001003000": {
+  "Glosses": [
+   "non"
+  ],
+  "AIGenerated": true
+ },
+ "greek 003661001004000": {
+  "Glosses": [
+   "en aucun cas",
+   "certainement pas"
+  ],
+  "AIGenerated": true
+ },
+ "greek 003661001005000": {
+  "Glosses": [
+   "ne … pas"
+  ],
+  "AIGenerated": true
+ },
+ "greek 003663001001000": {
+  "replace": [
+   [
+    "ridicularisation ",
+    "dérision"
+   ]
+  ]
+ },
+ "greek 003680001004000": {
+  "replace": [
+   [
+    "littérallement:",
+    "littéralement:"
+   ],
+   [
+    "autre taitement",
+    "autre traitement"
+   ]
+  ]
+ },
+ "greek 003680001005000": {
+  "Glosses": [
+   "refuser d'entendre, refuser de prêter attention"
+  ],
+  "replace": [
+   [
+    "fermées) réfuser",
+    "fermées) refuser"
+   ]
+  ]
+ },
+ "greek 003680001006000": {
+  "replace": [
+   [
+    "un expression,",
+    "(une expression,"
+   ],
+   [
+    "littérallement:",
+    "littéralement:"
+   ]
+  ]
+ },
+ "greek 003681001001000": {
+  "replace": [
+   [
+    " la pluspart",
+    " la plupart"
+   ]
+  ]
+ },
+ "greek 003683001001000": {
+  "replace": [
+   [
+    "discours ,{N:001}",
+    "discours,{N:001}"
+   ]
+  ]
+ },
+ "greek 003684001003000": {
+  "replace": [
+   [
+    "un dégré relativement",
+    "un degré relativement"
+   ]
+  ]
+ },
+ "greek 003685001001000": {
+  "replace": [
+   [
+    "catégoriquement négativée",
+    "catégoriquement négative"
+   ]
+  ]
+ },
+ "greek 003689001001000": {
+  "replace": [
+   [
+    "au réglement",
+    "au règlement"
+   ]
+  ]
+ },
+ "greek 003694001002000": {
+  "replace": [
+   [
+    "au figuré of",
+    "au figuré de"
+   ]
+  ]
+ },
+ "greek 003705001001000": {
+  "replace": [
+   [
+    "le payment attribué",
+    "le paiement attribué"
+   ]
+  ]
+ },
+ "greek 003705001003000": {
+  "replace": [
+   [
+    "d’un soldat\"",
+    "d’un soldat\","
+   ],
+   [
+    "({L:ὀψώνιον<SDBG:ὀψώνιον:000000>})",
+    "{L:ὀψώνιον<SDBG:ὀψώνιον:000000>})"
+   ]
+  ]
+ },
+ "greek 003706001001000": {
+  "replace": [
+   [
+    "chasser, pièger,",
+    "chasser, piéger,"
+   ]
+  ]
+ },
+ "greek 003707001002000": {
+  "Glosses": [
+   "danger",
+   "piège"
+  ],
+  "replace": [
+   [
+    "et nuisibles. De",
+    "et nuisibles\". De"
+   ]
+  ]
+ },
+ "greek 003707001003000": {
+  "replace": [
+   [
+    "supposant un élement",
+    "supposant un élément"
+   ]
+  ]
+ },
+ "greek 003711001001000": {
+  "replace": [
+   [
+    "dirigeant.'|À",
+    "dirigeant\".|À"
+   ]
+  ]
+ },
+ "greek 003722001001000": {
+  "replace": [
+   [
+    "à une moment",
+    "à un moment"
+   ]
+  ]
+ },
+ "greek 003723001003000": {
+  "replace": [
+   [
+    "à une moment",
+    "à un moment"
+   ],
+   [
+    "ou \" il y a bien longtemps ",
+    "ou \" il y a bien longtemps, "
+   ],
+   [
+    "longtemps, que ",
+    "longtemps, avant "
+   ],
+   [
+    "j'écris...'|Bien",
+    "le moment où j'écris...\"|Bien"
+   ]
+  ]
+ },
+ "greek 003724001002000": {
+  "replace": [
+   [
+    "{L:καινός<SDBG:καινός:000001>}[b])",
+    "{L:καινός<SDBG:καινός:000001>}[b]"
+   ]
+  ]
+ },
+ "greek 003727001002000": {
+  "replace": [
+   [
+    "concerne une ",
+    "concerne un "
+   ]
+  ]
+ },
+ "greek 003728001003000": {
+  "replace": [
+   [
+    "d'une sequence ",
+    "d'une séquence"
+   ]
+  ]
+ },
+ "greek 003746001006000": {
+  "replace": [
+   [
+    "marquant une",
+    "marquant un"
+   ],
+   [
+    " est relvant",
+    " est pertinent"
+   ]
+  ]
+ },
+ "greek 003746001007000": {
+  "replace": [
+   [
+    "un marquer de",
+    "un marqueur de"
+   ]
+  ]
+ },
+ "greek 003746001011000": {
+  "Glosses": [
+   "plus que, à un plus grand degré que, au-delà"
+  ]
+ },
+ "greek 003746001013000": {
+  "replace": [
+   [
+    "littérallement:",
+    "littéralement:"
+   ]
+  ]
+ },
+ "greek 003747001001000": {
+  "Glosses": [
+   "désobéir, enfreindre la loi, transgresser, désobéissance, transgression"
+  ]
+ },
+ "greek 003749001001000": {
+  "Glosses": [
+   "désobéir",
+   "enfreindre la loi",
+   "transgresser",
+   "désobéissance",
+   "transgression"
+  ]
+ },
+ "greek 003751001001000": {
+  "replace": [
+   [
+    "un type pécis",
+    "un type précis"
+   ]
+  ]
+ },
+ "greek 003758001001000": {
+  "replace": [
+   [
+    "gens murmurrent",
+    "gens murmurent"
+   ]
+  ]
+ },
+ "greek 003762001002000": {
+  "Glosses": [
+   "inhabituel, remarquable, extraordinaire"
+  ]
+ },
+ "greek 003773001001000": {
+  "Glosses": [
+   "être présent, être ici, être là, être à portée de main, être proche"
+  ]
+ },
+ "greek 003775001001000": {
+  "replace": [
+   [
+    "est spéciallement trompeuse",
+    "est spécialement trompeuse"
+   ],
+   [
+    " d'Auxillier",
+    " d'Auxiliaire"
+   ],
+   [
+    " la pluspart",
+    " la plupart"
+   ],
+   [
+    "avocat, spéciallement puisque",
+    "avocat, spécialement puisque"
+   ],
+   [
+    "professionel\".",
+    "professionnel\"."
+   ],
+   [
+    "spéciallement",
+    "spécialement"
+   ]
+  ]
+ },
+ "greek 003782001001000": {
+  "replace": [
+   [
+    "Fréquement παράλιος",
+    "Fréquemment παράλιος"
+   ]
+  ]
+ },
+ "greek 003789001001000": {
+  "replace": [
+   [
+    "\"consoller\",",
+    "\"consoler\","
+   ]
+  ]
+ },
+ "greek 003790001001000": {
+  "replace": [
+   [
+    "(derivé de {L:παραμυθέομαι<SDBG:παραμυθέομαι:000000>}",
+    "(dérivé de {L:παραμυθέομαι<SDBG:παραμυθέομαι:000000>}"
+   ]
+  ]
+ },
+ "greek 003791001001000": {
+  "Glosses": [
+   "désobéir",
+   "enfreindre la loi",
+   "transgresser",
+   "désobéissance",
+   "transgression"
+  ],
+  "replace": [
+   [
+    "désobeissance",
+    "désobéissance"
+   ]
+  ]
+ },
+ "greek 003794001001000": {
+  "Glosses": [
+   "se rebeller, se rebeller et provoquer la colère"
+  ]
+ },
+ "greek 003796001001000": {
+  "Glosses": [
+   "naviguer au-delà, naviguer par"
+  ],
+  "replace": [
+   [
+    "vers et au délà",
+    "vers et au delà"
+   ]
+  ]
+ },
+ "greek 003801001001000": {
+  "replace": [
+   [
+    "un sens figuratif",
+    "(un sens figuratif"
+   ],
+   [
+    "progresivement",
+    "progressivement"
+   ]
+  ]
+ },
+ "greek 003805001002000": {
+  "replace": [
+   [
+    "continue au délà",
+    "continue au delà"
+   ]
+  ]
+ },
+ "greek 003816001001000": {
+  "Comments": "Dans un certain nombre de contextes, il y a une idée de soudaineté inattendue, mais celle-ci semble venir de l'ensemble du contexte et ne pas faire partie du sens des mots eux-mêmes.",
+  "AIGenerated": true
+ },
+ "greek 003827001002000": {
+  "replace": [
+   [
+    "barraquement",
+    "baraquement"
+   ],
+   [
+    "étaient hébérgées",
+    "étaient hébergées"
+   ]
+  ]
+ },
+ "greek 003829001001000": {
+  "replace": [
+   [
+    "n'appartiennent pas.",
+    "n'appartiennent pas\"."
+   ]
+  ]
+ },
+ "greek 003830001003000": {
+  "Glosses": [
+   "désobéir",
+   "enfreindre la loi",
+   "transgresser",
+   "désobéissance",
+   "transgression"
+  ]
+ },
+ "greek 003844001001000": {
+  "replace": [
+   [
+    "rendre \"dire\"",
+    "rendre \"proverbe\""
+   ]
+  ]
+ },
+ "greek 003847001001000": {
+  "replace": [
+   [
+    "ressembler énormement",
+    "ressembler énormément"
+   ]
+  ]
+ },
+ "greek 003849001001000": {
+  "replace": [
+   [
+    "emotionnellement",
+    "émotionnellement"
+   ],
+   [
+    "façon sevère. ",
+    "façon sévère."
+   ]
+  ]
+ },
+ "greek 003850001001000": {
+  "replace": [
+   [
+    "d'une realtion",
+    "d'une relation"
+   ]
+  ]
+ },
+ "greek 003850001002000": {
+  "replace": [
+   [
+    "argument sevère",
+    "argument sévère"
+   ]
+  ]
+ },
+ "greek 003851001001000": {
+  "replace": [
+   [
+    " assez faché",
+    " assez fâché"
+   ]
+  ]
+ },
+ "greek 003852001001000": {
+  "replace": [
+   [
+    "est très faché",
+    "est très fâché"
+   ]
+  ]
+ },
+ "greek 003856001001000": {
+  "replace": [
+   [
+    "fois implicant",
+    "fois impliquant"
+   ]
+  ]
+ },
+ "greek 003857001001000": {
+  "replace": [
+   [
+    "(derivé de {L:παρρησία<SDBG:παρρησία:000000>}",
+    "(dérivé de {L:παρρησία<SDBG:παρρησία:000000>}"
+   ]
+  ]
+ },
+ "greek 003862001001000": {
+  "replace": [
+   [
+    "dommage sèvere ",
+    "dommage sévère"
+   ]
+  ]
+ },
+ "greek 003863001003000": {
+  "replace": [
+   [
+    "un sens figuratif",
+    "(un sens figuratif"
+   ],
+   [
+    "figuratif élagie",
+    "figuratif élargi"
+   ],
+   [
+    "façon sevère",
+    "façon sévère"
+   ]
+  ]
+ },
+ "greek 003863001004000": {
+  "replace": [
+   [
+    "un sens figuratif",
+    "(un sens figuratif"
+   ],
+   [
+    "figuratif élagie",
+    "figuratif élargi"
+   ],
+   [
+    "façon sevère",
+    "façon sévère"
+   ]
+  ]
+ },
+ "greek 003864001006000": {
+  "replace": [
+   [
+    "représentant d'une groupe",
+    "représentant d'un groupe"
+   ]
+  ]
+ },
+ "greek 003864001007000": {
+  "replace": [
+   [
+    "une parentée",
+    "une parenté"
+   ]
+  ]
+ },
+ "greek 003864001008000": {
+  "replace": [
+   [
+    " est imputée",
+    " est imputé"
+   ]
+  ]
+ },
+ "greek 003866001001000": {
+  "replace": [
+   [
+    "{L:γένεσις<SDBG:γένεσις:000002>}).|Dans",
+    "{L:γένεσις<SDBG:γένεσις:000002>}.|Dans"
+   ]
+  ]
+ },
+ "greek 003866001002000": {
+  "replace": [
+   [
+    " descendence",
+    " descendance"
+   ],
+   [
+    "biologique presumée",
+    "biologique présumée"
+   ],
+   [
+    "des nombreaux",
+    "des nombreux"
+   ]
+  ]
+ },
+ "greek 003867001001000": {
+  "replace": [
+   [
+    "exemple : David",
+    "exemple : David)"
+   ]
+  ]
+ },
+ "greek 003868001001000": {
+  "replace": [
+   [
+    "{{L:πατήρ<SDBG:πατήρ:000000>}}[c]",
+    "{L:πατήρ<SDBG:πατήρ:000000>}[c]"
+   ]
+  ]
+ },
+ "greek 003870001001000": {
+  "replace": [
+   [
+    "une persone ",
+    "une personne "
+   ]
+  ]
+ },
+ "greek 003873001001000": {
+  "replace": [
+   [
+    "{{L:πατήρ<SDBG:πατήρ:000000>}}[c]",
+    "{L:πατήρ<SDBG:πατήρ:000000>}[c]"
+   ]
+  ]
+ },
+ "greek 003875001001000": {
+  "replace": [
+   [
+    "en sorte que ",
+    "en sorte "
+   ]
+  ]
+ },
+ "greek 003877001001000": {
+  "replace": [
+   [
+    "παχύνομαι \"devenr",
+    "παχύνομαι \"devenir"
+   ]
+  ]
+ },
+ "greek 003883001001000": {
+  "Glosses": [
+   "persuasif, convaincant"
+  ]
+ },
+ "greek 003891001001000": {
+  "replace": [
+   [
+    "quelqu'un est améné",
+    "quelqu'un est amené"
+   ]
+  ]
+ },
+ "greek 003906001001000": {
+  "replace": [
+   [
+    "dans une serie",
+    "dans une série"
+   ]
+  ]
+ },
+ "greek 003915001001000": {
+  "replace": [
+   [
+    "ou une serie",
+    "ou une série"
+   ]
+  ]
+ },
+ "greek 003915001003000": {
+  "replace": [
+   [
+    "un marquer de",
+    "un marqueur de"
+   ]
+  ]
+ },
+ "greek 003915001006000": {
+  "Glosses": [
+   "avec, dans la compagnie de"
+  ]
+ },
+ "greek 003915001007000": {
+  "replace": [
+   [
+    "un marquer d'une",
+    "un marqueur d'une"
+   ]
+  ]
+ },
+ "greek 003922001002000": {
+  "replace": [
+   [
+    "genre{N:001}",
+    "genre{N:002}"
+   ]
+  ]
+ },
+ "greek 003927001002000": {
+  "replace": [
+   [
+    "un élargi figuratif",
+    "(sens élargi figuratif"
+   ]
+  ]
+ },
+ "greek 003928001001000": {
+  "replace": [
+   [
+    " une centure",
+    " une ceinture"
+   ]
+  ]
+ },
+ "greek 003940001001000": {
+  "replace": [
+   [
+    "profondement",
+    "profondément"
+   ]
+  ]
+ },
+ "greek 003948001001000": {
+  "replace": [
+   [
+    "adverse et sevère",
+    "adverse et sévère"
+   ]
+  ]
+ },
+ "greek 003949001003000": {
+  "Glosses": [
+   "venir à éprouver, faire l'expérience de, rencontrer",
+   "être assailli par"
+  ]
+ },
+ "greek 003955001001000": {
+  "Glosses": [
+   "être surchargé et préoccupé, être inquiet et anxieux."
+  ]
+ },
+ "greek 003958001005000": {
+  "replace": [
+   [
+    "une corissance",
+    "une croissance"
+   ],
+   [
+    "dans le dégré",
+    "dans le degré"
+   ],
+   [
+    "certaine experience",
+    "certaine expérience"
+   ]
+  ]
+ },
+ "greek 003958001006000": {
+  "replace": [
+   [
+    " camparaison",
+    " comparaison"
+   ]
+  ]
+ },
+ "greek 003959001002000": {
+  "Glosses": [
+   "exceptionnel, éminent, remarquable, inhabituel"
+  ]
+ },
+ "greek 003959001003000": {
+  "Glosses": [
+   "ce qui est plus que, plus que suffisant, au-delà de la norme, abondamment : superflu"
+  ]
+ },
+ "greek 003959001004000": {
+  "replace": [
+   [
+    "voir{L:περισσός<SDBG:περισσός:000002>}.<br>",
+    "voir {L:περισσός<SDBG:περισσός:000002>}.<br>"
+   ]
+  ]
+ },
+ "greek 003959001006000": {
+  "Glosses": [
+   "excédent, extrêmement, décidément, excessivement"
+  ]
+ },
+ "greek 003966001001000": {
+  "replace": [
+   [
+    " en isistant",
+    " en insistant"
+   ]
+  ]
+ },
+ "greek 003980001001000": {
+  "replace": [
+   [
+    "<SDBG:{L:ἄνηθον<SDBG:ἄνηθον:000000>}",
+    "{L:ἄνηθον<SDBG:ἄνηθον:000000>}"
+   ]
+  ]
+ },
+ "greek 003981001002000": {
+  "replace": [
+   [
+    "relativement prêt,",
+    "relativement près,"
+   ],
+   [
+    "{L:πηγή<SDBG:πηγή:000000>} (et",
+    "{L:πηγή<SDBG:πηγή:000000>} et"
+   ]
+  ]
+ },
+ "greek 003985001001000": {
+  "replace": [
+   [
+    " consistence",
+    " consistance"
+   ]
+  ]
+ },
+ "greek 003986001001000": {
+  "replace": [
+   [
+    "les voyagers",
+    "les voyageurs"
+   ]
+  ]
+ },
+ "greek 004002001002000": {
+  "replace": [
+   [
+    "et préciseuse",
+    "et précieuse"
+   ]
+  ]
+ },
+ "greek 004004001011000": {
+  "Glosses": [
+   "en venir à connaître",
+   "éprouver",
+   "affronter",
+   "être assailli"
+  ]
+ },
+ "greek 004017001001000": {
+  "replace": [
+   [
+    "formé ou modélé.",
+    "formé ou modelé."
+   ]
+  ]
+ },
+ "greek 004021001002000": {
+  "replace": [
+   [
+    "littérallement:",
+    "littéralement:"
+   ]
+  ]
+ },
+ "greek 004025001001000": {
+  "replace": [
+   [
+    "état, implicant",
+    "état, impliquant"
+   ]
+  ]
+ },
+ "greek 004025001002000": {
+  "replace": [
+   [
+    "augmentation en dégré",
+    "augmentation en degré"
+   ]
+  ]
+ },
+ "greek 004036001001000": {
+  "replace": [
+   [
+    "indépendament",
+    "indépendamment"
+   ]
+  ]
+ },
+ "greek 004036001002000": {
+  "Glosses": [
+   "d'un côté ... mais d'un autre côté, d'une part ... d'autre part"
+  ]
+ },
+ "greek 004040001004000": {
+  "Glosses": [
+   "pourvoir complètement aux besoins",
+   "fournir pleinement"
+  ]
+ },
+ "greek 004050001002000": {
+  "Glosses": [
+   "devenir riche",
+   "faire fortune",
+   "prospérer"
+  ],
+  "replace": [
+   [
+    "prospèrer au",
+    "prospérer au"
+   ]
+  ]
+ },
+ "greek 004052001001000": {
+  "replace": [
+   [
+    "un abondance",
+    "une abondance"
+   ]
+  ]
+ },
+ "greek 004054001005000": {
+  "replace": [
+   [
+    "mort.'|L'obtention",
+    "mort\".|L'obtention"
+   ]
+  ]
+ },
+ "greek 004054001010000": {
+  "replace": [
+   [
+    "être sunaturel",
+    "être surnaturel"
+   ]
+  ]
+ },
+ "greek 004055002005000": {
+  "Glosses": [
+   "spirituel, surnaturel"
+  ],
+  "replace": [
+   [
+    "supernaturel",
+    "surnaturel"
+   ]
+  ]
+ },
+ "greek 004059001001000": {
+  "Glosses": [
+   "étouffé, étranglé"
+  ],
+  "replace": [
+   [
+    " être étoufé",
+    " être étouffé"
+   ]
+  ]
+ },
+ "greek 004063001001000": {
+  "replace": [
+   [
+    "liaison avec une",
+    "liaison avec un"
+   ]
+  ]
+ },
+ "greek 004066001002000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ]
+  ]
+ },
+ "greek 004072001002000": {
+  "replace": [
+   [
+    "reférences interrogatives",
+    "références interrogatives"
+   ]
+  ]
+ },
+ "greek 004075001002000": {
+  "replace": [
+   [
+    " {πόλις}[b],",
+    " πόλις[b],"
+   ],
+   [
+    "centres urbains",
+    "centres urbains)"
+   ]
+  ]
+ },
+ "greek 004086001005000": {
+  "Glosses": [
+   "plus, plus que, à un plus grand degré, encore plus"
+  ],
+  "replace": [
+   [
+    "un dégré ",
+    "un degré "
+   ],
+   [
+    "un degré que",
+    "un degré qui"
+   ],
+   [
+    "manière va au délà",
+    "manière va au delà"
+   ]
+  ]
+ },
+ "greek 004087001001000": {
+  "Glosses": [
+   "très compassif, avec beaucoup d'affection"
+  ]
+ },
+ "greek 004088001001000": {
+  "replace": [
+   [
+    "certains cas une ",
+    "certains cas un "
+   ],
+   [
+    "cas un barême",
+    "cas un barème"
+   ]
+  ]
+ },
+ "greek 004089001001000": {
+  "replace": [
+   [
+    "certains cas une ",
+    "certains cas un "
+   ],
+   [
+    "cas un barême",
+    "cas un barème"
+   ]
+  ]
+ },
+ "greek 004093001004000": {
+  "replace": [
+   [
+    "πονηρός with",
+    "πονηρός avec"
+   ],
+   [
+    "aussi{L:ἁπλοῦς<SDBG:ἁπλοῦς:000000>}.",
+    "aussi {L:ἁπλοῦς<SDBG:ἁπλοῦς:000000>}."
+   ]
+  ]
+ },
+ "greek 004094001001000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ]
+  ]
+ },
+ "greek 004104001001000": {
+  "replace": [
+   [
+    "Festus, succésseur",
+    "Festus, successeur"
+   ]
+  ]
+ },
+ "greek 004107001001000": {
+  "replace": [
+   [
+    "métier l'exercise",
+    "métier l'exercice"
+   ]
+  ]
+ },
+ "greek 004108001001000": {
+  "replace": [
+   [
+    "d'un adultère",
+    "d'un homme"
+   ],
+   [
+    "adultéresse.",
+    "d'une"
+   ],
+   [
+    "homme ou d'une ",
+    "homme ou d'une femme adultère."
+   ]
+  ]
+ },
+ "greek 004116001002000": {
+  "replace": [
+   [
+    "mon maître ?",
+    "mon maître ?\""
+   ]
+  ]
+ },
+ "greek 004119001001000": {
+  "replace": [
+   [
+    "reférences interrogatives",
+    "références interrogatives"
+   ]
+  ]
+ },
+ "greek 004127001001000": {
+  "replace": [
+   [
+    "position indefinie",
+    "position indéfinie"
+   ]
+  ]
+ },
+ "greek 004128001001000": {
+  "replace": [
+   [
+    "une reférence",
+    "une référence"
+   ]
+  ]
+ },
+ "greek 004128001002000": {
+  "replace": [
+   [
+    "une reférence",
+    "une référence"
+   ]
+  ]
+ },
+ "greek 004130001005000": {
+  "replace": [
+   [
+    "conformité avec une",
+    "conformité avec un"
+   ]
+  ]
+ },
+ "greek 004133001001000": {
+  "replace": [
+   [
+    "generallement",
+    "généralement"
+   ]
+  ]
+ },
+ "greek 004135001001000": {
+  "replace": [
+   [
+    " d'une court",
+    " d'une cour"
+   ],
+   [
+    "cour reponsable",
+    "cour responsable"
+   ]
+  ]
+ },
+ "greek 004137001001000": {
+  "replace": [
+   [
+    "sens fuguratif",
+    "sens figuratif"
+   ],
+   [
+    "πρασιά \"baque",
+    "πρασιά \"bac"
+   ],
+   [
+    "avec συμπόσια ",
+    "avec "
+   ],
+   [
+    "{S:04100603900012} συμπόσια ",
+    "{S:04100603900012} "
+   ]
+  ]
+ },
+ "greek 004138001002000": {
+  "Glosses": [
+   "recevoir (avec intérêt)",
+   "récolter (taxer)"
+  ],
+  "replace": [
+   [
+    "recolter ce ",
+    "récolter ce "
+   ]
+  ]
+ },
+ "greek 004153001002000": {
+  "replace": [
+   [
+    "temps anterieur",
+    "temps antérieur"
+   ]
+  ]
+ },
+ "greek 004153001006000": {
+  "replace": [
+   [
+    ", équivalent dans le sens de {L:πρό<SDBG:πρό:000001>}[b] \"avant\", {L:ἄχρι(ς)<SDBG:ἄχρι(ς):000003>}, {L:πρίν<SDBG:πρίν:000000>}, {L:πρό<SDBG:πρό:000001>}, mais une phrase un peu plus élaborée dans la rhétorique",
+    ""
+   ]
+  ]
+ },
+ "greek 004167001001000": {
+  "Glosses": [
+   "savoir à l'avance, savoir de première main, avoir déjà la connaissance de"
+  ]
+ },
+ "greek 004168001001000": {
+  "Glosses": [
+   "savoir à l'avance, savoir de première main, avoir déjà la connaissance de"
+  ]
+ },
+ "greek 004168001002000": {
+  "replace": [
+   [
+    "(derivé de {L:προγινώσκω<SDBG:προγινώσκω:000000>}[a]",
+    "(dérivé de {L:προγινώσκω<SDBG:προγινώσκω:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 004195001001000": {
+  "Glosses": [
+   "prêcher préalablement à"
+  ]
+ },
+ "greek 004200001001000": {
+  "Glosses": [
+   "détecter, surprendre, attraper, être découvert"
+  ]
+ },
+ "greek 004205001001000": {
+  "replace": [
+   [
+    "prémediter sur",
+    "préméditer sur"
+   ]
+  ]
+ },
+ "greek 004206001001000": {
+  "replace": [
+   [
+    "prémediter sur",
+    "préméditer sur"
+   ]
+  ]
+ },
+ "greek 004207001001000": {
+  "replace": [
+   [
+    "quelqu'un préviament",
+    "quelqu'un préalablement"
+   ]
+  ]
+ },
+ "greek 004207001002000": {
+  "Glosses": [
+   "savoir à l'avance, savoir de première main, avoir déjà la connaissance de"
+  ],
+  "replace": [
+   [
+    "en réference",
+    "en référence"
+   ]
+  ]
+ },
+ "greek 004213001001000": {
+  "Glosses": [
+   "aller devant quelqu'un, précéder"
+  ],
+  "replace": [
+   [
+    " quelqu'un ,",
+    " quelqu'un,"
+   ]
+  ]
+ },
+ "greek 004214001001000": {
+  "replace": [
+   [
+    "d'intéraction",
+    "d'interaction"
+   ]
+  ]
+ },
+ "greek 004214001014000": {
+  "replace": [
+   [
+    " intéraction",
+    " interaction"
+   ]
+  ]
+ },
+ "greek 004214001019000": {
+  "Glosses": [
+   "se blesser par une réaction contre quelqu'un ou contre un commandement."
+  ],
+  "replace": [
+   [
+    " se rebéller",
+    " se rebeller"
+   ],
+   [
+    " l'aguillon)",
+    " l'aiguillon)"
+   ]
+  ]
+ },
+ "greek 004214001022000": {
+  "replace": [
+   [
+    " restricte. ",
+    " restreinte."
+   ]
+  ]
+ },
+ "greek 004223001001000": {
+  "replace": [
+   [
+    " suffisament",
+    " suffisamment"
+   ],
+   [
+    "suffisamment en adition",
+    "suffisamment en addition"
+   ]
+  ]
+ },
+ "greek 004231001001000": {
+  "Glosses": [
+   "accepter, recevoir, retenir"
+  ]
+ },
+ "greek 004231001002000": {
+  "replace": [
+   [
+    "amicallement",
+    "amicalement"
+   ]
+  ]
+ },
+ "greek 004237001002000": {
+  "replace": [
+   [
+    " l'intiative",
+    " l'initiative"
+   ]
+  ]
+ },
+ "greek 004237001003000": {
+  "replace": [
+   [
+    "une extension",
+    "(une extension"
+   ]
+  ]
+ },
+ "greek 004244001002000": {
+  "replace": [
+   [
+    "l'appel{N:002}",
+    "l'appel{N:001}"
+   ]
+  ]
+ },
+ "greek 004254001003000": {
+  "replace": [
+   [
+    "dégoût ou rejèt. ",
+    "dégoût ou rejet."
+   ]
+  ]
+ },
+ "greek 004258001001000": {
+  "Glosses": [
+   "parler à",
+   "s'adresser à"
+  ],
+  "AIGenerated": true
+ },
+ "greek 004264001001000": {
+  "replace": [
+   [
+    "reciproque. ",
+    "réciproque."
+   ]
+  ]
+ },
+ "greek 004265001001000": {
+  "Glosses": [
+   "être provoqué, être fâché"
+  ]
+ },
+ "greek 004268001002000": {
+  "Glosses": [
+   "frapper contre",
+   "se jeter contre"
+  ]
+ },
+ "greek 004273001001000": {
+  "replace": [
+   [
+    "(derivé de {L:προΐστημι<SDBG:προΐστημι:000001>}[b]",
+    "(dérivé de {L:προΐστημι<SDBG:προΐστημι:000001>}[b]"
+   ],
+   [
+    "en aidant, ,’",
+    "en aidant’,"
+   ]
+  ]
+ },
+ "greek 004277001001000": {
+  "Glosses": [
+   "nouveau, récent, nouveau et différent"
+  ],
+  "replace": [
+   [
+    "nouveau et recent,",
+    "nouveau et récent,"
+   ],
+   [
+    "antérieurment ",
+    "antérieurement"
+   ]
+  ]
+ },
+ "greek 004278001001000": {
+  "replace": [
+   [
+    "temps précedant",
+    "temps précédant"
+   ]
+  ]
+ },
+ "greek 004279001001000": {
+  "replace": [
+   [
+    "implique souvant",
+    "implique souvent"
+   ]
+  ]
+ },
+ "greek 004282001001000": {
+  "replace": [
+   [
+    "une insistence",
+    "une insistance"
+   ]
+  ]
+ },
+ "greek 004284001001000": {
+  "replace": [
+   [
+    "toucher legèrement",
+    "toucher légèrement"
+   ],
+   [
+    "normallement",
+    "normalement"
+   ]
+  ]
+ },
+ "greek 004288001009000": {
+  "replace": [
+   [
+    ", équivalent au sens de {L:πρό<SDBG:πρό:000001>}[b] \"avant\", {L:ἄχρι(ς)<SDBG:ἄχρι(ς):000003>}, {L:πρίν<SDBG:πρίν:000000>}, {L:πρό<SDBG:πρό:000001>}, mais en rhétorique c'est une phrase un peu plus élaborée",
+    ""
+   ]
+  ]
+ },
+ "greek 004290001001000": {
+  "Glosses": [
+   "avant, premier, premièrement, auparavant, antérieurement"
+  ]
+ },
+ "greek 004297001001000": {
+  "Glosses": [
+   "déclaration inspirée",
+   "prophétie"
+  ]
+ },
+ "greek 004297001002000": {
+  "Glosses": [
+   "prophétiser",
+   "capacité à prophétiser",
+   "être capable d'exprimer des messages inspirés"
+  ]
+ },
+ "greek 004299001003000": {
+  "replace": [
+   [
+    "Écrits{N:001}",
+    "Écrits{N:003}"
+   ]
+  ]
+ },
+ "greek 004300001001000": {
+  "replace": [
+   [
+    "divinement inpirés. ",
+    "divinement inspirés."
+   ]
+  ]
+ },
+ "greek 004303001001000": {
+  "Glosses": [
+   "choisir en avance, sélectionner préalablement, désigner en avance"
+  ]
+ },
+ "greek 004304001001000": {
+  "Glosses": [
+   "choisir en avance, sélectionner préalablement, désigner en avance"
+  ]
+ },
+ "greek 004317001001000": {
+  "replace": [
+   [
+    "({S:05100101500016}",
+    "({S:05100101500016})"
+   ]
+  ]
+ },
+ "greek 004320001001000": {
+  "DefinitionShort": "la partie arrière du pied humain située sous la cheville",
+  "AIGenerated": true
+ },
+ "greek 004322001001000": {
+  "replace": [
+   [
+    " quelquonque",
+    " quelconque"
+   ]
+  ]
+ },
+ "greek 004339001001000": {
+  "Glosses": [
+   "esprit de divination"
+  ],
+  "replace": [
+   [
+    "de dévination",
+    "de divination"
+   ]
+  ]
+ },
+ "greek 004340001001000": {
+  "Glosses": [
+   "souvent, fréquent, fréquemment"
+  ],
+  "replace": [
+   [
+    "d'événements réliés",
+    "d'événements reliés"
+   ]
+  ]
+ },
+ "greek 004340001002000": {
+  "replace": [
+   [
+    "d'événements réliés",
+    "d'événements reliés"
+   ]
+  ]
+ },
+ "greek 004351001002000": {
+  "replace": [
+   [
+    "d'une lamparine",
+    "d'une lampe à huile"
+   ]
+  ]
+ },
+ "greek 004353001001000": {
+  "Glosses": [
+   "rouge feu"
+  ],
+  "AIGenerated": true
+ },
+ "greek 004355001001000": {
+  "replace": [
+   [
+    "d'une lamparine",
+    "d'une lampe à huile"
+   ],
+   [
+    "de brûler.|It",
+    "de brûler.|Il"
+   ],
+   [
+    "brûler.|Il is important",
+    "brûler.|Il est important"
+   ],
+   [
+    "important to",
+    "important d'indiquer"
+   ],
+   [
+    "d'indiquer indicate",
+    "d'indiquer que,"
+   ],
+   [
+    "d'indiquer que, that ",
+    "d'indiquer que, dans "
+   ],
+   [
+    "que, dans in ",
+    "que, dans l'expression "
+   ],
+   [
+    "l'expression the ",
+    "l'expression « "
+   ],
+   [
+    "l'expression « phrase",
+    "l'expression « son"
+   ],
+   [
+    "l'expression « son ‘her",
+    "l'expression « son embrasement"
+   ],
+   [
+    "embrasement burning’",
+    "embrasement »,"
+   ],
+   [
+    "embrasement », she",
+    "embrasement », c'est"
+   ],
+   [
+    "», c'est is ",
+    "», c'est elle "
+   ],
+   [
+    "c'est elle the ",
+    "c'est elle qui "
+   ],
+   [
+    "elle qui one",
+    "elle qui est"
+   ],
+   [
+    " qui est who",
+    " qui est brûlée."
+   ],
+   [
+    " brûlée. is ",
+    " brûlée. On "
+   ],
+   [
+    "brûlée. On burned.",
+    "brûlée. On peut"
+   ],
+   [
+    " On peut One",
+    " On peut donc"
+   ],
+   [
+    "peut donc may",
+    "peut donc rendre"
+   ],
+   [
+    "rendre therefore",
+    "rendre cette"
+   ],
+   [
+    "cette render",
+    "cette partie"
+   ],
+   [
+    "this part of",
+    "de"
+   ],
+   [
+    "{S:06601801800014} as ",
+    "{S:06601801800014} par "
+   ],
+   [
+    "{S:06601801800014} par ‘when",
+    "{S:06601801800014} par «"
+   ],
+   [
+    "{S:06601801800014} par « they",
+    "{S:06601801800014} par « quand"
+   ],
+   [
+    " « quand see",
+    " « quand ils"
+   ],
+   [
+    "quand ils the ",
+    "quand ils voient "
+   ],
+   [
+    "voient smoke",
+    "voient la"
+   ],
+   [
+    "voient la of",
+    "voient la fumée"
+   ],
+   [
+    "la fumée the",
+    "la fumée du"
+   ],
+   [
+    "fumée du fire",
+    "fumée du feu"
+   ],
+   [
+    " du feu that",
+    " du feu qui"
+   ],
+   [
+    "feu qui burns",
+    "feu qui la"
+   ],
+   [
+    "feu qui la her",
+    "feu qui la consume"
+   ],
+   [
+    "consume up.’",
+    "consume »."
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 004361001001000": {
+  "replace": [
+   [
+    "un marquer de",
+    "un marqueur de"
+   ],
+   [
+    "d'apprehension. ",
+    "d'appréhension."
+   ]
+  ]
+ },
+ "greek 004379001001000": {
+  "replace": [
+   [
+    "exemple un baton,",
+    "exemple un bâton,"
+   ]
+  ]
+ },
+ "greek 004380001001000": {
+  "replace": [
+   [
+    "exemple un baton,",
+    "exemple un bâton,"
+   ]
+  ]
+ },
+ "greek 004389001001000": {
+  "replace": [
+   [
+    "l'impliquation",
+    "l'implication"
+   ]
+  ]
+ },
+ "greek 004394001002000": {
+  "replace": [
+   [
+    "figuré de of",
+    "figuré de"
+   ]
+  ]
+ },
+ "greek 004394001003000": {
+  "replace": [
+   [
+    "figuré de of",
+    "figuré de"
+   ]
+  ]
+ },
+ "greek 004402001001000": {
+  "replace": [
+   [
+    "(derivé de ῥοῖζος",
+    "(dérivé de ῥοῖζος"
+   ]
+  ]
+ },
+ "greek 004403001002000": {
+  "Glosses": [
+   "guerre",
+   "combat",
+   "conflit"
+  ]
+ },
+ "greek 004409001001000": {
+  "Glosses": [
+   "vivre dans une saleté morale, vivre une vie complètement mauvaise"
+  ]
+ },
+ "greek 004415001001000": {
+  "replace": [
+   [
+    "(derivé de Ρωμαῖος",
+    "(dérivé de Ρωμαῖος"
+   ]
+  ]
+ },
+ "greek 004425001001000": {
+  "replace": [
+   [
+    " et religeux",
+    " et religieux"
+   ]
+  ]
+ },
+ "greek 004427001001000": {
+  "Glosses": [
+   "abandonner ses croyances, être secoué dans ses croyances, tourner le dos à ses croyances"
+  ],
+  "replace": [
+   [
+    "tellement troubé",
+    "tellement troublé"
+   ]
+  ]
+ },
+ "greek 004433001003000": {
+  "Glosses": [
+   "devenir perturbé, être profondément affligé, être dérangé"
+  ],
+  "replace": [
+   [
+    "et desamparé",
+    "et désemparé"
+   ]
+  ]
+ },
+ "greek 004434001002000": {
+  "replace": [
+   [
+    "05800700200034}",
+    "05800700200034})"
+   ]
+  ]
+ },
+ "greek 004446001001000": {
+  "Glosses": [
+   "Samothrace"
+  ]
+ },
+ "greek 004451001001000": {
+  "replace": [
+   [
+    "large plache",
+    "large plaque"
+   ]
+  ]
+ },
+ "greek 004456001001000": {
+  "replace": [
+   [
+    "matiériaux",
+    "matériaux"
+   ],
+   [
+    "({D:6.149)",
+    "({D:6.149})"
+   ]
+  ]
+ },
+ "greek 004463001006000": {
+  "replace": [
+   [
+    "ou reflètant",
+    "ou reflétant"
+   ]
+  ]
+ },
+ "greek 004470001002000": {
+  "replace": [
+   [
+    "une extension",
+    "(une extension"
+   ]
+  ]
+ },
+ "greek 004471001001000": {
+  "replace": [
+   [
+    "référence réfléxive",
+    "référence réflexive"
+   ]
+  ]
+ },
+ "greek 004474001001000": {
+  "replace": [
+   [
+    "\"l'Empéreur\",",
+    "\"l'Empereur\","
+   ],
+   [
+    "à l'empéreur",
+    "à l'empereur"
+   ]
+  ]
+ },
+ "greek 004474001002000": {
+  "Glosses": [
+   "l'Empereur"
+  ],
+  "replace": [
+   [
+    " réverence\",",
+    " révérence\","
+   ],
+   [
+    "pour l'empéreur",
+    "pour l'empereur"
+   ],
+   [
+    "sémi-divin. ",
+    "semi-divin."
+   ]
+  ]
+ },
+ "greek 004479001003000": {
+  "Glosses": [
+   "trembler, tremblement, frissonner, secouer"
+  ]
+ },
+ "greek 004483001001000": {
+  "Glosses": [
+   "subir des attaques épileptiques, être un épileptique"
+  ],
+  "replace": [
+   [
+    " d'épilépsie",
+    " d'épilepsie"
+   ]
+  ]
+ },
+ "greek 004486001001000": {
+  "replace": [
+   [
+    "elatif à s'approprier,",
+    "relatif à s'approprier,"
+   ]
+  ]
+ },
+ "greek 004488001001000": {
+  "replace": [
+   [
+    "gouverneur de Chipre",
+    "gouverneur de Chypre"
+   ]
+  ]
+ },
+ "greek 004512001001000": {
+  "replace": [
+   [
+    "pour protèger",
+    "pour protéger"
+   ]
+  ]
+ },
+ "greek 004517001001000": {
+  "replace": [
+   [
+    "dans un tami",
+    "dans un tamis"
+   ]
+  ]
+ },
+ "greek 004521001002000": {
+  "replace": [
+   [
+    "produits céraliers",
+    "produits céréaliers"
+   ]
+  ]
+ },
+ "greek 004523001001000": {
+  "Glosses": [
+   "une quantité raisonnable de rations alimentaires."
+  ],
+  "replace": [
+   [
+    " authorisé) ",
+    " autorisé)"
+   ],
+   [
+    "serviteurs).",
+    "serviteurs)\"."
+   ]
+  ]
+ },
+ "greek 004526001003000": {
+  "replace": [
+   [
+    "{L:σιωπάω<SDBG:σιωπάω:000000>}) le procèss",
+    "{L:σιωπάω<SDBG:σιωπάω:000000>}) le processus"
+   ]
+  ]
+ },
+ "greek 004528001001000": {
+  "replace": [
+   [
+    "ont un baton",
+    "ont un bâton"
+   ]
+  ]
+ },
+ "greek 004529001002000": {
+  "Glosses": [
+   "labourer le sol, creuser"
+  ]
+ },
+ "greek 004536001006000": {
+  "replace": [
+   [
+    "verset 3 et et ἐν",
+    "verset 3 et ἐν"
+   ]
+  ]
+ },
+ "greek 004541001001000": {
+  "replace": [
+   [
+    "dans une endroit",
+    "dans un endroit"
+   ],
+   [
+    "endroit définit",
+    "endroit défini"
+   ]
+  ]
+ },
+ "greek 004542001003000": {
+  "replace": [
+   [
+    "σκήνωμα[c] .",
+    "σκήνωμα[c]."
+   ]
+  ]
+ },
+ "greek 004544001001000": {
+  "replace": [
+   [
+    "{L:σκιρτάω<SDBG:σκιρτάω:000001>}).|Dans",
+    "{L:σκιρτάω<SDBG:σκιρτάω:000001>}.|Dans"
+   ]
+  ]
+ },
+ "greek 004546001004000": {
+  "Glosses": [
+   "dur, sévère, exigeant"
+  ]
+ },
+ "greek 004550001002000": {
+  "Glosses": [
+   "courbé, sans scrupules, malhonnête"
+  ],
+  "replace": [
+   [
+    "et malhonête",
+    "et malhonnête"
+   ]
+  ]
+ },
+ "greek 004558001002000": {
+  "Comments": "Il est rare que l'on puisse associer l'idée de « devenir obscur » à l'incapacité de comprendre ou de saisir. On peut parfois employer une figure de style parallèle en utilisant une expression telle que « ne pas être capable de voir ». Par exemple, dans {S:04500102100036}, il est parfois possible de traduire « leurs esprits insensés sont devenus incapables de voir la vérité », et dans {S:04900401800002}, il est parfois possible de traduire « ils n'étaient pas capables de voir avec leur intelligence ».",
+  "AIGenerated": true
+ },
+ "greek 004564001001000": {
+  "replace": [
+   [
+    "ou coercion ",
+    "ou coercition"
+   ]
+  ]
+ },
+ "greek 004573001001000": {
+  "replace": [
+   [
+    "stupéfiante{N:001}\n. ",
+    "stupéfiante{N:001}."
+   ]
+  ]
+ },
+ "greek 004580001002000": {
+  "replace": [
+   [
+    "qu'on considére",
+    "qu'on considère"
+   ]
+  ]
+ },
+ "greek 004581001002000": {
+  "replace": [
+   [
+    "\"connaissance técnique,",
+    "\"connaissance technique,"
+   ],
+   [
+    "inteligente.",
+    "intelligente."
+   ]
+  ]
+ },
+ "greek 004584001001000": {
+  "replace": [
+   [
+    "personne se sécouer",
+    "personne se secouer"
+   ]
+  ]
+ },
+ "greek 004586001001000": {
+  "Glosses": [
+   "vivre dans les plaisirs"
+  ]
+ },
+ "greek 004587001001000": {
+  "Glosses": [
+   "tirer, attraper, tirer l'attention"
+  ]
+ },
+ "greek 004593001001000": {
+  "Glosses": [
+   "jacasse, charlatan"
+  ]
+ },
+ "greek 004595001001000": {
+  "replace": [
+   [
+    " marchandisé",
+    " commercialisé"
+   ]
+  ]
+ },
+ "greek 004600001003000": {
+  "replace": [
+   [
+    "a pour vous.",
+    "a pour vous\"."
+   ]
+  ]
+ },
+ "greek 004601001001000": {
+  "replace": [
+   [
+    "pour absorder",
+    "pour absorber"
+   ]
+  ]
+ },
+ "greek 004603001001000": {
+  "replace": [
+   [
+    "instrummental",
+    "instrumental"
+   ]
+  ]
+ },
+ "greek 004604001001000": {
+  "replace": [
+   [
+    "(derivé de {L:σπείρω<SDBG:σπείρω:000000>}",
+    "(dérivé de {L:σπείρω<SDBG:σπείρω:000000>}"
+   ]
+  ]
+ },
+ "greek 004608001001000": {
+  "replace": [
+   [
+    "{{L:σπουδή<SDBG:σπουδή:000000>}}[b]",
+    "{L:σπουδή<SDBG:σπουδή:000000>}[b]"
+   ]
+  ]
+ },
+ "greek 004614001001000": {
+  "replace": [
+   [
+    "'insurrection\",",
+    "'insurrection',"
+   ]
+  ]
+ },
+ "greek 004630001001000": {
+  "replace": [
+   [
+    "sous sevères",
+    "sous sévères"
+   ]
+  ]
+ },
+ "greek 004633001002000": {
+  "Glosses": [
+   "fortifier, rendre plus ferme"
+  ]
+ },
+ "greek 004640001001000": {
+  "replace": [
+   [
+    "être dans un",
+    "être dans une"
+   ]
+  ]
+ },
+ "greek 004644001001000": {
+  "replace": [
+   [
+    "spéciallement",
+    "spécialement"
+   ],
+   [
+    "type de maque",
+    "type de marque"
+   ],
+   [
+    "l'appartennance",
+    "l'appartenance"
+   ]
+  ]
+ },
+ "greek 004644001002000": {
+  "replace": [
+   [
+    "sans un déssin",
+    "sans un dessin"
+   ]
+  ]
+ },
+ "greek 004646001001000": {
+  "Glosses": [
+   "luire",
+   "éblouir",
+   "briller",
+   "étinceler"
+  ]
+ },
+ "greek 004649001001000": {
+  "Glosses": [
+   "Stoïcien, celui qui adhère à la philosophie stoïcienne"
+  ],
+  "replace": [
+   [
+    "la nécéssité ",
+    "la nécessité"
+   ]
+  ]
+ },
+ "greek 004650001001000": {
+  "replace": [
+   [
+    "et l'universe",
+    "et l'univers"
+   ]
+  ]
+ },
+ "greek 004653001008000": {
+  "Glosses": [
+   "faire taire, supprimer toute raison de parole"
+  ]
+ },
+ "greek 004665001004000": {
+  "Glosses": [
+   "rendre",
+   "retourner un règlement"
+  ]
+ },
+ "greek 004666001001000": {
+  "Glosses": [
+   "vivre sensuellement, vivre de façon intempérante, luxure, vie sensuelle"
+  ]
+ },
+ "greek 004672001002000": {
+  "replace": [
+   [
+    " chagrineaux",
+    " chagriné"
+   ]
+  ]
+ },
+ "greek 004676001001000": {
+  "Glosses": [
+   "un proche, parenté"
+  ]
+ },
+ "greek 004676001002000": {
+  "replace": [
+   [
+    "{L:πατριά<SDBG:πατριά:000001>}[b] or ",
+    "{L:πατριά<SDBG:πατριά:000001>}[b] ou "
+   ]
+  ]
+ },
+ "greek 004681001001000": {
+  "Glosses": [
+   "rejoindre dans la souffrance, prendre part à la souffrance de, souffrir avec"
+  ]
+ },
+ "greek 004682001001000": {
+  "Glosses": [
+   "rejoindre dans la souffrance, prendre part à la souffrance de, souffrir avec"
+  ]
+ },
+ "greek 004685001001000": {
+  "replace": [
+   [
+    "particulièrment",
+    "particulièrement"
+   ]
+  ]
+ },
+ "greek 004692001001000": {
+  "replace": [
+   [
+    "attrapper dans",
+    "attraper dans"
+   ]
+  ]
+ },
+ "greek 004697001001000": {
+  "Glosses": [
+   "juger par degré de similitude, comparer"
+  ]
+ },
+ "greek 004699001001000": {
+  "Glosses": [
+   "par coïncidence, par hasard"
+  ],
+  "replace": [
+   [
+    " coincidence",
+    " coïncidence"
+   ]
+  ]
+ },
+ "greek 004701001001000": {
+  "replace": [
+   [
+    "sens élargi ",
+    "(sens élargi "
+   ]
+  ]
+ },
+ "greek 004705001001000": {
+  "Glosses": [
+   "faire se marier, s'unir par le mariage"
+  ],
+  "replace": [
+   [
+    "de marriage ",
+    "de mariage"
+   ]
+  ]
+ },
+ "greek 004717001001000": {
+  "replace": [
+   [
+    "prendre bûtins",
+    "prendre du butin"
+   ],
+   [
+    " de guerres.",
+    " de guerre."
+   ]
+  ]
+ },
+ "greek 004724001003000": {
+  "Glosses": [
+   "débattre, discuter intensément"
+  ],
+  "replace": [
+   [
+    "contranstés. ",
+    "contrastés."
+   ]
+  ]
+ },
+ "greek 004724001004000": {
+  "replace": [
+   [
+    "intentions amicables",
+    "intentions amicales"
+   ]
+  ]
+ },
+ "greek 004726001003000": {
+  "replace": [
+   [
+    " comme certe",
+    " comme certaine"
+   ]
+  ]
+ },
+ "greek 004732001001000": {
+  "Glosses": [
+   "soutenir par témoignage, pourvoir appui d'évidence, témoigner en soutien de (quelqu'un)"
+  ]
+ },
+ "greek 004733001001000": {
+  "replace": [
+   [
+    " en en ayant",
+    " en ayant"
+   ]
+  ]
+ },
+ "greek 004744001001000": {
+  "Glosses": [
+   "rejoindre dans la souffrance, assumer sa part de souffrance, souffrir avec"
+  ]
+ },
+ "greek 004748001001000": {
+  "Glosses": [
+   "s'effondrer"
+  ]
+ },
+ "greek 004750001003000": {
+  "Glosses": [
+   "provoquer une sévère difficulté, oppresser, surcharger"
+  ]
+ },
+ "greek 004753001001000": {
+  "replace": [
+   [
+    "une groupe de",
+    "un groupe de"
+   ]
+  ]
+ },
+ "greek 004761001002000": {
+  "replace": [
+   [
+    " suffisament",
+    " suffisamment"
+   ]
+  ]
+ },
+ "greek 004767001001000": {
+  "replace": [
+   [
+    "relative, souvant",
+    "relative, souvent"
+   ]
+  ]
+ },
+ "greek 004770001001000": {
+  "replace": [
+   [
+    " une grandre",
+    " une grande"
+   ]
+  ]
+ },
+ "greek 004772001002000": {
+  "replace": [
+   [
+    " enphatisant",
+    " en mettant l'accent sur"
+   ]
+  ]
+ },
+ "greek 004774001001000": {
+  "replace": [
+   [
+    "a été arrété",
+    "a été arrêté"
+   ],
+   [
+    "et encarcéré",
+    "et incarcéré"
+   ]
+  ]
+ },
+ "greek 004780001001000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ],
+   [
+    "proximité spatialle",
+    "proximité spatiale"
+   ]
+  ]
+ },
+ "greek 004781001001000": {
+  "Glosses": [
+   "se reposer ensemble, en compagnie de quelqu'un d'autre, se reposer avec quelqu'un"
+  ]
+ },
+ "greek 004784001002000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ],
+   [
+    "proximité spatialle",
+    "proximité spatiale"
+   ]
+  ]
+ },
+ "greek 004790001001000": {
+  "Glosses": [
+   "croître avec, grandir ensemble"
+  ],
+  "replace": [
+   [
+    "temps (coomparer",
+    "temps (comparer"
+   ]
+  ]
+ },
+ "greek 004791001002000": {
+  "replace": [
+   [
+    "ce qui amene",
+    "ce qui amène"
+   ]
+  ]
+ },
+ "greek 004797001002000": {
+  "replace": [
+   [
+    "et religeuse,",
+    "et religieuses,"
+   ]
+  ]
+ },
+ "greek 004798001001000": {
+  "Glosses": [
+   "savoir",
+   "avoir conscience de",
+   "se sentir"
+  ]
+ },
+ "greek 004802001001000": {
+  "replace": [
+   [
+    " séléctionné",
+    " sélectionné"
+   ]
+  ]
+ },
+ "greek 004815001003000": {
+  "replace": [
+   [
+    "pressionner ",
+    "presser "
+   ]
+  ]
+ },
+ "greek 004815001005000": {
+  "replace": [
+   [
+    "implique duration",
+    "implique durée"
+   ]
+  ]
+ },
+ "greek 004815001008000": {
+  "replace": [
+   [
+    "être mantenu",
+    "être maintenu"
+   ]
+  ]
+ },
+ "greek 004821001001000": {
+  "replace": [
+   [
+    "pressionner ",
+    "presser "
+   ]
+  ]
+ },
+ "greek 004823001001000": {
+  "replace": [
+   [
+    "utilisere ses",
+    "utiliser ses"
+   ]
+  ]
+ },
+ "greek 004830001001000": {
+  "replace": [
+   [
+    " comprennant",
+    " comprenant"
+   ]
+  ]
+ },
+ "greek 004841001002000": {
+  "replace": [
+   [
+    "dans un trype",
+    "dans un type"
+   ]
+  ]
+ },
+ "greek 004844001001000": {
+  "Glosses": [
+   "nourri ou élevé avec, frère ou soeur adoptive"
+  ]
+ },
+ "greek 004844001002000": {
+  "replace": [
+   [
+    "d'avoir été élévé",
+    "d'avoir été élevé"
+   ]
+  ]
+ },
+ "greek 004853001001000": {
+  "replace": [
+   [
+    "dérivé de {L:Συρία<SDBG:Συρία:000000>}",
+    "(dérivé de {L:Συρία<SDBG:Συρία:000000>}"
+   ],
+   [
+    "{L:Συρία<SDBG:Συρία:000000>} ‘Syria,’",
+    "{L:Συρία<SDBG:Συρία:000000>} ‘Syrie’,"
+   ]
+  ]
+ },
+ "greek 004856001002000": {
+  "replace": [
+   [
+    " resistance ",
+    " résistance"
+   ]
+  ]
+ },
+ "greek 004860001001000": {
+  "replace": [
+   [
+    "(derivé de {L:συνίστημι<SDBG:συνίστημι:000000>}[a]",
+    "(dérivé de {L:συνίστημι<SDBG:συνίστημι:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 004863001001000": {
+  "Glosses": [
+   "gémir ensemble, soupirer ensemble"
+  ],
+  "replace": [
+   [
+    "gemir ou soupirer",
+    "gémir ou soupirer"
+   ]
+  ]
+ },
+ "greek 004867001002000": {
+  "replace": [
+   [
+    " {L:conspiracy<SDBG:συνωμοσία:000000>}.",
+    ""
+   ]
+  ]
+ },
+ "greek 004887001001000": {
+  "replace": [
+   [
+    "{S:04600602000020} glorifier Dieu",
+    "{S:04600602000020} \"glorifier Dieu"
+   ]
+  ]
+ },
+ "greek 004891001002000": {
+  "replace": [
+   [
+    "extensivement",
+    "largement"
+   ]
+  ]
+ },
+ "greek 004894001001000": {
+  "Glosses": [
+   "aide",
+   "sauveteur",
+   "sauveur"
+  ]
+ },
+ "greek 004904001001000": {
+  "replace": [
+   [
+    "chrétienne de Joppée",
+    "chrétienne de Joppé"
+   ]
+  ]
+ },
+ "greek 004910001001000": {
+  "replace": [
+   [
+    "mentallement",
+    "mentalement"
+   ]
+  ]
+ },
+ "greek 004913001001000": {
+  "replace": [
+   [
+    "dans un forme",
+    "dans une forme"
+   ]
+  ]
+ },
+ "greek 004914001002000": {
+  "replace": [
+   [
+    "bonnes choses')",
+    "bonnes choses\")"
+   ]
+  ]
+ },
+ "greek 004915001001000": {
+  "replace": [
+   [
+    "un séquence ",
+    "une séquence "
+   ]
+  ]
+ },
+ "greek 004919001004000": {
+  "Glosses": [
+   "rendre humble, humilier"
+  ]
+ },
+ "greek 004919001005000": {
+  "Glosses": [
+   "humilier, faire honte"
+  ],
+  "replace": [
+   [
+    "la l'humilliation",
+    "l'humiliation"
+   ]
+  ]
+ },
+ "greek 004919001006000": {
+  "replace": [
+   [
+    "ciirconstaces",
+    "circonstances"
+   ]
+  ]
+ },
+ "greek 004922001001000": {
+  "replace": [
+   [
+    "étant sécouée",
+    "étant secouée"
+   ]
+  ]
+ },
+ "greek 004922001002000": {
+  "replace": [
+   [
+    "comportement desordonné",
+    "comportement désordonné"
+   ]
+  ]
+ },
+ "greek 004927001005000": {
+  "replace": [
+   [
+    " regulière. ",
+    " régulière."
+   ]
+  ]
+ },
+ "greek 004930001001000": {
+  "replace": [
+   [
+    "pour hébérger",
+    "pour héberger"
+   ]
+  ]
+ },
+ "greek 004936001001000": {
+  "replace": [
+   [
+    "points coordonés",
+    "points coordonnés"
+   ]
+  ]
+ },
+ "greek 004936001004000": {
+  "Glosses": [
+   "à la fois … et"
+  ],
+  "DefinitionShort": "marqueur d'un ensemble formé de deux éléments étroitement liés",
+  "AIGenerated": true
+ },
+ "greek 004944001001000": {
+  "replace": [
+   [
+    "divers matérieux",
+    "divers matériaux"
+   ]
+  ]
+ },
+ "greek 004951001001000": {
+  "replace": [
+   [
+    " intièrement",
+    " entièrement"
+   ]
+  ]
+ },
+ "greek 004955001005000": {
+  "replace": [
+   [
+    "aux intances",
+    "aux instances"
+   ],
+   [
+    "gouvernemantales ",
+    "gouvernementales"
+   ]
+  ]
+ },
+ "greek 004955001006000": {
+  "replace": [
+   [
+    "qui précéde,",
+    "qui précède,"
+   ]
+  ]
+ },
+ "greek 004962001001000": {
+  "replace": [
+   [
+    "dans une serie",
+    "dans une série"
+   ]
+  ]
+ },
+ "greek 004968001001000": {
+  "Glosses": [
+   "tétrarque",
+   "gouverneur de région"
+  ]
+ },
+ "greek 004998001001000": {
+  "replace": [
+   [
+    " représaille",
+    " représailles"
+   ]
+  ]
+ },
+ "greek 005000001002000": {
+  "replace": [
+   [
+    "proéminance. ",
+    "proéminence."
+   ]
+  ]
+ },
+ "greek 005008001001000": {
+  "replace": [
+   [
+    "A ",
+    "Une "
+   ],
+   [
+    "Une literal ",
+    "Une traduction "
+   ],
+   [
+    " translation",
+    " littérale"
+   ],
+   [
+    "littérale of",
+    "littérale de"
+   ],
+   [
+    "littérale de the ",
+    "littérale de l'expression "
+   ],
+   [
+    "l'expression phrase ",
+    "l'expression « "
+   ],
+   [
+    "« ‘whitewashed ",
+    "« mur "
+   ],
+   [
+    "« mur wall’ ",
+    "« mur blanchi "
+   ],
+   [
+    "is rarely meaningful. Sometimes one can use",
+    "»"
+   ],
+   [
+    " descriptive",
+    " rarement un sens. On peut parfois employer une expression descriptive"
+   ],
+   [
+    "descriptive phrase ",
+    "descriptive telle "
+   ],
+   [
+    " telle such ",
+    " telle que "
+   ],
+   [
+    "telle que as ",
+    "telle que « "
+   ],
+   [
+    "telle que « ‘a",
+    "telle que « un"
+   ],
+   [
+    "que « un dirty",
+    "que « un mur"
+   ],
+   [
+    "un mur wall ",
+    "un mur sale "
+   ],
+   [
+    "mur sale which",
+    "mur sale qu'on"
+   ],
+   [
+    "sale qu'on is ",
+    "sale qu'on fait "
+   ],
+   [
+    "qu'on fait made ",
+    "qu'on fait paraître "
+   ],
+   [
+    "paraître to ",
+    "paraître blanc "
+   ],
+   [
+    " blanc look ",
+    " blanc » "
+   ],
+   [
+    "blanc » white’",
+    "blanc » ou"
+   ],
+   [
+    "blanc » ou or",
+    "blanc » ou «"
+   ],
+   [
+    "blanc » ou « ‘…",
+    "blanc » ou « …"
+   ],
+   [
+    "» ou « … to ",
+    "» ou « … paraître "
+   ],
+   [
+    "paraître look ",
+    "paraître propre "
+   ],
+   [
+    "propre clean.’",
+    "propre »."
+   ],
+   [
+    "propre ». In",
+    "propre ». Dans"
+   ],
+   [
+    "». Dans other",
+    "». Dans d'autres"
+   ],
+   [
+    "d'autres instances",
+    "d'autres cas,"
+   ],
+   [
+    "d'autres cas, one ",
+    "d'autres cas, on "
+   ],
+   [
+    " cas, on may",
+    " cas, on peut"
+   ],
+   [
+    "on peut wish",
+    "on peut souhaiter"
+   ],
+   [
+    "souhaiter to ",
+    "souhaiter mettre "
+   ],
+   [
+    "mettre focus",
+    "mettre l'accent"
+   ],
+   [
+    "l'accent upon",
+    "l'accent sur"
+   ],
+   [
+    "l'accent sur the ",
+    "l'accent sur la "
+   ],
+   [
+    " la function",
+    " la fonction"
+   ],
+   [
+    "fonction suggested",
+    "fonction suggérée"
+   ],
+   [
+    " suggérée by",
+    " suggérée par"
+   ],
+   [
+    "suggérée par the",
+    "suggérée par l'expression"
+   ],
+   [
+    "l'expression idiom",
+    "l'expression idiomatique"
+   ],
+   [
+    "‘whitewashed",
+    "«"
+   ],
+   [
+    "idiomatique « wall’",
+    "idiomatique « mur"
+   ],
+   [
+    "idiomatique « mur and",
+    "idiomatique « mur blanchi"
+   ],
+   [
+    "blanchi employ ",
+    "blanchi » et employer une expression telle que « quelqu'un qu'on "
+   ],
+   [
+    "qu'on a phrase",
+    "qu'on a fait"
+   ],
+   [
+    " a fait such",
+    " a fait paraître"
+   ],
+   [
+    "paraître as ",
+    "paraître bon "
+   ],
+   [
+    "paraître bon ‘one",
+    "paraître bon mais"
+   ],
+   [
+    "bon mais who",
+    "bon mais qui"
+   ],
+   [
+    "mais qui has",
+    "mais qui ne"
+   ],
+   [
+    " qui ne been",
+    " qui ne l'est"
+   ],
+   [
+    "ne l'est made",
+    "ne l'est pas"
+   ],
+   [
+    "l'est pas to",
+    "l'est pas vraiment"
+   ],
+   [
+    "look good but really isn’t.’",
+    "»."
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 005024001001000": {
+  "replace": [
+   [
+    "( sens figuré",
+    "(sens figuré"
+   ]
+  ]
+ },
+ "greek 005030001001000": {
+  "replace": [
+   [
+    "alimnetaiton",
+    "alimentation"
+   ]
+  ]
+ },
+ "greek 005031001001000": {
+  "Glosses": [
+   "courir, se dépêcher"
+  ],
+  "replace": [
+   [
+    "courrir, avec",
+    "courir, avec"
+   ]
+  ]
+ },
+ "greek 005031001002000": {
+  "replace": [
+   [
+    "construction absolute)",
+    "construction absolue)"
+   ]
+  ]
+ },
+ "greek 005032001001000": {
+  "replace": [
+   [
+    "\"l'oeil\" d'une aiguille ",
+    "\"l'oeil\" d'une aiguille)"
+   ]
+  ]
+ },
+ "greek 005037001001000": {
+  "replace": [
+   [
+    "succéssives ",
+    "successives"
+   ]
+  ]
+ },
+ "greek 005041001001000": {
+  "replace": [
+   [
+    "bâtiment, qui ets",
+    "bâtiment, qui est"
+   ]
+  ]
+ },
+ "greek 005044001001000": {
+  "Glosses": [
+   "de cheveux, chevelu"
+  ]
+ },
+ "greek 005048001001000": {
+  "Glosses": [
+   "supporter, être patient avec, tolérer"
+  ]
+ },
+ "greek 005053001001000": {
+  "replace": [
+   [
+    "conformité avec une",
+    "conformité avec un"
+   ]
+  ]
+ },
+ "greek 005054001001000": {
+  "replace": [
+   [
+    "NT) une serie",
+    "NT) une série"
+   ]
+  ]
+ },
+ "greek 005054001002000": {
+  "replace": [
+   [
+    "charactérisé",
+    "caractérisé"
+   ]
+  ]
+ },
+ "greek 005058001001000": {
+  "replace": [
+   [
+    "d'une aiguille\n",
+    "d'une aiguille)"
+   ]
+  ]
+ },
+ "greek 005059001001000": {
+  "replace": [
+   [
+    "d'une aiguille\n",
+    "d'une aiguille)"
+   ]
+  ]
+ },
+ "greek 005061001001000": {
+  "replace": [
+   [
+    "luxure, souvant",
+    "luxure, souvent"
+   ],
+   [
+    "intémpérée. ",
+    "intempérée."
+   ]
+  ]
+ },
+ "greek 005062001001000": {
+  "replace": [
+   [
+    "luxure, souvant",
+    "luxure, souvent"
+   ],
+   [
+    "intémpérée.\n",
+    "intempérée."
+   ]
+  ]
+ },
+ "greek 005068001001000": {
+  "replace": [
+   [
+    "|iRetribuer,",
+    "|rétribuer,"
+   ]
+  ]
+ },
+ "greek 005070001003000": {
+  "replace": [
+   [
+    "forme visuel",
+    "forme visuelle"
+   ],
+   [
+    "visuelle designé",
+    "visuelle destinée"
+   ]
+  ]
+ },
+ "greek 005071001001000": {
+  "replace": [
+   [
+    "traduction \" frapper.",
+    "traduction \" frapper\"."
+   ]
+  ]
+ },
+ "greek 005072001001000": {
+  "replace": [
+   [
+    "un ephésien ",
+    "un Éphésien "
+   ]
+  ]
+ },
+ "greek 005073001001000": {
+  "replace": [
+   [
+    "inquiétation",
+    "inquiétude"
+   ]
+  ]
+ },
+ "greek 005078001001000": {
+  "replace": [
+   [
+    "( sens élargi",
+    "(sens élargi"
+   ]
+  ]
+ },
+ "greek 005080001001000": {
+  "replace": [
+   [
+    "père legendaire",
+    "père légendaire"
+   ]
+  ]
+ },
+ "greek 005085001001000": {
+  "DefinitionShort": "type de quartz très dur, translucide et généralement transparent",
+  "replace": [
+   [
+    "{L:ὕαλος<SDBG:ὕαλος:000001>}).",
+    "{L:ὕαλος<SDBG:ὕαλος:000001>}."
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 005089001002000": {
+  "replace": [
+   [
+    "\"correct, accuré\",",
+    "\"correct, exact\","
+   ]
+  ]
+ },
+ "greek 005098001005000": {
+  "replace": [
+   [
+    "{S:04002301500044} fils ",
+    "{S:04002301500044} \"fils "
+   ]
+  ]
+ },
+ "greek 005098001016000": {
+  "replace": [
+   [
+    "comparer{L:υἱός<SDBG:υἱός:000004>})",
+    "comparer {L:υἱός<SDBG:υἱός:000004>})"
+   ]
+  ]
+ },
+ "greek 005099001002000": {
+  "replace": [
+   [
+    "partie emboisé",
+    "partie boisée"
+   ]
+  ]
+ },
+ "greek 005103001001000": {
+  "replace": [
+   [
+    "contenu religeux",
+    "contenu religieux"
+   ]
+  ]
+ },
+ "greek 005107001001000": {
+  "replace": [
+   [
+    "étant legalement",
+    "étant légalement"
+   ]
+  ]
+ },
+ "greek 005108001002000": {
+  "replace": [
+   [
+    "une baitaille",
+    "une bataille"
+   ]
+  ]
+ },
+ "greek 005114001001000": {
+  "replace": [
+   [
+    "génitif) un marquer",
+    "génitif) un marqueur"
+   ]
+  ]
+ },
+ "greek 005114001003000": {
+  "Glosses": [
+   "plus que, à un plus grand degré que, au-delà"
+  ]
+ },
+ "greek 005116001001000": {
+  "replace": [
+   [
+    "marier)){N:001}\n ",
+    "marier){N:001}"
+   ]
+  ]
+ },
+ "greek 005117001001000": {
+  "replace": [
+   [
+    "indépendament",
+    "indépendamment"
+   ]
+  ]
+ },
+ "greek 005117001002000": {
+  "replace": [
+   [
+    "un marquer de",
+    "un marqueur de"
+   ],
+   [
+    "marqueur de stutut",
+    "marqueur de statut"
+   ],
+   [
+    "facteur aditionnel",
+    "facteur additionnel"
+   ],
+   [
+    "additionnel de dégré",
+    "additionnel de degré"
+   ]
+  ]
+ },
+ "greek 005120001001000": {
+  "replace": [
+   [
+    "allant au-délà",
+    "allant au-delà"
+   ]
+  ]
+ },
+ "greek 005126001001000": {
+  "Glosses": [
+   "s'étendre au-delà de, s'étirer au-delà, dépasser les limites"
+  ]
+ },
+ "greek 005129001002000": {
+  "replace": [
+   [
+    "{S:04700501400012} l'amour",
+    "{S:04700501400012} \"l'amour"
+   ]
+  ]
+ },
+ "greek 005144001001000": {
+  "replace": [
+   [
+    "dérivé de {L:ὑπακούω<SDBG:ὑπακούω:000000>}[a]",
+    "(dérivé de {L:ὑπακούω<SDBG:ὑπακούω:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 005148001003000": {
+  "replace": [
+   [
+    "ou evénément ",
+    "ou événement"
+   ]
+  ]
+ },
+ "greek 005152001001000": {
+  "replace": [
+   [
+    "significaiton",
+    "signification"
+   ]
+  ]
+ },
+ "greek 005162001001000": {
+  "replace": [
+   [
+    " qui prétent",
+    " qui prétend"
+   ]
+  ]
+ },
+ "greek 005164001001000": {
+  "Glosses": [
+   "reste, petite partie"
+  ],
+  "replace": [
+   [
+    " qui contine",
+    " qui continue"
+   ]
+  ]
+ },
+ "greek 005170001001000": {
+  "replace": [
+   [
+    "que tu as.|Il",
+    "que tu as\".|Il"
+   ]
+  ]
+ },
+ "greek 005180001001000": {
+  "replace": [
+   [
+    " préviament ",
+    " préalablement"
+   ]
+  ]
+ },
+ "greek 005183001001000": {
+  "Glosses": [
+   "assujettir, amener sous contrôle"
+  ]
+ },
+ "greek 005187001001000": {
+  "replace": [
+   [
+    "de {ὑπομονή}",
+    "de ὑπομονή"
+   ]
+  ]
+ },
+ "greek 005194001001000": {
+  "replace": [
+   [
+    "dérivé de {L:ὑστερέω<SDBG:ὑστερέω:000000>}[a]",
+    "(dérivé de {L:ὑστερέω<SDBG:ὑστερέω:000000>}[a]"
+   ]
+  ]
+ },
+ "greek 005199001006000": {
+  "replace": [
+   [
+    "(comparatif de of",
+    "(comparatif de"
+   ]
+  ]
+ },
+ "greek 005207001003000": {
+  "Glosses": [
+   "faire connaître",
+   "rendre clair",
+   "dévoiler",
+   "mettre en lumière",
+   "divulguer",
+   "révélation"
+  ]
+ },
+ "greek 005210001002000": {
+  "Glosses": [
+   "faire connaître",
+   "rendre clair",
+   "dévoiler",
+   "mettre en lumière",
+   "divulguer",
+   "révélation"
+  ]
+ },
+ "greek 005212001001000": {
+  "Glosses": [
+   "faire connaître",
+   "rendre clair",
+   "dévoiler",
+   "mettre en lumière",
+   "divulguer",
+   "révélation"
+  ]
+ },
+ "greek 005216001001000": {
+  "replace": [
+   [
+    "pompeuse, implicant",
+    "pompeuse, impliquant"
+   ]
+  ]
+ },
+ "greek 005218001001000": {
+  "Glosses": [
+   "ravin",
+   "étroite vallée escarpée"
+  ],
+  "AIGenerated": true
+ },
+ "greek 005227001001000": {
+  "replace": [
+   [
+    "se nourrisent",
+    "se nourrissent"
+   ]
+  ]
+ },
+ "greek 005232001009000": {
+  "replace": [
+   [
+    " parole.'|Il",
+    " parole\".|Il"
+   ]
+  ]
+ },
+ "greek 005233001001000": {
+  "Glosses": [
+   "fuir, échapper, fuite"
+  ]
+ },
+ "greek 005233001005000": {
+  "replace": [
+   [
+    " disparaïtre",
+    " disparaître"
+   ]
+  ]
+ },
+ "greek 005237001001000": {
+  "replace": [
+   [
+    "Félix en atnt",
+    "Félix en tant"
+   ]
+  ]
+ },
+ "greek 005241001002000": {
+  "replace": [
+   [
+    "causer prejudice",
+    "causer préjudice"
+   ]
+  ]
+ },
+ "greek 005263001001000": {
+  "replace": [
+   [
+    " Dieu.'|Voir",
+    " Dieu\".|Voir"
+   ]
+  ]
+ },
+ "greek 005264001001000": {
+  "replace": [
+   [
+    "est orignaire",
+    "est originaire"
+   ]
+  ]
+ },
+ "greek 005276001001000": {
+  "replace": [
+   [
+    "personne de status",
+    "personne de statut"
+   ]
+  ]
+ },
+ "greek 005277001001000": {
+  "Glosses": [
+   "très aimable, intensément dévoué à, très affectionné"
+  ]
+ },
+ "greek 005284001001000": {
+  "replace": [
+   [
+    "{S:04400703000030} dans les",
+    "{S:04400703000030} \"dans les"
+   ]
+  ]
+ },
+ "greek 005286001001000": {
+  "replace": [
+   [
+    "dérivé de {L:φλυαρέω<SDBG:φλυαρέω:000000>}",
+    "(dérivé de {L:φλυαρέω<SDBG:φλυαρέω:000000>}"
+   ]
+  ]
+ },
+ "greek 005290001001000": {
+  "replace": [
+   [
+    "une inquiètude",
+    "une inquiétude"
+   ]
+  ]
+ },
+ "greek 005293001001000": {
+  "replace": [
+   [
+    " florescente",
+    " fleurissante"
+   ]
+  ]
+ },
+ "greek 005307001002000": {
+  "Glosses": [
+   "faire taire, supprimer toute raison de parole"
+  ]
+ },
+ "greek 005307001003000": {
+  "replace": [
+   [
+    "injure ( dans",
+    "injure (dans"
+   ]
+  ]
+ },
+ "greek 005308001002000": {
+  "replace": [
+   [
+    "fossée ou cavité",
+    "fosse ou cavité"
+   ]
+  ]
+ },
+ "greek 005310001001000": {
+  "replace": [
+   [
+    "dérivé de {L:φρεναπατάω<SDBG:φρεναπατάω:000000>}",
+    "(dérivé de {L:φρεναπατάω<SDBG:φρεναπατάω:000000>}"
+   ]
+  ]
+ },
+ "greek 005314001001000": {
+  "replace": [
+   [
+    "planification réflexiva,",
+    "planification réflexive,"
+   ]
+  ]
+ },
+ "greek 005315001001000": {
+  "replace": [
+   [
+    "planification réflexiva,",
+    "planification réflexive,"
+   ]
+  ]
+ },
+ "greek 005320001001000": {
+  "Glosses": [
+   "s'énerver, être furieux"
+  ]
+ },
+ "greek 005334001001000": {
+  "Glosses": [
+   "naturel, naturellement, par nature, par instinct"
+  ]
+ },
+ "greek 005335001001000": {
+  "replace": [
+   [
+    "quelqu'un deveinne",
+    "quelqu'un devienne"
+   ]
+  ]
+ },
+ "greek 005344001001000": {
+  "replace": [
+   [
+    "soleil ( comme",
+    "soleil (comme"
+   ]
+  ]
+ },
+ "greek 005347001001000": {
+  "Glosses": [
+   "rempli de lumière, bien illuminé"
+  ]
+ },
+ "greek 005348001002000": {
+  "Glosses": [
+   "faire connaître",
+   "rendre clair",
+   "dévoiler",
+   "mettre en lumière",
+   "divulguer",
+   "révélation"
+  ]
+ },
+ "greek 005349001002000": {
+  "Glosses": [
+   "faire connaître",
+   "rendre clair",
+   "dévoiler",
+   "mettre en lumière",
+   "divulguer",
+   "révélation"
+  ]
+ },
+ "greek 005354001001000": {
+  "Glosses": [
+   "pénible, violent, éprouvant"
+  ]
+ },
+ "greek 005357001001000": {
+  "Glosses": [
+   "chaudronnier, ferronnier"
+  ]
+ },
+ "greek 005359001001000": {
+  "replace": [
+   [
+    "recipient ou",
+    "récipient ou"
+   ]
+  ]
+ },
+ "greek 005368001001000": {
+  "Glosses": [
+   "représentation exacte"
+  ],
+  "replace": [
+   [
+    "répresentation",
+    "représentation"
+   ],
+   [
+    "réproduction",
+    "reproduction"
+   ]
+  ]
+ },
+ "greek 005379001001000": {
+  "Glosses": [
+   "subir le mauvais temps, se trouver au milieu d'une tempête"
+  ],
+  "replace": [
+   [
+    "trouver au millieu",
+    "trouver au milieu"
+   ]
+  ]
+ },
+ "greek 005380001002000": {
+  "replace": [
+   [
+    "normallement",
+    "normalement"
+   ],
+   [
+    "de secherèsse",
+    "de sécheresse"
+   ],
+   [
+    "{L:χείμαρρος<SDBG:χείμαρρος:000000>}).",
+    "{L:χείμαρρος<SDBG:χείμαρρος:000000>}."
+   ]
+  ]
+ },
+ "greek 005383001001000": {
+  "replace": [
+   [
+    " en prennant",
+    " en prenant"
+   ]
+  ]
+ },
+ "greek 005384001001000": {
+  "Glosses": [
+   "un guide, celui qui conduit en prenant par la main"
+  ]
+ },
+ "greek 005401001001000": {
+  "replace": [
+   [
+    "plantes) ){N:001}\n",
+    "plantes){N:001}"
+   ]
+  ]
+ },
+ "greek 005404001001000": {
+  "replace": [
+   [
+    "mammifère quadripède",
+    "mammifère quadrupède"
+   ]
+  ]
+ },
+ "greek 005405001001000": {
+  "Glosses": [
+   "être très fâché, être rempli de rage"
+  ]
+ },
+ "greek 005410001003000": {
+  "replace": [
+   [
+    "sens élargi ",
+    "(sens élargi "
+   ]
+  ]
+ },
+ "greek 005424001001000": {
+  "replace": [
+   [
+    " femmes\". Ce",
+    " femmes\". \"Ce"
+   ]
+  ]
+ },
+ "greek 005431001001000": {
+  "replace": [
+   [
+    "nom de Jésus;",
+    "nom de Jésus"
+   ],
+   [
+    "de Jésus voir",
+    "de Jésus (voir"
+   ]
+  ]
+ },
+ "greek 005433001001000": {
+  "replace": [
+   [
+    "événement au délà",
+    "événement au delà"
+   ]
+  ]
+ },
+ "greek 005442001001000": {
+  "Glosses": [
+   "être orné avec de l'or, porter de l'or, être couvert avec des parures en or"
+  ],
+  "replace": [
+   [
+    "être adorné ",
+    "être orné "
+   ]
+  ]
+ },
+ "greek 005449001001000": {
+  "replace": [
+   [
+    "de la femme.3",
+    "de la femme\"."
+   ]
+  ]
+ },
+ "greek 005449001002000": {
+  "Glosses": [
+   "séparément, par soi-même"
+  ],
+  "replace": [
+   [
+    "place séparement",
+    "place séparément"
+   ]
+  ]
+ },
+ "greek 005451001001000": {
+  "replace": [
+   [
+    "instrumental ( dans",
+    "instrumental (dans"
+   ]
+  ]
+ },
+ "greek 005468001002000": {
+  "replace": [
+   [
+    "particulièrements",
+    "particulièrement"
+   ]
+  ]
+ },
+ "greek 005475001001000": {
+  "replace": [
+   [
+    "μου εἰς ᾅδην",
+    "μου εἰς ᾅδην)"
+   ],
+   [
+    "Jésus-Christ\").",
+    "Jésus-Christ'."
+   ],
+   [
+    "ton esprit').",
+    "ton esprit'."
+   ]
+  ]
+ },
+ "greek 005475001005000": {
+  "replace": [
+   [
+    "douleur mélée",
+    "douleur mêlée"
+   ]
+  ]
+ },
+ "greek 005476001002000": {
+  "replace": [
+   [
+    "{L:σάρκινος<SDBG:σάρκινος:000002>},",
+    "{L:σάρκινος<SDBG:σάρκινος:000002>}),"
+   ]
+  ]
+ },
+ "greek 005483001001000": {
+  "Comments": "Souvent, ce mot n'est pas traduit.",
+  "AIGenerated": true
+ },
+ "greek 005485001002000": {
+  "replace": [
+   [
+    "sa relevance",
+    "sa pertinence"
+   ]
+  ]
+ },
+ "greek 005496001001000": {
+  "Glosses": [
+   "hosanna"
+  ]
+ },
+ "hebrew 000372001008000": {
+  "replace": [
+   [
+    "attetivement",
+    "attentivement"
+   ]
+  ]
+ },
+ "hebrew 000623001004000": {
+  "Glosses": [
+   "attacher à (ses) doigts > mettre fidèlement en pratique"
+  ],
+  "DefinitionShort": "littéralement : attacher (les paroles de quelqu'un) à (ses) doigts ; d'où : = action par laquelle des humains s'engagent à mettre en pratique (les paroles de quelqu'un)",
+  "AIGenerated": true
+ },
+ "hebrew 000649001004000": {
+  "Glosses": [
+   "tisser (un fil) dans (une toile existante)"
+  ]
+ },
+ "hebrew 000824001005000": {
+  "replace": [
+   [
+    "antogonistes",
+    "antagonistes"
+   ]
+  ]
+ },
+ "hebrew 001053001002000": {
+  "replace": [
+   [
+    "lttéralement",
+    "littéralement"
+   ]
+  ]
+ },
+ "hebrew 001318001004000": {
+  "Glosses": [
+   "couper la corne (de quelqu'un) > mettre fin au pouvoir et à l'orgueil (de quelqu'un)"
+  ],
+  "DefinitionShort": "littéralement : couper une corne ; d'où : = action causative par laquelle des divinités mettent fin avec violence à l'orgueil d'humains",
+  "AIGenerated": true
+ },
+ "hebrew 001336001002000": {
+  "replace": [
+   [
+    "insouciamment",
+    "avec insouciance"
+   ]
+  ]
+ },
+ "hebrew 001486001002000": {
+  "Glosses": [
+   "attacher à (son) cou > se souvenir toujours"
+  ],
+  "DefinitionShort": "littéralement : attacher (une qualité) à (son) cou ; d'où : = action par laquelle des humains pensent continuellement à (une qualité)",
+  "AIGenerated": true
+ },
+ "hebrew 001625001009000": {
+  "Glosses": [
+   "de sabbat en sabbat"
+  ],
+  "replace": [
+   [
+    "shabbat",
+    "sabbat"
+   ]
+  ]
+ },
+ "hebrew 002114001004000": {
+  "Glosses": [
+   "fête de la Moisson"
+  ],
+  "DefinitionShort": "littéralement : fête de la moisson ; d'où : = désigne la fête des Semaines",
+  "AIGenerated": true
+ },
+ "hebrew 002114001006000": {
+  "Glosses": [
+   "fête des Semaines"
+  ],
+  "DefinitionShort": "littéralement : fête des semaines ; d'où : = fête religieuse célébrée sept semaines après la Pâque, au début de la moisson, lorsque les premiers produits de la récolte étaient offerts à Dieu",
+  "AIGenerated": true
+ },
+ "hebrew 002114001008000": {
+  "Glosses": [
+   "fête des Pains sans levain"
+  ],
+  "DefinitionShort": "littéralement : fête des pains sans levain ; d'où : = fête religieuse célébrée juste après la Pâque, pendant laquelle il ne fallait manger aucun aliment contenant du levain ; du 15e au 21e jour du 1er mois (Nisan)",
+  "AIGenerated": true
+ },
+ "hebrew 002114001009000": {
+  "Glosses": [
+   "fête des Huttes",
+   "fête des Tabernacles"
+  ],
+  "DefinitionShort": "littéralement : fête des huttes ; d'où : = fête religieuse célébrée du 15e au 21e jour du 7e mois (Tishri), après la récolte, pendant laquelle les Israélites devaient habiter dans des huttes en souvenir de leur voyage dans le désert",
+  "AIGenerated": true
+ },
+ "hebrew 002134001001000": {
+  "replace": [
+   [
+    "débrits",
+    "débris"
+   ]
+  ]
+ },
+ "hebrew 002174001001000": {
+  "replace": [
+   [
+    "terroitoire",
+    "territoire"
+   ]
+  ]
+ },
+ "hebrew 002204001013000": {
+  "replace": [
+   [
+    "littérallement",
+    "littéralement"
+   ]
+  ]
+ },
+ "hebrew 002204001014000": {
+  "replace": [
+   [
+    "littérallement",
+    "littéralement"
+   ]
+  ]
+ },
+ "hebrew 002313001002000": {
+  "Glosses": [
+   "pagne"
+  ],
+  "DefinitionShort": "= pièce d'étoffe portée autour des reins",
+  "AIGenerated": true
+ },
+ "hebrew 002313001003000": {
+  "Glosses": [
+   "descendre (de quelqu'un)"
+  ],
+  "DefinitionShort": "littéralement : sortir des reins (de quelqu'un) ; d'où : = processus par lequel des enfants naissent d'un homme, avec l'accent sur le père comme géniteur",
+  "AIGenerated": true
+ },
+ "hebrew 002313001004000": {
+  "Glosses": [
+   "ceindre (ses) reins > se tenir prêt"
+  ],
+  "DefinitionShort": "littéralement : ceindre (ses) reins ; d'où : = action par laquelle des humains se préparent à un affrontement",
+  "AIGenerated": true
+ },
+ "hebrew 002313001006000": {
+  "Glosses": [
+   "dans l'angoisse"
+  ],
+  "DefinitionShort": "littéralement : (avoir) la main sur (ses) reins (comme dans les douleurs de l'accouchement) ; d'où : = état dans lequel des humains éprouvent une peur profonde",
+  "AIGenerated": true
+ },
+ "hebrew 002743001002000": {
+  "Glosses": [
+   "désespérer"
+  ],
+  "DefinitionShort": "littéralement : faire que (son) cœur renonce ; d'où : = processus par lequel des humains acceptent qu'une certaine activité ne sert à rien",
+  "AIGenerated": true
+ },
+ "hebrew 002791001079000": {
+  "Glosses": [
+   "attacher à (sa) main > mettre fidèlement en pratique"
+  ],
+  "DefinitionShort": "littéralement : attacher (les paroles de quelqu'un) à (sa) main ; d'où : = action par laquelle des humains s'engagent à mettre en pratique (les paroles de quelqu'un)",
+  "AIGenerated": true
+ },
+ "hebrew 002828001004000": {
+  "replace": [
+   [
+    "emps",
+    "temps"
+   ]
+  ]
+ },
+ "hebrew 002830001001000": {
+  "replace": [
+   [
+    "commandat",
+    "commandant"
+   ]
+  ]
+ },
+ "hebrew 003398001009000": {
+  "replace": [
+   [
+    "intégre",
+    "intègre"
+   ]
+  ]
+ },
+ "hebrew 003499001007000": {
+  "Glosses": [
+   "attacher sur (son) cœur > se souvenir toujours"
+  ],
+  "DefinitionShort": "littéralement : attacher (une qualité) sur (son) cœur ; d'où : = action par laquelle des humains pensent continuellement à (une qualité)",
+  "AIGenerated": true
+ },
+ "hebrew 004294001002000": {
+  "Glosses": [
+   "fête des Pains sans levain"
+  ],
+  "DefinitionShort": "littéralement : fête des pains sans levain ; d'où : = fête religieuse célébrée juste après la Pâque, pendant laquelle il ne fallait manger aucun aliment contenant du levain ; du 15e au 21e jour du 1er mois (Nisan)",
+  "AIGenerated": true
+ },
+ "hebrew 005068001002000": {
+  "Glosses": [
+   "fête des Huttes",
+   "fête des Tabernacles"
+  ],
+  "DefinitionShort": "littéralement : fête des huttes ; d'où : = fête religieuse célébrée du 15e au 21e jour du 7e mois (Tishri), après la récolte, pendant laquelle les Israélites devaient habiter dans des huttes en souvenir de leur voyage dans le désert",
+  "AIGenerated": true
+ },
+ "hebrew 005341001005000": {
+  "replace": [
+   [
+    "littéralement: =",
+    "littéralement:"
+   ]
+  ]
+ },
+ "hebrew 005433001001000": {
+  "replace": [
+   [
+    "méditerranée",
+    "Méditerranée"
+   ]
+  ]
+ },
+ "hebrew 005922001084000": {
+  "replace": [
+   [
+    "littérallement",
+    "littéralement"
+   ]
+  ]
+ },
+ "hebrew 005931001001000": {
+  "replace": [
+   [
+    "marriés",
+    "mariés"
+   ]
+  ]
+ },
+ "hebrew 006241001005000": {
+  "Glosses": [
+   "faire pousser une corne",
+   "susciter un descendant"
+  ],
+  "DefinitionShort": "littéralement : faire pousser une corne ; d'où : = processus causatif par lequel une divinité fait que la descendance de quelqu'un continue",
+  "AIGenerated": true
+ },
+ "hebrew 006277001001000": {
+  "replace": [
+   [
+    "21e and 22e",
+    "21e et 22e"
+   ]
+  ]
+ },
+ "hebrew 006388001001000": {
+  "replace": [
+   [
+    "cla",
+    "clan"
+   ]
+  ]
+ },
+ "hebrew 006418001041000": {
+  "Glosses": [
+   "avoir le regard fixe, sans pouvoir voir"
+  ],
+  "AIGenerated": true
+ },
+ "hebrew 006497001001000": {
+  "replace": [
+   [
+    "éfilées",
+    "effilées"
+   ]
+  ]
+ },
+ "hebrew 006506001002000": {
+  "replace": [
+   [
+    "; de ce fait :",
+    "; d'où : ="
+   ]
+  ]
+ },
+ "hebrew 006548001004000": {
+  "Glosses": [
+   "fête de la Moisson"
+  ],
+  "DefinitionShort": "littéralement : fête de la moisson ; d'où : = désigne la fête des Semaines",
+  "AIGenerated": true
+ },
+ "hebrew 006591001001000": {
+  "replace": [
+   [
+    "and {L:Baalé-Juda",
+    "et {L:Baalé-Juda"
+   ]
+  ]
+ },
+ "hebrew 006594001002000": {
+  "replace": [
+   [
+    "réfuge",
+    "refuge"
+   ]
+  ]
+ },
+ "hebrew 006597001011000": {
+  "Glosses": [
+   "faire pousser une corne",
+   "susciter un descendant"
+  ],
+  "DefinitionShort": "littéralement : faire pousser une corne ; d'où : = processus causatif par lequel une divinité fait que la descendance de quelqu'un continue",
+  "AIGenerated": true
+ },
+ "hebrew 006597001012000": {
+  "Glosses": [
+   "couper la corne (de quelqu'un) > mettre fin au pouvoir et à l'orgueil (de quelqu'un)"
+  ],
+  "DefinitionShort": "littéralement : couper une corne ; d'où : = action causative par laquelle des divinités mettent fin avec violence à l'orgueil d'humains",
+  "AIGenerated": true
+ },
+ "hebrew 006603001004000": {
+  "replace": [
+   [
+    "délà",
+    "delà"
+   ]
+  ]
+ },
+ "hebrew 006605001001000": {
+  "replace": [
+   [
+    "lergèrement",
+    "légèrement"
+   ]
+  ]
+ },
+ "hebrew 006614001001000": {
+  "replace": [
+   [
+    "réfuge",
+    "refuge"
+   ]
+  ]
+ },
+ "hebrew 006632001011000": {
+  "Glosses": [
+   "attacher à (sa) main > mettre fidèlement en pratique"
+  ],
+  "DefinitionShort": "littéralement : attacher (les paroles de quelqu'un) à (sa) main ; d'où : = action par laquelle des humains s'engagent à mettre en pratique (les paroles de quelqu'un)",
+  "AIGenerated": true
+ },
+ "hebrew 006632001012000": {
+  "Glosses": [
+   "attacher à (ses) doigts > mettre fidèlement en pratique"
+  ],
+  "DefinitionShort": "littéralement : attacher (les paroles de quelqu'un) à (ses) doigts ; d'où : = action par laquelle des humains s'engagent à mettre en pratique (les paroles de quelqu'un)",
+  "AIGenerated": true
+ },
+ "hebrew 006632001013000": {
+  "Glosses": [
+   "attacher sur (son) cœur > se souvenir toujours"
+  ],
+  "DefinitionShort": "littéralement : attacher (une qualité) sur (son) cœur ; d'où : = action par laquelle des humains pensent continuellement à (une qualité)",
+  "AIGenerated": true
+ },
+ "hebrew 006632001014000": {
+  "Glosses": [
+   "attacher à (son) cou > se souvenir toujours"
+  ],
+  "DefinitionShort": "littéralement : attacher (une qualité) à (son) cou ; d'où : = action par laquelle des humains pensent continuellement à (une qualité)",
+  "AIGenerated": true
+ },
+ "hebrew 007032001010000": {
+  "replace": [
+   [
+    "pérpétuer",
+    "perpétuer"
+   ]
+  ]
+ },
+ "hebrew 007263002001000": {
+  "replace": [
+   [
+    "region",
+    "région"
+   ]
+  ]
+ },
+ "hebrew 007526001014000": {
+  "Glosses": [
+   "pâlir",
+   "devenir pâle",
+   "blêmir"
+  ]
+ }
+}

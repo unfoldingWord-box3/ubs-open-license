@@ -138,12 +138,14 @@ def load_articles(refs, render=plain):
                     'words': words, 'sections': sections, **LICENSE}, where)
 
 
-def load_textual(refs):
+def load_textual(refs, language=''):
+    """language 'FR' gives the committee's own French, which is in the same file."""
+    suggestion, remark, literal = ('SuggestionFR', 'Remark-FR', 'LiteralFR') if language == 'FR' else ('Suggestion', 'Remark', 'Literal')
     for e in ET.parse(path('HOTTP', 'HOTTP.XML')).getroot():
         verses = list(dict.fromkeys(v for r in e.iter('Reference') for v in refs.code(r.text)))
         text = lambda node, tag: ' '.join((node.findtext(tag) or '').split())
-        yield ({'id': e.get('Id'), 'suggestion': text(e, 'Suggestion'), 'remark': text(e, 'Remark'),
-                'readings': [{'hebrew': text(a, 'Source'), 'literal': text(a, 'Literal'), 'rating': text(a, 'Rating'),
+        yield ({'id': e.get('Id'), 'suggestion': text(e, suggestion), 'remark': text(e, remark),
+                'readings': [{'hebrew': text(a, 'Source'), 'literal': text(a, literal), 'rating': text(a, 'Rating'),
                               'factors': [f.text for f in a.iter('Factor') if f.text],
                               'versions': [{'name': text(x, 'Text'), 'text': text(x, 'Content')} for x in a.iter('Version')]}
                              for a in e.iter('Alternative')]}, verses)

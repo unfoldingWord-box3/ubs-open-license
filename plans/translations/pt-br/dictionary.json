@@ -1,0 +1,1526 @@
+{
+ "greek 000021001001000": {
+  "Comments": "Em {S:04400202600016} pode ser impossível dizer “minha língua se alegra”. Em algumas línguas, porém, pode-se traduzir por “eu grito porque estou muito feliz”.",
+  "AIGenerated": true
+ },
+ "greek 000059001002000": {
+  "replace": [
+   [
+    "{L:ὠνέομαι<SDBG:ὠνέομαι:000000>}, fazer",
+    "{L:ὠνέομαι<SDBG:ὠνέομαι:000000>}) fazer"
+   ]
+  ]
+ },
+ "greek 000139001001000": {
+  "replace": [
+   [
+    "aplicado, o NT, a",
+    "aplicado, no NT, a"
+   ]
+  ]
+ },
+ "greek 000159001001000": {
+  "Comments": "Em vários textos, existe uma implicação de algo inesperado; mas isto parece derivar do contexto como um todo, não sendo parte do significado dos itens lexicais.",
+  "AIGenerated": true
+ },
+ "greek 000256001001000": {
+  "replace": [
+   [
+    "pêlo",
+    "pelo"
+   ]
+  ]
+ },
+ "greek 000256001002000": {
+  "replace": [
+   [
+    " em{S:",
+    " em {S:"
+   ]
+  ]
+ },
+ "greek 000266002001000": {
+  "replace": [
+   [
+    "pode ser referir a",
+    "pode se referir a"
+   ]
+  ]
+ },
+ "greek 000508001002000": {
+  "replace": [
+   [
+    "Em{S:04300300300028}",
+    "Em {S:04300300300028}"
+   ]
+  ]
+ },
+ "greek 000508001004000": {
+  "replace": [
+   [
+    "passar por uma completa mudança no modo de vida, fazendo",
+    "(expressão idiomática; literalmente, “nascer de novo”) passar por uma completa mudança no modo de vida, fazendo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000562001001000": {
+  "replace": [
+   [
+    "relativo a ser endurecido e obstinado{N:001}",
+    "(expressão idiomática; literalmente, “incircuncisos de coração e de ouvidos”) relativo a ser endurecido e obstinado{N:001}"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000571001012000": {
+  "replace": [
+   [
+    "relativo a um período de tempo relativamente breve, com",
+    "(expressão idiomática; literalmente, “de uma parte”) relativo a um período de tempo relativamente breve, com"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000643001003000": {
+  "replace": [
+   [
+    "começar a colheita, cortando o cereal maduro com uma foice",
+    "(expressão idiomática; literalmente, “enviar a foice”) começar a colheita, cortando o cereal maduro com uma foice"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000682001001000": {
+  "replace": [
+   [
+    "Jesus {S:",
+    "Jesus ({S:"
+   ]
+  ]
+ },
+ "greek 000710001001000": {
+  "replace": [
+   [
+    "pêlo",
+    "pelo"
+   ]
+  ]
+ },
+ "greek 000736001004000": {
+  "replace": [
+   [
+    "fazer uma refeição, sem que se especifique em que período",
+    "(expressão idiomática; literalmente, “partir o pão”) fazer uma refeição, sem que se especifique em que período"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000811001001000": {
+  "replace": [
+   [
+    "For a discussion of",
+    "Para uma discussão de"
+   ],
+   [
+    "in the related context of",
+    "no contexto relacionado de"
+   ],
+   [
+    ", see {",
+    ", veja {"
+   ]
+  ]
+ },
+ "greek 000838001001000": {
+  "Glosses": [
+   "contente com o que se tem",
+   "contente com as circunstâncias em que se vive"
+  ]
+ },
+ "greek 000842001002000": {
+  "replace": [
+   [
+    "expresão",
+    "expressão"
+   ]
+  ]
+ },
+ "greek 000905001010000": {
+  "replace": [
+   [
+    "levar alguém a pensar de determinada maneira, muitas vezes",
+    "(expressão idiomática; literalmente, “lançar no coração”) levar alguém a pensar de determinada maneira, muitas vezes"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000915001002000": {
+  "replace": [
+   [
+    "estar num estado de sono profundo",
+    "(expressão idiomática; literalmente, “estar carregado de sono”) estar num estado de sono profundo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 000941001001000": {
+  "replace": [
+   [
+    "se tratam de",
+    "se trata de"
+   ]
+  ]
+ },
+ "greek 000954001001000": {
+  "Glosses": [
+   "dardo",
+   "flecha"
+  ]
+ },
+ "greek 001073001002000": {
+  "Glosses": [
+   "e",
+   "então"
+  ],
+  "AIGenerated": true
+ },
+ "greek 001076001001000": {
+  "Comments": "Esta palavra frequentemente não é traduzida, mas pode ser que se reflita na ordem das palavras.",
+  "AIGenerated": true
+ },
+ "greek 001092001005000": {
+  "replace": [
+   [
+    "passar por uma completa mudança no modo de vida, fazendo",
+    "(expressão idiomática; literalmente, “nascer de novo”) passar por uma completa mudança no modo de vida, fazendo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001132001005000": {
+  "replace": [
+   [
+    "ajoelhar-se diante de, com a implicação de que se trata de",
+    "(expressão idiomática; literalmente, “pôr os joelhos”, um latinismo) ajoelhar-se diante de, com a implicação de que se trata de"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001189001001000": {
+  "replace": [
+   [
+    "(este sentido genérico de {L:ἄριστον<SDBG:ἄριστον:000001>}[b], {L:ἄριστον<SDBG:ἄριστον:000001>}, e δεῖπνον[b], {L:δεῖπνον<SDBG:δεῖπνον:000001>})",
+    "(este sentido genérico de δεῖπνον contrasta com o sentido mais específico de δεῖπνον[b], {L:δεῖπνον<SDBG:δεῖπνον:000001>})"
+   ]
+  ]
+ },
+ "greek 001189001003000": {
+  "replace": [
+   [
+    "um refeição",
+    "uma refeição"
+   ]
+  ]
+ },
+ "greek 001264001001000": {
+  "replace": [
+   [
+    "ὑπηρέτης et ",
+    "ὑπηρέτης e "
+   ]
+  ]
+ },
+ "greek 001311001001000": {
+  "replace": [
+   [
+    "derivação de {L:ἐπιτάσσω<SDBG:ἐπιτάσσω:000000>}",
+    "derivação de {L:διατάσσω<SDBG:διατάσσω:000000>}"
+   ]
+  ]
+ },
+ "greek 001312001001000": {
+  "replace": [
+   [
+    "derivação de {L:ἐπιτάσσω<SDBG:ἐπιτάσσω:000000>}",
+    "derivação de {L:διατάσσω<SDBG:διατάσσω:000000>}"
+   ]
+  ]
+ },
+ "greek 001427001002000": {
+  "replace": [
+   [
+    "começar a colheita, cortando o cereal maduro com uma foice",
+    "(expressão idiomática; literalmente, “lançar a foice”) começar a colheita, cortando o cereal maduro com uma foice"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001441001001000": {
+  "DefinitionShort": "oeste (como a direção do sol poente)",
+  "AIGenerated": true
+ },
+ "greek 001444001001000": {
+  "DefinitionShort": "oeste (como a direção do sol poente)",
+  "AIGenerated": true
+ },
+ "greek 001735001024000": {
+  "replace": [
+   [
+    "estar num estado de gravidez",
+    "(expressão idiomática; literalmente, “ter no ventre”) estar num estado de gravidez"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001735001025000": {
+  "replace": [
+   [
+    "relativo a uma duração de tempo relativamente longa",
+    "(expressão idiomática; literalmente, “em grande”) relativo a uma duração de tempo relativamente longa"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001735001031000": {
+  "Glosses": [
+   "um breve espaço de tempo",
+   "rapidamente",
+   "depressa (numa locução com a preposição ἐν)"
+  ]
+ },
+ "greek 001735001032000": {
+  "replace": [
+   [
+    "relativo a não poder ser conhecido pelo público, embora",
+    "(expressão idiomática; literalmente, “na escuridão”) relativo a não poder ser conhecido pelo público, embora"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001735001034000": {
+  "replace": [
+   [
+    "relativo a não poder ser conhecido pelo público, embora",
+    "(expressão idiomática; literalmente, “no escondido”) relativo a não poder ser conhecido pelo público, embora"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001751001002000": {
+  "replace": [
+   [
+    "estar vivo, com ênfase especial na existência física neste",
+    "(expressão idiomática; literalmente, “estar em casa no corpo”) estar vivo, com ênfase especial na existência física neste"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001783001001000": {
+  "replace": [
+   [
+    "número carinal",
+    "número cardinal"
+   ]
+  ]
+ },
+ "greek 001825001001000": {
+  "Comments": "Em vários textos, existe uma implicação de algo inesperado; mas isto parece derivar do contexto como um todo, não sendo parte do significado dos itens lexicais.",
+  "AIGenerated": true
+ },
+ "greek 001834001001000": {
+  "Comments": "Em vários textos, existe uma implicação de algo inesperado; mas isto parece derivar do contexto como um todo, não sendo parte do significado dos itens lexicais.",
+  "AIGenerated": true
+ },
+ "greek 001839001001000": {
+  "Comments": "Em vários textos, existe uma implicação de algo inesperado; mas isto parece derivar do contexto como um todo, não sendo parte do significado dos itens lexicais.",
+  "AIGenerated": true
+ },
+ "greek 001926001022000": {
+  "replace": [
+   [
+    "um ponto temporal subsequente a outro ponto temporal e que",
+    "(expressão idiomática; literalmente, “às portas”) um ponto temporal subsequente a outro ponto temporal e que"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001928001007000": {
+  "replace": [
+   [
+    "deter ou prender uma pessoa por supostamente estar fazendo",
+    "(expressão idiomática; literalmente, “lançar as mãos sobre”) deter ou prender uma pessoa por supostamente estar fazendo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 001943001001000": {
+  "Glosses": [
+   "peregrinar",
+   "viver como estrangeiro (Conferir significados semelhantes em {L:παρεπίδημος<SDBG:παρεπίδημος:000000>}, {L:πάροικος<SDBG:πάροικος:000000>}.)"
+  ]
+ },
+ "greek 002105001002000": {
+  "Glosses": [
+   "muito bem",
+   "bem",
+   "excelente"
+  ]
+ },
+ "greek 002205001017000": {
+  "replace": [
+   [
+    "a condição de estar saudável, sentindo-se bem (em contraste",
+    "(expressão idiomática; literalmente, “ter bem”) a condição de estar saudável, sentindo-se bem (em contraste"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002205001018000": {
+  "Glosses": [
+   "grávida",
+   "estar grávida"
+  ]
+ },
+ "greek 002205001020000": {
+  "replace": [
+   [
+    "estar num estado de gravidez",
+    "(expressão idiomática; literalmente, “ter no ventre”) estar num estado de gravidez"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002237001001000": {
+  "Glosses": [
+   "cingir",
+   "apertar o cinto",
+   "usar uma faixa estreita de tecido ao redor da cintura",
+   "amarrar na cintura"
+  ]
+ },
+ "greek 002294001003000": {
+  "replace": [
+   [
+    "estar em iminente risco de vida ou perigo de morte",
+    "(expressão idiomática; literalmente, “estar na morte”) estar em iminente risco de vida ou perigo de morte"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002312001001000": {
+  "replace": [
+   [
+    "enxôfre",
+    "enxofre"
+   ]
+  ]
+ },
+ "greek 002368001003000": {
+  "replace": [
+   [
+    ", and {",
+    " e {"
+   ]
+  ]
+ },
+ "greek 002391001002000": {
+  "Glosses": [
+   "Jacó"
+  ],
+  "AIGenerated": true
+ },
+ "greek 002461001002000": {
+  "replace": [
+   [
+    "prosélito {S:",
+    "prosélito ({S:"
+   ]
+  ]
+ },
+ "greek 002506001004000": {
+  "Glosses": [
+   "José"
+  ],
+  "AIGenerated": true
+ },
+ "greek 002539001005000": {
+  "Glosses": [
+   "e",
+   "então"
+  ],
+  "AIGenerated": true
+ },
+ "greek 002578001007000": {
+  "replace": [
+   [
+    "a condição de estar saudável, sentindo-se bem (em contraste",
+    "(expressão idiomática; literalmente, “ter bem”) a condição de estar saudável, sentindo-se bem (em contraste"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002592001007000": {
+  "replace": [
+   [
+    "levar alguém a pensar de determinada maneira, muitas vezes",
+    "(expressão idiomática; literalmente, “encher o coração” e “lançar no coração”) levar alguém a pensar de determinada maneira, muitas vezes"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002594001011000": {
+  "replace": [
+   [
+    "fazer com que apareçam ou passem a existir resultados",
+    "(expressão idiomática; literalmente, “fazer fruto”) fazer com que apareçam ou passem a existir resultados"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002601001018000": {
+  "replace": [
+   [
+    "um ponto extremo numa escala de extensão",
+    "(expressão idiomática; literalmente, “segundo a profundidade”) um ponto extremo numa escala de extensão"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002601001019000": {
+  "replace": [
+   [
+    "usar uma cobertura sobre a cabeça",
+    "(expressão idiomática; literalmente, “ter para baixo sobre a cabeça”) usar uma cobertura sobre a cabeça"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002601001022000": {
+  "replace": [
+   [
+    "o único item de uma classe em determinado lugar",
+    "(expressão idiomática; literalmente, “por lugares somente”) o único item de uma classe em determinado lugar"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002671001001000": {
+  "Glosses": [
+   "descansar",
+   "parar de trabalhar"
+  ]
+ },
+ "greek 002672001001000": {
+  "Glosses": [
+   "descansar",
+   "parar de trabalhar"
+  ]
+ },
+ "greek 002710001003000": {
+  "replace": [
+   [
+    "estar num estado de sono profundo",
+    "(expressão idiomática; literalmente, “ser levado pelo sono”) estar num estado de sono profundo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002739001001000": {
+  "replace": [
+   [
+    " en {",
+    " em {"
+   ]
+  ]
+ },
+ "greek 002787001003000": {
+  "replace": [
+   [
+    "a pedra angular de um edifício, essencial na construção do",
+    "(expressão idiomática; literalmente, “cabeça do ângulo”) a pedra angular de um edifício, essencial na construção do"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002787001005000": {
+  "replace": [
+   [
+    "usar uma cobertura sobre a cabeça",
+    "(expressão idiomática; literalmente, “ter para baixo sobre a cabeça”) usar uma cobertura sobre a cabeça"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002802001001000": {
+  "replace": [
+   [
+    " lyre, harp, ",
+    " “lira, harpa”, "
+   ],
+   [
+    ")  para tocar uma lira",
+    ") tocar uma lira"
+   ]
+  ]
+ },
+ "greek 002820001002000": {
+  "replace": [
+   [
+    "fazer uma refeição, sem que se especifique em que período",
+    "(expressão idiomática; literalmente, “partir o pão”) fazer uma refeição, sem que se especifique em que período"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002842001005000": {
+  "replace": [
+   [
+    "prostrar-se diante de alguém num ato de reverência, temor",
+    "(expressão idiomática; literalmente, “inclinar o rosto para a terra”) prostrar-se diante de alguém num ato de reverência, temor"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002925001002000": {
+  "replace": [
+   [
+    "executar, pregando numa cruz",
+    "(expressão idiomática; literalmente, “pendurar em uma árvore”) executar, pregando numa cruz"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 002935001010000": {
+  "replace": [
+   [
+    "No contexte de",
+    "No contexto de"
+   ]
+  ]
+ },
+ "greek 003001001014000": {
+  "replace": [
+   [
+    "fazer distinções injustas entre as pessoas, tratando uma",
+    "(expressão idiomática; literalmente, “tomar o rosto”) fazer distinções injustas entre as pessoas, tratando uma"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 003035001001000": {
+  "Glosses": [
+   "Levi"
+  ],
+  "AIGenerated": true
+ },
+ "greek 003036001001000": {
+  "DefinitionShort": "forma alternativa de Λευί[a], {D:93.231} ({S:04100301800034}, aparato crítico)",
+  "AIGenerated": true,
+  "Glosses": [
+   "Levi"
+  ]
+ },
+ "greek 003038001001000": {
+  "Glosses": [
+   "Levi"
+  ],
+  "AIGenerated": true
+ },
+ "greek 003092001001000": {
+  "replace": [
+   [
+    "pêlo",
+    "pelo"
+   ]
+  ]
+ },
+ "greek 003145001002000": {
+  "Glosses": [
+   "homossexual"
+  ]
+ },
+ "greek 003187001001000": {
+  "replace": [
+   [
+    "[b] ({D:{L:δύναμις<SDBG:δύναμις:000002>}, {L:κράτος<SDBG:κράτος:000001>}})",
+    "[b] ({L:δύναμις<SDBG:δύναμις:000002>}, {L:κράτος<SDBG:κράτος:000001>})"
+   ],
+   [
+    "[c] ({D:{L:δύναμις<SDBG:δύναμις:000002>}, {L:κράτος<SDBG:κράτος:000001>}})",
+    "[c] ({L:δύναμις<SDBG:δύναμις:000002>}, {L:κράτος<SDBG:κράτος:000001>})"
+   ]
+  ]
+ },
+ "greek 003217001001000": {
+  "Comments": "Frequentemente não é traduzido.",
+  "AIGenerated": true
+ },
+ "greek 003229001008000": {
+  "replace": [
+   [
+    "relativo a um período de tempo relativamente breve, com",
+    "(expressão idiomática; literalmente, “de uma parte”) relativo a um período de tempo relativamente breve, com"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 003236001001000": {
+  "Glosses": [
+   "parede de separação"
+  ]
+ },
+ "greek 003239001001000": {
+  "replace": [
+   [
+    "<SDBG:Χριστός:000001>})",
+    "<SDBG:Χριστός:000001>}"
+   ]
+  ]
+ },
+ "greek 003282001001000": {
+  "replace": [
+   [
+    "simplesmentemente",
+    "simplesmente"
+   ]
+  ]
+ },
+ "greek 003335001001000": {
+  "replace": [
+   [
+    "{D:88.278)}",
+    "{L:μοιχαλίς<SDBG:μοιχαλίς:000000>})"
+   ]
+  ]
+ },
+ "greek 003345001003000": {
+  "DefinitionShort": "uma partícula que marca um constituinte como representando um número limitado de entidades",
+  "AIGenerated": true,
+  "Glosses": [
+   "somente",
+   "só",
+   "exceto"
+  ]
+ },
+ "greek 003345001004000": {
+  "DefinitionShort": "uma partícula que marca uma proposição como condição, limitando, assim, o alcance ou o impacto do que foi dito antes, ao torná-lo dependente de outro acontecimento",
+  "AIGenerated": true,
+  "Glosses": [
+   "somente > se"
+  ]
+ },
+ "greek 003345001005000": {
+  "DefinitionShort": "uma partícula que marca uma proposição como contrastiva, limitando, assim, o alcance ou o impacto do que foi dito antes",
+  "AIGenerated": true,
+  "Glosses": [
+   "somente > mas"
+  ]
+ },
+ "greek 003410001001000": {
+  "replace": [
+   [
+    "vêem",
+    "veem"
+   ]
+  ]
+ },
+ "greek 003472001003000": {
+  "Comments": "Frequentemente não é traduzido.",
+  "AIGenerated": true
+ },
+ "greek 003473001004000": {
+  "Glosses": [
+   "dia e noite",
+   "sempre",
+   "constantemente",
+   "continuamente"
+  ]
+ },
+ "greek 003501001007000": {
+  "replace": [
+   [
+    "uma jornada de um sábado, equivalente a um pouco mais de um",
+    "(expressão idiomática; literalmente, “caminho de um sábado”) uma jornada de um sábado, equivalente a um pouco mais de um"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 003528001001000": {
+  "Glosses": [
+   "casa",
+   "templo",
+   "santuário"
+  ]
+ },
+ "greek 003601001003000": {
+  "DefinitionShort": "um marcador de um ponto no tempo intimamente associado a um ponto anterior no tempo",
+  "AIGenerated": true,
+  "Glosses": [
+   "depois"
+  ]
+ },
+ "greek 003654001001000": {
+  "Comments": "Muitas vezes traduzido por “quem”, “que” ou “o que”, visto que esses pronomes frequentemente têm sentido indefinido.",
+  "AIGenerated": true
+ },
+ "greek 003661001005000": {
+  "Glosses": [
+   "não"
+  ],
+  "AIGenerated": true
+ },
+ "greek 003761001006000": {
+  "replace": [
+   [
+    "expor-se voluntariamente a risco ou perigo",
+    "(expressão idiomática; literalmente, “entregar a vida”) expor-se voluntariamente a risco ou perigo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 003816001001000": {
+  "Comments": "Em vários textos, existe uma implicação de algo inesperado; mas isto parece derivar do contexto como um todo, não sendo parte do significado dos itens lexicais.",
+  "AIGenerated": true
+ },
+ "greek 003841001002000": {
+  "Glosses": [
+   "peregrinar",
+   "viver como estrangeiro (Conferir significados semelhantes em {L:παρεπίδημος<SDBG:παρεπίδημος:000000>}, {L:πάροικος<SDBG:πάροικος:000000>}.)"
+  ]
+ },
+ "greek 003858001007000": {
+  "replace": [
+   [
+    "duração de tempo, podendo ser contínua ou episódica, mas",
+    "(expressão idiomática; literalmente, “por meio de tudo”) duração de tempo, podendo ser contínua ou episódica, mas"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 003895001005000": {
+  "replace": [
+   [
+    "começar a colheita, cortando o cereal maduro com uma foice",
+    "(expressão idiomática; literalmente, “enviar a foice”) começar a colheita, cortando o cereal maduro com uma foice"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 003962001001000": {
+  "replace": [
+   [
+    "constroi",
+    "constrói"
+   ]
+  ]
+ },
+ "greek 003981001003000": {
+  "replace": [
+   [
+    "a perda de sangue na menstruação{N:001}",
+    "(expressão idiomática; literalmente, “fonte de sangue”) a perda de sangue na menstruação{N:001}"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 004040001008000": {
+  "replace": [
+   [
+    "levar alguém a pensar de determinada maneira, muitas vezes",
+    "(expressão idiomática; literalmente, “encher o coração”) levar alguém a pensar de determinada maneira, muitas vezes"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 004153001004000": {
+  "replace": [
+   [
+    "um ponto temporal subsequente a outro ponto temporal e que",
+    "(expressão idiomática; literalmente, “diante das portas”) um ponto temporal subsequente a outro ponto temporal e que"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 004153001006000": {
+  "replace": [
+   [
+    "”, equivalente, em significado, a {L:πρό<SDBG:πρό:000001>}[b], “antes”, {L:ἄχρι(ς)<SDBG:ἄχρι(ς):000003>}, {L:πρίν<SDBG:πρίν:000000>}, {L:πρό<SDBG:πρό:000001>}, mas uma expressão mais elaborada do ponto de vista retórico",
+    "”"
+   ]
+  ]
+ },
+ "greek 004288001009000": {
+  "replace": [
+   [
+    "”, equivalente, em significado, a {L:πρό<SDBG:πρό:000001>}[b], “antes”, {L:ἄχρι(ς)<SDBG:ἄχρι(ς):000003>}, {L:πρίν<SDBG:πρίν:000000>}, {L:πρό<SDBG:πρό:000001>}, mas uma expressão mais elaborada do ponto de vista retórico",
+    "”"
+   ]
+  ]
+ },
+ "greek 004288001012000": {
+  "replace": [
+   [
+    "fazer distinções injustas entre as pessoas, tratando uma",
+    "(expressão idiomática; literalmente, “tomar o rosto”) fazer distinções injustas entre as pessoas, tratando uma"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 004385001001000": {
+  "Glosses": [
+   "carro",
+   "carruagem"
+  ]
+ },
+ "greek 004413001002000": {
+  "replace": [
+   [
+    "a perda de sangue na menstruação{N:002}",
+    "(expressão idiomática; literalmente, “fluxo de sangue”) a perda de sangue na menstruação{N:002}"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 004415001001000": {
+  "replace": [
+   [
+    ", apparat)",
+    ", aparato crítico)"
+   ]
+  ]
+ },
+ "greek 004434001002000": {
+  "Glosses": [
+   "rei de Salém"
+  ],
+  "AIGenerated": true
+ },
+ "greek 004456001001000": {
+  "DefinitionShort": "um recipiente grande feito de material trançado, geralmente capim ou junco; usado para carregar vários tipos de coisas, incluindo alimentos e produtos agrícolas, e para levar terra de um lugar para outro{N:001}",
+  "AIGenerated": true
+ },
+ "greek 004573001001000": {
+  "DefinitionShort": "vinho misturado com mirra e usado como bebida entorpecente{N:001}",
+  "AIGenerated": true
+ },
+ "greek 004648001001000": {
+  "Glosses": [
+   "Trogílio"
+  ],
+  "AIGenerated": true
+ },
+ "greek 004665001007000": {
+  "replace": [
+   [
+    ", and {",
+    " e {"
+   ]
+  ]
+ },
+ "greek 004668001001000": {
+  "Glosses": [
+   "Trogílio"
+  ],
+  "AIGenerated": true
+ },
+ "greek 004934001001000": {
+  "Glosses": [
+   "um breve espaço de tempo",
+   "rapidamente",
+   "depressa (numa locução com a preposição ἐν)"
+  ]
+ },
+ "greek 004986001014000": {
+  "replace": [
+   [
+    "ajoelhar-se diante de, com a implicação de que se trata de",
+    "(expressão idiomática; literalmente, “pôr os joelhos”, um latinismo) ajoelhar-se diante de, com a implicação de que se trata de"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 005003001002000": {
+  "Glosses": [
+   "Tito"
+  ],
+  "AIGenerated": true
+ },
+ "greek 005057001001000": {
+  "replace": [
+   [
+    "constroi",
+    "constrói"
+   ]
+  ]
+ },
+ "greek 005085001001000": {
+  "DefinitionShort": "um tipo de quartzo muito duro, translúcido e geralmente transparente",
+  "AIGenerated": true
+ },
+ "greek 005096001001000": {
+  "replace": [
+   [
+    "; and {",
+    "; e {"
+   ]
+  ]
+ },
+ "greek 005098001009000": {
+  "replace": [
+   [
+    "que, ao pé da letra, significa respectivamente “casa de Israel” e “filhos de Israel”",
+    "literalmente, “filhos de Israel”"
+   ]
+  ]
+ },
+ "greek 005176001002000": {
+  "replace": [
+   [
+    "estar sob o total controle de alguém",
+    "(expressão idiomática; literalmente, “estrado dos pés”) estar sob o total controle de alguém"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 005209001003000": {
+  "replace": [
+   [
+    " and {",
+    ", {"
+   ]
+  ]
+ },
+ "greek 005382001008000": {
+  "replace": [
+   [
+    "deter ou prender uma pessoa por supostamente estar fazendo",
+    "(expressão idiomática; literalmente, “lançar as mãos sobre”) deter ou prender uma pessoa por supostamente estar fazendo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 005388001001000": {
+  "replace": [
+   [
+    "comparativo de",
+    "(comparativo de"
+   ]
+  ]
+ },
+ "greek 005401001002000": {
+  "DefinitionShort": "cinza-claro esverdeado (evidentemente visto como típico de um cadáver, pois a cor é usada como símbolo da morte){N:001}",
+  "AIGenerated": true
+ },
+ "greek 005431001001000": {
+  "replace": [
+   [
+    "<SDBG:Χριστός:000001>})",
+    "<SDBG:Χριστός:000001>}"
+   ]
+  ]
+ },
+ "greek 005431001002000": {
+  "replace": [
+   [
+    "veja tambén",
+    "veja também"
+   ]
+  ]
+ },
+ "greek 005440001002000": {
+  "DefinitionShort": "dinheiro em ouro, moeda de ouro{N:001}",
+  "AIGenerated": true
+ },
+ "greek 005442001001000": {
+  "replace": [
+   [
+    "\\c 50",
+    ""
+   ]
+  ]
+ },
+ "greek 005475001009000": {
+  "replace": [
+   [
+    "expor-se voluntariamente a risco ou perigo",
+    "(expressão idiomática; literalmente, “entregar a vida”) expor-se voluntariamente a risco ou perigo"
+   ]
+  ],
+  "AIGenerated": true
+ },
+ "greek 005483001001000": {
+  "Comments": "Frequentemente não é traduzido.",
+  "AIGenerated": true
+ },
+ "hebrew 000101001002000": {
+  "replace": [
+   [
+    "\"a palma e o junco\": pessoas",
+    "\"a palma e o junco\"; daí: = pessoas"
+   ]
+  ]
+ },
+ "hebrew 000401002003000": {
+  "replace": [
+   [
+    "ergeu",
+    "ergueu"
+   ]
+  ]
+ },
+ "hebrew 000481003002000": {
+  "replace": [
+   [
+    "filistéias",
+    "filisteias"
+   ]
+  ]
+ },
+ "hebrew 000623001004000": {
+  "DefinitionShort": "literalmente: amarrar (as palavras de alguém) nos (seus) dedos; daí: = ação pela qual pessoas se comprometem a pôr em prática (as palavras de alguém)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar nos (seus) dedos > praticar constantemente"
+  ]
+ },
+ "hebrew 001151001002000": {
+  "replace": [
+   [
+    "algluém",
+    "alguém"
+   ]
+  ]
+ },
+ "hebrew 001192002002000": {
+  "replace": [
+   [
+    "coalisão",
+    "coalizão"
+   ]
+  ]
+ },
+ "hebrew 001279002004000": {
+  "Glosses": [
+   "Gibeá de Fineias",
+   "Morro de Fineias"
+  ]
+ },
+ "hebrew 001318001004000": {
+  "Glosses": [
+   "cortar o chifre (de alguém) > acabar com o poder e o orgulho (de alguém)"
+  ],
+  "DefinitionShort": "literalmente: cortar um chifre; daí: = ação causativa pela qual divindades põem um fim violento ao orgulho de pessoas",
+  "AIGenerated": true
+ },
+ "hebrew 001381001001000": {
+  "replace": [
+   [
+    "físicamente",
+    "fisicamente"
+   ]
+  ]
+ },
+ "hebrew 001413001006000": {
+  "replace": [
+   [
+    "literlamente",
+    "literalmente"
+   ]
+  ]
+ },
+ "hebrew 001474001001000": {
+  "replace": [
+   [
+    "motanhosa",
+    "montanhosa"
+   ]
+  ]
+ },
+ "hebrew 001486001002000": {
+  "DefinitionShort": "literalmente: amarrar (uma qualidade) no (seu) pescoço; daí: = ação pela qual pessoas pensam continuamente em (uma qualidade)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar no (seu) pescoço > lembrar sempre"
+  ]
+ },
+ "hebrew 001525002001000": {
+  "replace": [
+   [
+    "Filistéia",
+    "Filisteia"
+   ]
+  ]
+ },
+ "hebrew 001627001001000": {
+  "replace": [
+   [
+    "construída plea tribo",
+    "construída pela tribo"
+   ]
+  ]
+ },
+ "hebrew 001806001055000": {
+  "Glosses": [
+   "atacar-se mutuamente por causa da confusão"
+  ]
+ },
+ "hebrew 002114001004000": {
+  "DefinitionShort": "literalmente: festa da colheita; daí: = uma referência à {L:Festa das Semanas<SDBH:שָׁבוּעַ>}",
+  "AIGenerated": true,
+  "Glosses": [
+   "Festa da Colheita"
+  ]
+ },
+ "hebrew 002114001006000": {
+  "DefinitionShort": "literalmente: festa das semanas; daí: = uma {L:festividade religiosa<SDBH:חַג>}, celebrada sete semanas depois da {L:Páscoa<SDBH:פֶּסַח>}, no início da {L:colheita<SDBH:קָצִיר>}, quando eram apresentados os {L:primeiros frutos<SDBH:בִּכּוּרִים>} da colheita",
+  "AIGenerated": true,
+  "Glosses": [
+   "Festa das Semanas"
+  ]
+ },
+ "hebrew 002114001008000": {
+  "DefinitionShort": "literalmente: festa dos pães sem fermento; daí: = uma festividade religiosa, celebrada logo após a Páscoa, durante a qual não se podia comer nenhum alimento que contivesse fermento, do 15º ao 21º dia do primeiro mês (nisã) do calendário hebraico",
+  "AIGenerated": true,
+  "Glosses": [
+   "Festa dos Pães sem Fermento"
+  ]
+ },
+ "hebrew 002114001009000": {
+  "DefinitionShort": "literalmente: festa das cabanas; daí: = uma festividade religiosa, celebrada do 15º ao 21º dia do 7º mês (tisri), depois da colheita, quando os israelitas deviam morar em cabanas para lembrar sua jornada de 40 anos pelo deserto, quando moraram em cabanas",
+  "AIGenerated": true,
+  "Glosses": [
+   "Festa das Cabanas",
+   "Festa dos Tabernáculos"
+  ]
+ },
+ "hebrew 002313001002000": {
+  "DefinitionShort": "= peça de pano usada ao redor dos lombos",
+  "AIGenerated": true,
+  "Glosses": [
+   "tanga"
+  ]
+ },
+ "hebrew 002313001003000": {
+  "DefinitionShort": "literalmente: sair dos lombos (de alguém); daí: = processo pelo qual um homem gera filhos, com foco no pai como progenitor",
+  "AIGenerated": true,
+  "Glosses": [
+   "descender (do corpo de alguém)"
+  ]
+ },
+ "hebrew 002313001004000": {
+  "DefinitionShort": "literalmente: cingir os (próprios) lombos; daí: = ação pela qual pessoas se preparam para um confronto",
+  "AIGenerated": true,
+  "Glosses": [
+   "cingir os (próprios) lombos > preparar-se"
+  ]
+ },
+ "hebrew 002313001006000": {
+  "DefinitionShort": "literalmente: (ter as) mãos nos (próprios) lombos (como quem tem dores de parto); daí: = estado em que pessoas sentem profundo medo",
+  "AIGenerated": true,
+  "Glosses": [
+   "em angústia"
+  ]
+ },
+ "hebrew 002469001001000": {
+  "replace": [
+   [
+    "Galiléia",
+    "Galileia"
+   ]
+  ]
+ },
+ "hebrew 002561001001000": {
+  "replace": [
+   [
+    "qeu",
+    "que"
+   ]
+  ]
+ },
+ "hebrew 002655001001000": {
+  "replace": [
+   [
+    "territóri",
+    "território"
+   ]
+  ]
+ },
+ "hebrew 002699001001000": {
+  "replace": [
+   [
+    "Negueve",
+    "Neguebe"
+   ]
+  ]
+ },
+ "hebrew 002738001005000": {
+  "replace": [
+   [
+    "Judéia",
+    "Judeia"
+   ]
+  ]
+ },
+ "hebrew 002743001002000": {
+  "Glosses": [
+   "perder a esperança"
+  ],
+  "DefinitionShort": "literalmente: fazer com que o (próprio) coração desista; daí: = processo pelo qual pessoas aceitam que determinada atividade não adianta nada",
+  "AIGenerated": true
+ },
+ "hebrew 002791001002000": {
+  "replace": [
+   [
+    "algém",
+    "alguém"
+   ]
+  ]
+ },
+ "hebrew 002791001079000": {
+  "DefinitionShort": "literalmente: amarrar (as palavras de alguém) na (sua) mão; daí: = ação pela qual pessoas se comprometem a pôr em prática (as palavras de alguém)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar na (sua) mão > praticar constantemente"
+  ]
+ },
+ "hebrew 002815001003000": {
+  "replace": [
+   [
+    "atoridade",
+    "autoridade"
+   ]
+  ]
+ },
+ "hebrew 002830001003000": {
+  "replace": [
+   [
+    "Paséias",
+    "Paseias"
+   ]
+  ]
+ },
+ "hebrew 002835001001000": {
+  "replace": [
+   [
+    "Siméia",
+    "Simeia"
+   ]
+  ]
+ },
+ "hebrew 002844001005000": {
+  "replace": [
+   [
+    "epoca",
+    "época"
+   ]
+  ]
+ },
+ "hebrew 003364001001000": {
+  "replace": [
+   [
+    "Galiléia",
+    "Galileia"
+   ]
+  ]
+ },
+ "hebrew 003499001007000": {
+  "DefinitionShort": "literalmente: amarrar (uma qualidade) no (seu) coração; daí: = ação pela qual pessoas pensam continuamente em (uma qualidade)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar no (seu) coração > lembrar sempre"
+  ]
+ },
+ "hebrew 003724003001000": {
+  "replace": [
+   [
+    "àguas",
+    "águas"
+   ]
+  ]
+ },
+ "hebrew 004042001005000": {
+  "replace": [
+   [
+    "heroi",
+    "herói"
+   ]
+  ]
+ },
+ "hebrew 004294001002000": {
+  "DefinitionShort": "literalmente: festa dos pães sem fermento; daí: = uma festividade religiosa, celebrada logo após a Páscoa, durante a qual não se podia comer nenhum alimento que contivesse fermento, do 15º ao 21º dia do primeiro mês (nisã) do calendário hebraico",
+  "AIGenerated": true,
+  "Glosses": [
+   "Festa dos Pães sem Fermento"
+  ]
+ },
+ "hebrew 004297001002000": {
+  "replace": [
+   [
+    "bóias",
+    "boias"
+   ]
+  ]
+ },
+ "hebrew 004964001044000": {
+  "Glosses": [
+   "pôr medo no coração"
+  ],
+  "AIGenerated": true
+ },
+ "hebrew 005005001001000": {
+  "replace": [
+   [
+    "dái",
+    "daí"
+   ]
+  ]
+ },
+ "hebrew 005068001002000": {
+  "DefinitionShort": "literalmente: festa das cabanas; daí: = uma festividade religiosa, celebrada do 15º ao 21º dia do 7º mês (tisri), depois da colheita, quando os israelitas deviam morar em cabanas para lembrar sua jornada de 40 anos pelo deserto, quando moraram em cabanas",
+  "AIGenerated": true,
+  "Glosses": [
+   "Festa das Cabanas",
+   "Festa dos Tabernáculos"
+  ]
+ },
+ "hebrew 005107001005000": {
+  "replace": [
+   [
+    "possívelmente",
+    "possivelmente"
+   ]
+  ]
+ },
+ "hebrew 005158001005000": {
+  "replace": [
+   [
+    "cantém",
+    "contém"
+   ]
+  ]
+ },
+ "hebrew 005158001009000": {
+  "Glosses": [
+   "Livro da História dos Reis da Média e da Pérsia"
+  ]
+ },
+ "hebrew 005349001003000": {
+  "replace": [
+   [
+    "aministrador",
+    "administrador"
+   ]
+  ]
+ },
+ "hebrew 005513001002000": {
+  "replace": [
+   [
+    "destruidos",
+    "destruídos"
+   ]
+  ]
+ },
+ "hebrew 005913001001000": {
+  "Glosses": [
+   "Filístia",
+   "Filisteia"
+  ]
+ },
+ "hebrew 006072002002000": {
+  "replace": [
+   [
+    "daí: abrir bem sua boca; daí: =",
+    "daí: ="
+   ]
+  ]
+ },
+ "hebrew 006241001005000": {
+  "Glosses": [
+   "fazer surgir um chifre",
+   "levantar um descendente"
+  ],
+  "DefinitionShort": "literalmente: fazer surgir um chifre; daí: = processo causativo pelo qual uma divindade faz com que continue a descendência de alguém",
+  "AIGenerated": true
+ },
+ "hebrew 006418001041000": {
+  "Glosses": [
+   "ter os olhos fixos, sem poder ver"
+  ],
+  "AIGenerated": true
+ },
+ "hebrew 006548001004000": {
+  "DefinitionShort": "literalmente: festa da colheita; daí: = uma referência à {L:Festa das Semanas<SDBH:שָׁבוּעַ>}",
+  "AIGenerated": true,
+  "Glosses": [
+   "Festa da Colheita"
+  ]
+ },
+ "hebrew 006597001011000": {
+  "Glosses": [
+   "fazer surgir um chifre",
+   "levantar um descendente"
+  ],
+  "DefinitionShort": "literalmente: fazer surgir um chifre; daí: = processo causativo pelo qual uma divindade faz com que continue a descendência de alguém",
+  "AIGenerated": true
+ },
+ "hebrew 006597001012000": {
+  "Glosses": [
+   "cortar o chifre (de alguém) > acabar com o poder e o orgulho (de alguém)"
+  ],
+  "DefinitionShort": "literalmente: cortar um chifre; daí: = ação causativa pela qual divindades põem um fim violento ao orgulho de pessoas",
+  "AIGenerated": true
+ },
+ "hebrew 006632001011000": {
+  "DefinitionShort": "literalmente: amarrar (as palavras de alguém) na (sua) mão; daí: = ação pela qual pessoas se comprometem a pôr em prática (as palavras de alguém)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar na (sua) mão > praticar constantemente"
+  ]
+ },
+ "hebrew 006632001012000": {
+  "DefinitionShort": "literalmente: amarrar (as palavras de alguém) nos (seus) dedos; daí: = ação pela qual pessoas se comprometem a pôr em prática (as palavras de alguém)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar nos (seus) dedos > praticar constantemente"
+  ]
+ },
+ "hebrew 006632001013000": {
+  "DefinitionShort": "literalmente: amarrar (uma qualidade) no (seu) coração; daí: = ação pela qual pessoas pensam continuamente em (uma qualidade)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar no (seu) coração > lembrar sempre"
+  ]
+ },
+ "hebrew 006632001014000": {
+  "DefinitionShort": "literalmente: amarrar (uma qualidade) no (seu) pescoço; daí: = ação pela qual pessoas pensam continuamente em (uma qualidade)",
+  "AIGenerated": true,
+  "Glosses": [
+   "amarrar no (seu) pescoço > lembrar sempre"
+  ]
+ },
+ "hebrew 007341001014000": {
+  "replace": [
+   [
+    "põr",
+    "pôr"
+   ]
+  ]
+ },
+ "hebrew 007345001003000": {
+  "replace": [
+   [
+    "uma emissão sêmen",
+    "uma emissão de sêmen"
+   ]
+  ]
+ },
+ "hebrew 007555001007000": {
+  "replace": [
+   [
+    "específicamente",
+    "especificamente"
+   ]
+  ]
+ }
+}

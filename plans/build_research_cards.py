@@ -22,7 +22,7 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
 from card_language import Language
-from build_research_data import BOOKS, CODE, NUM, REPO, Refs, build, compact, path
+from build_research_data import BOOKS, CODE, NUM, REPO, Refs, build, compact, load_textual, path
 
 NAMES = dict(zip(BOOKS, '''Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings
 |1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalm|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations
@@ -212,7 +212,7 @@ def load_advice(refs):
                     named = {v for c in re.findall(r'\d{14}', s['Comments']) for v in refs.code(c)}
                     comment = clean(x.get('Comments') or '', refs, **local)
                     out.append({'file': f'words/{name}-{seen[name]}.md', 'lemma': e['Lemma'], 'raw': s['Comments'],
-                                'glosses': [re.sub(r' \((see|ver|véase)( también)? \{L:[^}]*\}\)|\{N:\d+\}', '', g) for g in x.get('Glosses') or []],
+                                'glosses': [re.sub(r' \((see|ver|veja|véase|voir)( también| aussi)? \{L:[^}]*\}\)|\{N:\d+\}', '', g) for g in x.get('Glosses') or []],
                                 'definition': ' '.join(clean(x.get('DefinitionShort') or '', refs, **local)),
                                 'comment': comment, 'ours': bool(x.get('AIGenerated')), 'verses': verses, 'named': named,
                                 'advice': bool(comment) and any(ADVICE.search(p) for p in clean(s['Comments'], refs))})
@@ -231,11 +231,10 @@ def tidy_local(definition, refs):
     literally, hence = L.set['literally'], L.set['hence']
     m = re.match(rf"\([^()]*?{literally}\s*('.*?'|[^()]*)\)\s*(.*)", text) or \
         re.match(rf'()=?\s*{literally}\s*(.*?)[;,]?\s*(?:{hence}:?\s*=?|=)\s*(.*)', text)
-    groups = [g for g in m.groups() if g] if m else []
-    literal, rest = groups if len(groups) == 2 else ('', text)
+    literal, rest = m.groups()[-2:] if m else ('', text)
     rest = re.sub(r'\s*[;,]?\s*[◄►≈=]\s*', '; ', rest).strip(' ;')
     literal = re.sub(rf'[;,]?\s*{hence}\b.*$', '', literal)
-    return literal.strip(' ;:"\''), rest
+    return literal.strip(' ;:"\'“”«»'), rest
 
 
 def tidy(definition, refs):
@@ -473,7 +472,7 @@ class Writer:
         p = os.path.join(self.out, file)
         os.makedirs(os.path.dirname(p), exist_ok=True)
         with open(p, 'w', encoding='utf-8') as f:
-            f.write('\n\n'.join(b for b in blocks if b) + '\n')
+            f.write(L.typography('\n\n'.join(b for b in blocks if b) + '\n'))
         self.count[kind] += 1
 
     def image(self, x, up):
@@ -512,7 +511,7 @@ class Writer:
         images = [d['images'][i] for i in x.get('images', []) if i in self.images]
         out = [f'# {verse_label(v)}']
         if x.get('textual'):
-            out += ['## ' + L.t('Textual notes'), L.t('_ai_text') if not L.english else ''] + [b for i in x['textual'] for b in self.textual(d['textual'][i])]
+            out += ['## ' + L.t('Textual notes'), L.t('_ai_text') if not L.english and not L.own_notes else ''] + [b for i in x['textual'] for b in self.textual(d['textual'][i])]
         else:
             out += ['## ' + L.t('Textual notes'), L.t('There are no textual notes for this verse.')
                     + (' ' + L.t('They cover only the Old Testament.') if NUM[v[0]] > 39 else '')]
@@ -528,7 +527,7 @@ class Writer:
             out += ['## ' + L.t('Bible routes'), '\n'.join(self.route_link(d['routes'][i], up) for i in x['routes'])]
         if images:
             out += ['## ' + L.t('Images')] + [self.image(i, up) for i in images]
-        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', footer(x.get('textual') or x.get('articles') or x.get('routes') or images) + (L.t(TEXT_CREDIT) if any('<b>' in b for b in out) else '')
+        self.save(f'{v[0].lower()}/{v[1]}/{v[2] or "front"}.md', out + ['---', footer(x.get('textual') and not L.own_notes or x.get('articles') or x.get('routes') or images) + (L.t(TEXT_CREDIT) if any('<b>' in b for b in out) else '')
                   + ''.join(L.t(MACULA_CREDIT, L.t(m[0]), m[1]) for m in sorted(self.macula, reverse=True))], 'verse cards')
 
     def passages(self, verses, up):
@@ -712,7 +711,7 @@ class Writer:
         if images:
             out += ['## ' + L.t('Images')] + [f'{self.image(d["images"][i], up)}\n\n{L.t("Verses")}: {go(l)}' for i, l in images]
         if len(out) > 1:
-            self.save(f'{book.lower()}/{c}/chapter.md', out + ['---', footer(where['textual'] or where['articles'] or where['routes'] or images)], 'chapter files')
+            self.save(f'{book.lower()}/{c}/chapter.md', out + ['---', footer(where['textual'] and not L.own_notes or where['articles'] or where['routes'] or images)], 'chapter files')
 
     def article(self, a):
         words = '\n'.join(f'- {w["language"]}: <span dir="auto">{esc(w["lemma"])}</span>'
@@ -782,7 +781,7 @@ def main():
     L = Language(args.lang)
     NAMES.update(L.set.get('books', {}))
     DEUTERO.update({int(n): name for n, name in L.set.get('deuterocanon', {}).items()})
-    L.translate(data, articles, verse_label)
+    L.translate(data, articles, verse_label, load_textual(Refs(), L.set['textual']) if L.set.get('textual') else ())
     L.check()
     every = {i: x for d in data.values() for i, x in d['images'].items()}
     images = {i: x for i, x in every.items() if LICENSED.search(x['credit'])}
