@@ -78,4 +78,4 @@ class Language:
         if self.missing:
             for s, kind in self.missing.items():
                 print(f'Not translated ({kind}): {s}')
-            raise SystemExit(f'{len(self.missing)} texts are not in translations/{self.code}; nothing was written.')
+            raise SystemExit(f'{len(self.missing)} texts are not in translations/{self.code}. Add them and build again.')

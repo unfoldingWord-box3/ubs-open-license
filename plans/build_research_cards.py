@@ -17,7 +17,7 @@ Images missing from --image-cache are downloaded from UBS. Those whose credit na
 out and listed, as are any that cannot be downloaded. Verses and chapters with nothing to show get no file.
 The Hebrew and Greek Bible text in parallel passages is UHB and UGNT, read from translationCore's resources folder. Needs macOS (sips) to make the images smaller; otherwise Python 3 only.
 """
-import argparse, collections, glob, json, os, re, shutil, subprocess, sys, unicodedata, urllib.error, urllib.parse, urllib.request
+import argparse, collections, glob, itertools, json, os, re, shutil, subprocess, sys, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -157,7 +157,8 @@ def markdown(node, refs):
                 return '; '.join(dict.fromkeys(reference(c, refs) for c in codes))
         inner = esc(text(n.text)) + ''.join(walk(k) + esc(text(k.tail)) for k in n)
         if n.tag == 'l':
-            m = re.search(r'(FAUNA|FLORA|REALIA):([\d.]+\d)', (n.get('target') or '') + ''.join(n.itertext()))
+            # the space keeps 'FAUNA:2.14' and its label '2.14 Elephant' from running together
+            m = re.search(r'(FAUNA|FLORA|REALIA):([\d.]*\d)', (n.get('target') or '') + ' ' + ''.join(n.itertext()))
             return f'⟦{m[1].title()}:{m[2]}|{inner.strip()}⟧' if m else inner
         mark = {'i': '*', 'b': '**'}.get(n.tag)
         if mark and inner.strip():
@@ -202,7 +203,7 @@ def load_advice(refs):
         e = pair[0]
         for m, shown in meanings(pair):
             verses = list(dict.fromkeys(v for r in m.get('LEXReferences') or [] for v in refs.code(r)))
-            for s, x in zip(m['LEXSenses'], shown['LEXSenses'], strict=True):
+            for s, x in itertools.zip_longest(m['LEXSenses'], shown['LEXSenses'], fillvalue={}):   # a few are missing in translation
                 if s.get('Comments') and verses:
                     name = ''.join(TRANSLIT.get(c, '') for c in re.sub('(?<=[αεο])υ', 'u', bare(e['Lemma'])))
                     seen[name] += 1
@@ -227,7 +228,7 @@ def tidy_local(definition, refs):
     text = re.sub(r'\(= ?', '(', ' '.join(clean(definition, refs, pointer=L.set['pointer'])))
     literally, hence = L.set['literally'], L.set['hence']
     m = re.match(rf"\([^()]*?{literally}\s*('.*?'|[^()]*)\)\s*(.*)", text) or \
-        re.match(rf'()=?\s*{literally}\s*(.*?)[;,]?\s*(?:{hence}:?\s*)?=\s*(.*)', text)
+        re.match(rf'()=?\s*{literally}\s*(.*?)[;,]?\s*(?:{hence}:?\s*=?|=)\s*(.*)', text)
     groups = [g for g in m.groups() if g] if m else []
     literal, rest = groups if len(groups) == 2 else ('', text)
     rest = re.sub(r'\s*[;,]?\s*[◄►≈=]\s*', '; ', rest).strip(' ;')
