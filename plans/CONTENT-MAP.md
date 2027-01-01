@@ -240,6 +240,25 @@ The Greek dictionary does not apply to an Old Testament verse.
 - **HOTTP links in the Hebrew index are off by one.** `HOTTP1443` in the index means entry `01444` in the report. Adding 1 gave the right verse for all 7,532 links; using the number as written did so for only 1,055.
 - **Some Hebrew dictionary text is AI-generated.** The files mark these meanings and recommend a human check: Spanish 5,386 (32%), French 4,954 (30%), Portuguese 4,556 (27%). English and Chinese have none marked. The Greek files have no such field, so their status is unknown.
 - **Chinese Hebrew editions are less complete:** 15,491 (Simplified) and 15,493 (Traditional) meanings, against 16,645 in English.
+- **The Spanish dictionaries have gaps:** meanings or comments that were never translated, placeholder glosses such as `[Glosses - sp]`, and a few stray English words. `translations/es-419/dictionary.json` mends the 60 that affect research cards.
+- **HOTTP is not all Hebrew and English.** Some "Hebrew" readings are editors' remarks in English and French, such as "Transposed to the beginning of Ps 107 / transposé au début du Ps 107". Scanning also left errors such as `0` for `O` and `l` for `1`.
+- **Handbook links run into their labels.** In `<l target="FAUNA:2.14">2.14 Elephant</l>`, joining the two gives 2.142.14. Keep a space between them. This once cost the cards 127 links in 86 articles.
+- **Some references and facts in the English text look wrong.** These were noticed while translating, so there may be more:
+
+| Where | It says | Probably meant |
+|---|---|---|
+| Fauna 2.14 | Emperor Hadrian crossed the Alps with elephants | Hannibal |
+| Fauna 2.18 | 1 Chronicles 9:25 (twice) | 2 Chronicles 9:25 |
+| Fauna 2.20 | Proverbs 3:26 | Proverbs 30:26 |
+| Fauna 3.17.2 | Deuteronomy 13:15 | Deuteronomy 14:16 |
+| Fauna 6.13 | Psalm 22:5 | Psalm 22:6 |
+| Flora 1.22 | 4.2.4 for liquidambar | 4.2.3 |
+| Flora 2.6 and 2.7 | 2.12 for the sycomore | 2.11 |
+| Flora 3.5.5 | Job 6:6 | 2 Kings 6:25 |
+| Realia 5.8 | Matthew 3:35 | Matthew 5:35 |
+| HOTTP 2 Samuel 1:18 | "ark" | "bow" (Hebrew קשת) |
+| Route 148 | Joahaz, son of Hezekiah | Son of Josiah |
+
 - **Domain lists are partly untranslated,** especially the Chinese Hebrew lists.
 
 ### Matching problems

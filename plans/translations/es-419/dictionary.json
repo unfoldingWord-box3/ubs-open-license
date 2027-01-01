@@ -1,0 +1,437 @@
+{
+ "greek 000021001001000": {
+  "Comments": "En {S:04400202600016} puede ser imposible decir ‘mi lengua se alegra’. Sin embargo, en algunos idiomas se puede traducir como ‘grito porque estoy muy feliz’.",
+  "AIGenerated": true
+ },
+ "greek 000164001008000": {
+  "replace": [
+   [
+    "título usado para el Diablo, literalmente",
+    "(título usado para el Diablo, literalmente"
+   ]
+  ]
+ },
+ "greek 000447001005000": {
+  "replace": [
+   [
+    "ὁ ἔσω and ὁ",
+    "ὁ ἔσω y ὁ"
+   ],
+   [
+    "ἐντὸς ὑμῶν in {",
+    "ἐντὸς ὑμῶν en {"
+   ]
+  ]
+ },
+ "greek 000973001002000": {
+  "replace": [
+   [
+    "'un paso de un pie' (distancia de aproximadamente dos pies y medio o un poco menos de un metro))",
+    "'un paso de un pie, una distancia de aproximadamente dos pies y medio o un poco menos de un metro')"
+   ]
+  ]
+ },
+ "greek 001076001001000": {
+  "Glosses": [
+   "entonces",
+   "de hecho"
+  ],
+  "Comments": "Con frecuencia esta palabra no se traduce, pero posiblemente se refleja en el orden de las palabras.",
+  "AIGenerated": true
+ },
+ "greek 001089001002000": {
+  "replace": [
+   [
+    "[c], and {",
+    "[c] y {"
+   ]
+  ]
+ },
+ "greek 001145001002000": {
+  "replace": [
+   [
+    "γυμνός {b} un",
+    "γυμνός un"
+   ]
+  ]
+ },
+ "greek 001441001001000": {
+  "Glosses": [
+   "oeste"
+  ],
+  "DefinitionShort": "oeste (como la dirección del sol poniente)"
+ },
+ "greek 001444001001000": {
+  "Glosses": [
+   "oeste"
+  ],
+  "DefinitionShort": "oeste (como la dirección del sol poniente)"
+ },
+ "greek 001456001002000": {
+  "replace": [
+   [
+    "(see {",
+    "(ver {"
+   ]
+  ]
+ },
+ "greek 002090001003000": {
+  "replace": [
+   [
+    "ὁ ἔσω and ὁ",
+    "ὁ ἔσω y ὁ"
+   ],
+   [
+    "ἐντὸς ὑμῶν in {",
+    "ἐντὸς ὑμῶν en {"
+   ]
+  ]
+ },
+ "greek 002091001003000": {
+  "replace": [
+   [
+    "ἅρπαγες in {",
+    "ἅρπαγες en {"
+   ]
+  ]
+ },
+ "greek 002694001001000": {
+  "replace": [
+   [
+    "(derivative of",
+    "(derivado de"
+   ]
+  ]
+ },
+ "greek 002942001002000": {
+  "replace": [
+   [
+    "ἐντὸς ὑμῶν in {",
+    "ἐντὸς ὑμῶν en {"
+   ]
+  ]
+ },
+ "greek 003654001001000": {
+  "Glosses": [
+   "quien",
+   "cualquiera que",
+   "lo que sea que"
+  ],
+  "Comments": "A menudo se traduce en inglés como *who* (quien), *which* (el cual) o *what* (lo que), ya que estos pronombres en inglés suelen tener un significado indefinido.",
+  "AIGenerated": true
+ },
+ "greek 003661001005000": {
+  "Glosses": [
+   "no"
+  ],
+  "AIGenerated": true
+ },
+ "greek 003866001001000": {
+  "replace": [
+   [
+    "[c], and π",
+    "[c] y π"
+   ]
+  ]
+ },
+ "greek 003977001001000": {
+  "replace": [
+   [
+    "in ἕτερον",
+    "en ἕτερον"
+   ]
+  ]
+ },
+ "greek 004054001005000": {
+  "replace": [
+   [
+    " in {S:04500100400016}",
+    " en {S:04500100400016}"
+   ]
+  ]
+ },
+ "greek 004055002002000": {
+  "replace": [
+   [
+    "(see {",
+    "(ver {"
+   ]
+  ]
+ },
+ "greek 004153001006000": {
+  "DefinitionShort": "(expresión idiomática, literalmente: 'ante el rostro') un punto en el tiempo, posiblemente solo un corto tiempo antes de otro punto de tiempo"
+ },
+ "greek 004288001009000": {
+  "DefinitionShort": "(expresión idiomática, literalmente: 'ante el rostro') un punto en el tiempo, posiblemente solo un corto tiempo antes de otro punto de tiempo"
+ },
+ "greek 004353001001000": {
+  "Glosses": [
+   "rojo ardiente"
+  ],
+  "AIGenerated": true
+ },
+ "greek 004887001007000": {
+  "replace": [
+   [
+    "desde el cuerpo' expresiones",
+    "desde el cuerpo') expresiones"
+   ]
+  ]
+ },
+ "greek 004955001001000": {
+  "replace": [
+   [
+    "εἰς { {L: τέλος <",
+    "εἰς {L:τέλος<"
+   ]
+  ]
+ },
+ "greek 004955001004000": {
+  "replace": [
+   [
+    "(see {",
+    "(ver {"
+   ]
+  ]
+ },
+ "greek 005085001001000": {
+  "DefinitionShort": "tipo de cuarzo muy duro, translúcido y normalmente transparente",
+  "AIGenerated": true
+ },
+ "greek 005152001001000": {
+  "Glosses": [
+   "dar a conocer",
+   "demostrar",
+   "mostrar"
+  ],
+  "AIGenerated": true
+ },
+ "hebrew 000623001004000": {
+  "Glosses": [
+   "atar en los dedos > poner siempre en práctica"
+  ],
+  "DefinitionShort": "literalmente: atar (las palabras de alguien) en los dedos; por lo tanto: = acción por la cual los seres humanos se comprometen a poner en práctica (las palabras de alguien)",
+  "AIGenerated": true
+ },
+ "hebrew 000801001001000": {
+  "replace": [
+   [
+    "{Mar de Juncos }",
+    "Mar de Juncos "
+   ]
+  ]
+ },
+ "hebrew 001192001003000": {
+  "replace": [
+   [
+    "entonces probablemente: ",
+    "por lo tanto: = probablemente "
+   ]
+  ]
+ },
+ "hebrew 001318001004000": {
+  "Glosses": [
+   "cortar el cuerno (de alguien) > poner fin al poder y al orgullo (de alguien)"
+  ],
+  "DefinitionShort": "literalmente: cortar un cuerno; por lo tanto: = acción causativa por la cual las deidades ponen un fin violento al orgullo de los seres humanos",
+  "AIGenerated": true
+ },
+ "hebrew 001486001002000": {
+  "Glosses": [
+   "atar en el cuello > recordar siempre"
+  ],
+  "DefinitionShort": "literalmente: atar (una cualidad) en el cuello; por lo tanto: = acción por la cual los seres humanos piensan continuamente en (una cualidad)",
+  "AIGenerated": true
+ },
+ "hebrew 002114001004000": {
+  "Glosses": [
+   "Fiesta de la Cosecha"
+  ],
+  "DefinitionShort": "literalmente: fiesta de la cosecha; por lo tanto: = referencia a la Fiesta de las Semanas",
+  "AIGenerated": true
+ },
+ "hebrew 002114001006000": {
+  "Glosses": [
+   "Fiesta de las Semanas"
+  ],
+  "DefinitionShort": "literalmente: fiesta de semanas; por lo tanto: = fiesta religiosa que se celebraba siete semanas después de la Pascua, al comienzo de la cosecha, cuando se presentaban los primeros frutos de la cosecha",
+  "AIGenerated": true
+ },
+ "hebrew 002114001008000": {
+  "Glosses": [
+   "Fiesta de los Panes sin Levadura"
+  ],
+  "DefinitionShort": "literalmente: fiesta de los panes sin levadura; por lo tanto: = fiesta religiosa que se celebraba inmediatamente después de la Pascua y durante la cual no se debía comer ningún alimento con levadura; duraba del día 15 al día 21 del primer mes (nisán) del calendario hebreo",
+  "AIGenerated": true
+ },
+ "hebrew 002114001009000": {
+  "Glosses": [
+   "Fiesta de las Enramadas",
+   "Fiesta de los Tabernáculos"
+  ],
+  "DefinitionShort": "literalmente: fiesta de las enramadas; por lo tanto: = fiesta religiosa que se celebraba del día 15 al día 21 del séptimo mes (tisri), después de la cosecha; los israelitas debían vivir en enramadas para conmemorar su viaje de 40 años por el desierto, cuando vivieron en enramadas",
+  "AIGenerated": true
+ },
+ "hebrew 002313001002000": {
+  "Glosses": [
+   "taparrabos"
+  ],
+  "DefinitionShort": "= pieza de tela que se lleva alrededor de las caderas",
+  "AIGenerated": true
+ },
+ "hebrew 002313001003000": {
+  "Glosses": [
+   "descender (del cuerpo de alguien)"
+  ],
+  "DefinitionShort": "literalmente: salir de las caderas (de alguien); por lo tanto: = proceso por el cual a un hombre le nacen hijos, con énfasis en el padre como progenitor",
+  "AIGenerated": true
+ },
+ "hebrew 002313001004000": {
+  "Glosses": [
+   "ceñirse las caderas > prepararse con valor"
+  ],
+  "DefinitionShort": "literalmente: ceñirse las caderas; por lo tanto: = acción por la cual los seres humanos se preparan para una confrontación",
+  "AIGenerated": true
+ },
+ "hebrew 002313001006000": {
+  "Glosses": [
+   "angustiado"
+  ],
+  "DefinitionShort": "literalmente: (tener) las manos sobre las caderas (como con dolores de parto); por lo tanto: = estado en el que los seres humanos experimentan una profunda emoción de temor",
+  "AIGenerated": true
+ },
+ "hebrew 002743001002000": {
+  "Glosses": [
+   "desesperarse"
+  ],
+  "DefinitionShort": "literalmente: hacer que el corazón (de uno) se rinda; por lo tanto: = proceso por el cual los seres humanos aceptan que cierta actividad no sirve de nada",
+  "AIGenerated": true
+ },
+ "hebrew 002791001079000": {
+  "Glosses": [
+   "atar en la mano > poner siempre en práctica"
+  ],
+  "DefinitionShort": "literalmente: atar (las palabras de alguien) en la mano; por lo tanto: = acción por la cual los seres humanos se comprometen a poner en práctica (las palabras de alguien)",
+  "AIGenerated": true
+ },
+ "hebrew 003499001007000": {
+  "Glosses": [
+   "atar en el corazón > recordar siempre"
+  ],
+  "DefinitionShort": "literalmente: atar (una cualidad) en el corazón; por lo tanto: = acción por la cual los seres humanos piensan continuamente en (una cualidad)",
+  "AIGenerated": true
+ },
+ "hebrew 003926001003000": {
+  "replace": [
+   [
+    "significado literal:",
+    "literalmente:"
+   ]
+  ]
+ },
+ "hebrew 004294001002000": {
+  "Glosses": [
+   "Fiesta de los Panes sin Levadura"
+  ],
+  "DefinitionShort": "literalmente: fiesta de los panes sin levadura; por lo tanto: = fiesta religiosa que se celebraba inmediatamente después de la Pascua y durante la cual no se debía comer ningún alimento con levadura; duraba del día 15 al día 21 del primer mes (nisán) del calendario hebreo",
+  "AIGenerated": true
+ },
+ "hebrew 004357001001000": {
+  "replace": [
+   [
+    ", or schimperi",
+    " o schimperi"
+   ]
+  ]
+ },
+ "hebrew 004794001001000": {
+  "DefinitionShort": "literalmente: un espíritu quebrantado; por lo tanto: = estado en el que la persona interior de alguien ha sido profundamente afectada por el dolor, el impacto del cual se compara con un objeto que ha sido aplastado en pequeños pedazos",
+  "AIGenerated": true
+ },
+ "hebrew 004964001044000": {
+  "Glosses": [
+   "infundir temor"
+  ],
+  "AIGenerated": true
+ },
+ "hebrew 005068001002000": {
+  "Glosses": [
+   "Fiesta de las Enramadas",
+   "Fiesta de los Tabernáculos"
+  ],
+  "DefinitionShort": "literalmente: fiesta de las enramadas; por lo tanto: = fiesta religiosa que se celebraba del día 15 al día 21 del séptimo mes (tisri), después de la cosecha; los israelitas debían vivir en enramadas para conmemorar su viaje de 40 años por el desierto, cuando vivieron en enramadas",
+  "AIGenerated": true
+ },
+ "hebrew 006072002002000": {
+  "replace": [
+   [
+    "por lo tanto: abrir mucho la boca; por lo tanto: =",
+    "por lo tanto: ="
+   ]
+  ]
+ },
+ "hebrew 006241001005000": {
+  "Glosses": [
+   "hacer salir un cuerno",
+   "levantar un descendiente"
+  ],
+  "DefinitionShort": "literalmente: hacer que salga un cuerno; por lo tanto: = proceso causativo por el cual una deidad hace que continúe la descendencia de alguien",
+  "AIGenerated": true
+ },
+ "hebrew 006418001041000": {
+  "Glosses": [
+   "tener la mirada fija, sin poder ver"
+  ],
+  "AIGenerated": true
+ },
+ "hebrew 006548001004000": {
+  "Glosses": [
+   "Fiesta de la Cosecha"
+  ],
+  "DefinitionShort": "literalmente: fiesta de la cosecha; por lo tanto: = referencia a la Fiesta de las Semanas",
+  "AIGenerated": true
+ },
+ "hebrew 006597001011000": {
+  "Glosses": [
+   "hacer salir un cuerno",
+   "levantar un descendiente"
+  ],
+  "DefinitionShort": "literalmente: hacer que salga un cuerno; por lo tanto: = proceso causativo por el cual una deidad hace que continúe la descendencia de alguien",
+  "AIGenerated": true
+ },
+ "hebrew 006597001012000": {
+  "Glosses": [
+   "cortar el cuerno (de alguien) > poner fin al poder y al orgullo (de alguien)"
+  ],
+  "DefinitionShort": "literalmente: cortar un cuerno; por lo tanto: = acción causativa por la cual las deidades ponen un fin violento al orgullo de los seres humanos",
+  "AIGenerated": true
+ },
+ "hebrew 006632001011000": {
+  "Glosses": [
+   "atar en la mano > poner siempre en práctica"
+  ],
+  "DefinitionShort": "literalmente: atar (las palabras de alguien) en la mano; por lo tanto: = acción por la cual los seres humanos se comprometen a poner en práctica (las palabras de alguien)",
+  "AIGenerated": true
+ },
+ "hebrew 006632001012000": {
+  "Glosses": [
+   "atar en los dedos > poner siempre en práctica"
+  ],
+  "DefinitionShort": "literalmente: atar (las palabras de alguien) en los dedos; por lo tanto: = acción por la cual los seres humanos se comprometen a poner en práctica (las palabras de alguien)",
+  "AIGenerated": true
+ },
+ "hebrew 006632001013000": {
+  "Glosses": [
+   "atar en el corazón > recordar siempre"
+  ],
+  "DefinitionShort": "literalmente: atar (una cualidad) en el corazón; por lo tanto: = acción por la cual los seres humanos piensan continuamente en (una cualidad)",
+  "AIGenerated": true
+ },
+ "hebrew 006632001014000": {
+  "Glosses": [
+   "atar en el cuello > recordar siempre"
+  ],
+  "DefinitionShort": "literalmente: atar (una cualidad) en el cuello; por lo tanto: = acción por la cual los seres humanos piensan continuamente en (una cualidad)",
+  "AIGenerated": true
+ }
+}

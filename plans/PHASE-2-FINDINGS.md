@@ -5,7 +5,9 @@
 **Tested:** Ruth and Titus, on 2026-12-31, with gateway-edit 2.5.0 (`develop`, `b3ad7fe`), UHB v3.0.0, UGNT v0.34, UHL v0.3.1 and UGL v0.6. gateway-edit was only read, not changed or run.
 
 ## Where things stand
-**The cards are published.** [unfoldingWord/en_resources](https://git.door43.org/unfoldingWord/en_resources) on Door43 holds a Markdown card for each verse that has data, in all 66 books. gateway-edit does not show them yet.
+**The English cards are published.** [unfoldingWord/en_resources](https://git.door43.org/unfoldingWord/en_resources) on Door43 holds a Markdown card for each verse that has data, in all 66 books. gateway-edit does not show them yet.
+
+**Latin American Spanish (es-419) is built for all 66 books,** with the same files, for [unfoldingWord/es-419_resources](https://git.door43.org/unfoldingWord/es-419_resources). As of 2026-12-31 only the Ruth and Titus trial had been committed there. No person has reviewed the Spanish.
 
 | Content | Files |
 |---|---|
@@ -23,14 +25,17 @@
 - **Shared content is linked, not repeated:** articles, words, routes and images.
 - **Every card shows textual notes and background articles,** and says so when a verse has none.
 - **Two additions after a trial:** Greek translation advice, and parallel passages with links and matching words in bold.
-- **Three more after a second trial:** idioms and set phrases (3,434 cards), Old Testament places with map links (1,837), and the reasons behind textual notes (3,784). These are built, but not yet published.
+- **Three more after a second trial:** idioms and set phrases (3,434 cards), Old Testament places with map links (1,837), and the reasons behind textual notes (3,784). These are published.
+- **Spanish after a trial** with Ruth and Titus. Dictionary text comes from UBS's Spanish editions. UBS has the rest only in English, so AI translated it: about 400,000 words of articles, textual notes, captions and routes. The cards say so.
+- **Names and key terms in Spanish** follow unfoldingWord's Texto Puente Literal where possible, such as *Jehová*. Quotes from English Bible versions are translated too.
 
 **Checked by program**
 - All links between files work.
 - Notes, reasons, articles, images, routes, parallels, idioms and places on each card match the UBS files.
+- Each Spanish file has the same headings, Hebrew and Greek as the English one. Links match too, apart from those inside UBS's own dictionary text and four extra ones in routes.
 - Cards display without losing text in gateway-edit's Markdown converter. They have not been tried in the app itself.
 
-**Not checked by translators or checkers.** The Ruth card layout was looked over and approved, but no translator or checker has reviewed the cards, or the choice of which advice to show.
+**Not checked by translators or checkers.** The Ruth card layout was looked over and approved, but no translator or checker has reviewed the cards, or the choice of which advice to show. For Spanish, AI read samples of the translation; no Spanish speaker has.
 
 **Limits**
 - Matching words could not be placed reliably in about one parallel passage in 25, so those are listed without their text. It was one in ten before MACULA's word tables were used.
@@ -38,6 +43,7 @@
 - 331 idiom and 227 place matches were left out because the words could not be confirmed in UHB. Some were probably valid.
 - Seven UBS map points contradict UBS's own description, such as Calneh, so they have no map link. Smaller errors could remain.
 - The guide to textual reasons is our shortened wording and needs review by someone who knows textual criticism.
+- Nine English files still show faults from the UBS data: "NO DATA YET" as a meaning (1 Samuel 4:15, 1 Kings 14:4, Jeremiah 32:40 and their chapter summaries), and `\+u` codes in articles Realia 1.2.4, 4.6 and 7.3.2. The Spanish files do not have them.
 - 93 images are left out because their credits name no license, or name terms that need review.
 
 Sections 1 to 4 below record the first test, with Ruth and Titus. The coverage figures there do not include translation advice, idioms or places.
@@ -153,12 +159,14 @@ Ruth has no parallel passages, so the sample cannot test those. Titus has two se
 2. Build the research card in gateway-edit, following `plans/add-research-card.md` in that repo, and add the popup's link to handbook articles.
 3. Have a person review the 93 images left out, and the terms for hosting the rest.
 4. Have someone who knows textual criticism check `guides/textual-reasons.md` in `en_resources`.
-5. Tell UBS about the image links, the seven map points in `DOUBTFUL` in the card script, the HOTTP numbers that are off by one, and Titus 1:9.
+5. Have Spanish-speaking translators review the Spanish cards, starting with the list in `translations/README.md`.
+6. Tell UBS about the faults listed in section 6 of `CONTENT-MAP.md`, the image links, the seven map points in `DOUBTFUL` in the card script, the HOTTP numbers that are off by one, and Titus 1:9.
 
 ## Rebuilding
 ```sh
 python3 plans/build_research_cards.py <all 66 book codes> --out <en_resources> --image-cache <folder>   # the published cards
+python3 plans/build_research_cards.py <all 66 book codes> --lang es-419 --out <es-419_resources> --image-cache <folder>   # in Spanish
 python3 plans/build_research_data.py RUT TIT                   # JSON for any books
 python3 plans/build_research_sample.py --images <folder>       # the Ruth 1 page, macOS only
 ```
-Build all 66 books together when writing to `en_resources`, because links are only written to files in the same run. The last command needs the Ruth 1 images already downloaded, using the `url` values in `books/rut.json`, and named `<image id>.jpg`. The page layout is in `research_sample_template.html`.
+Build all 66 books together when writing to either repo, because links are only written to files in the same run. The last command needs the Ruth 1 images already downloaded, using the `url` values in `books/rut.json`, and named `<image id>.jpg`. The page layout is in `research_sample_template.html`.

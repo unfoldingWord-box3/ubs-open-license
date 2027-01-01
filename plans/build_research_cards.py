@@ -51,7 +51,9 @@ def dictionary(lang):
         with open(path('dictionaries', lang, 'JSON', f'{name}-{code}.JSON'), encoding='utf-8-sig') as f:
             return json.load(f)
     english = load('en')
-    return list(zip(english, english if L.english else load(L.set['dictionary']), strict=True))
+    local = english if L.english else load(L.set['dictionary'])
+    L.correct(lang, [m for e in local for x in e['BaseForms'] for m in x['LEXMeanings']])
+    return list(zip(english, local, strict=True))
 
 
 def meanings(pair):
@@ -210,9 +212,9 @@ def load_advice(refs):
                     named = {v for c in re.findall(r'\d{14}', s['Comments']) for v in refs.code(c)}
                     comment = clean(x.get('Comments') or '', refs, **local)
                     out.append({'file': f'words/{name}-{seen[name]}.md', 'lemma': e['Lemma'], 'raw': s['Comments'],
-                                'glosses': [re.sub(r' \((see|ver|véase) \{L:[^}]*\}\)', '', g) for g in x.get('Glosses') or []],
+                                'glosses': [re.sub(r' \((see|ver|véase)( también)? \{L:[^}]*\}\)|\{N:\d+\}', '', g) for g in x.get('Glosses') or []],
                                 'definition': ' '.join(clean(x.get('DefinitionShort') or '', refs, **local)),
-                                'comment': comment, 'verses': verses, 'named': named,
+                                'comment': comment, 'ours': bool(x.get('AIGenerated')), 'verses': verses, 'named': named,
                                 'advice': bool(comment) and any(ADVICE.search(p) for p in clean(s['Comments'], refs))})
     return out
 
@@ -653,7 +655,7 @@ class Writer:
                    self.links(a['definition'], '../'), '## ' + L.t('Translation advice')] + [number_safe(self.links(p, '../')) for p in a['comment']]
             out += [f'## {L.t("Verses with this meaning")} ({len(a["verses"])})', '\n'.join(
                 f'- {NAMES[b]}: ' + ', '.join(self.go(v, f'{v[1]}:{v[2]}', '../') for v in l) for b, l in by.items())]
-            self.save(file, out + ['---', L.t('From the *UBS Greek New Testament Dictionary*.') + ' ' + footer()], 'word files')
+            self.save(file, out + ['---', L.t('From the *UBS Greek New Testament Dictionary*.') + (' ' + L.t('_ai_word') if a['ours'] and not L.english else '') + ' ' + footer()], 'word files')
 
     def route_link(self, r, up):
         return f'- [{esc(self.route_title(r))}]({up}{self.route_file(r["id"])}.md)'

@@ -10,6 +10,7 @@ Read these before working with the data:
 - `plans/CONTENT-MAP.md`: what each dataset contains, how they connect, and known faults
 - `plans/VERSIFICATION.md`: converting UBS references to the unfoldingWord Hebrew (UHB) and Greek (UGNT) texts
 - `plans/PHASE-2-FINDINGS.md`: how the data is used in unfoldingWord tools, what was decided, and what is still open
+- `plans/translations/README.md`: research cards in other languages, and what needs review
 
 `plans/` is unfoldingWord research added on top of the UBS data. Everything else comes from UBS.
 
@@ -20,8 +21,9 @@ Read these before working with the data:
 python3 plans/build_versification_map.py          # rebuild plans/versification-map.tsv
 python3 plans/build_versification_map.py --check  # verify the TSV is current, writes nothing
 
-# Research cards: one Markdown card per verse, written into a clone of en_resources
+# Research cards: one Markdown card per verse, written into a clone of en_resources or es-419_resources
 python3 plans/build_research_cards.py RUT TIT --out <folder> --image-cache <folder>   # any books
+python3 plans/build_research_cards.py RUT TIT --lang es-419 --out <folder> --image-cache <folder>   # in Spanish
 python3 plans/build_research_data.py RUT TIT      # the same data as JSON, in plans/phase-2-sample/
 
 # Word links for parallel passages, needed only when the passages, UHB or UGNT change (about 10 seconds)
@@ -80,10 +82,10 @@ Datasets join on these codes, not on file structure.
 
 ## Research cards
 
-The output is the public Door43 repo [unfoldingWord/en_resources](https://git.door43.org/unfoldingWord/en_resources), planned for a research card in gateway-edit. Its files are generated: fix the script here, rebuild, and never edit cards by hand.
+The output is two public Door43 repos, [en_resources](https://git.door43.org/unfoldingWord/en_resources) and [es-419_resources](https://git.door43.org/unfoldingWord/es-419_resources) (Latin American Spanish), planned for a research card in gateway-edit. Their files are generated: fix the script here, rebuild, and never edit cards by hand.
 
 - `build_research_data.py` reads the UBS files, converts references with `versification-map.tsv`, and gathers what each verse has. `build_research_cards.py` imports it and writes the Markdown.
-- **Build all 66 books together for a release.** Links are written only to files in the same run, so building a few books into `en_resources` would remove links to the rest. Build partial sets in another folder.
+- **Build all 66 books together for a release.** Links are written only to files in the same run, so building a few books into either repo would remove links to the rest. Build partial sets in another folder.
 - The script overwrites files but never deletes them. If a change means a card, article or word file is no longer written, remove the old one yourself.
 - **No data, no file.** A missing verse or chapter file tells tools there is no research data. Every card that exists has the `Textual notes` and `Background articles` sections, with a line saying so when there are none.
 - **Left-out images:** `LICENSED` decides by reading the credit line. Do not widen it without a person reviewing the terms.
@@ -92,5 +94,15 @@ The output is the public Door43 repo [unfoldingWord/en_resources](https://git.do
 - **`guides/textual-reasons.md`** is our shortened wording of `HOTTP/HOTTP-FACTORS-EN.HTML`, kept in `REASONS`.
 - **Matching words in parallel passages** are placed in UHB and UGNT by word number, then checked against the dictionary form. If they do not fit, `Text.marked()` looks the words up in `plans/parallel-word-links.tsv`, which was made with MACULA's word tables. If any word is missing there, it returns `None` and the passage is listed without its text. Do not loosen either check to show more.
 - **After editing `ParallelPassages-MACULA.xml`, or moving to a new UHB or UGNT,** run `build_parallel_links.py` before building cards. Its `--check` option says whether the table is current.
-- **MACULA credit:** the script adds it to each card whose parallel passages use MACULA data, and the `en_resources` README has it too. Any new content from the MACULA repos needs the credit wording in `plans/MACULA-FINDINGS.md` on the card itself. Do not publish macula-hebrew's `gloss` column, which has SIL's own license.
+- **MACULA credit:** the script adds it to each card whose parallel passages use MACULA data, and the README of each output repo has it too. Any new content from the MACULA repos needs the credit wording in `plans/MACULA-FINDINGS.md` on the card itself. Do not publish macula-hebrew's `gloss` column, which has SIL's own license.
+- **The README of each output repo is written by hand,** not by the script. Update it when the content changes.
 - **gateway-edit's Markdown converter** loses text when more than about ten tags are nested in one, does not support Markdown tables, and does not sanitize HTML.
+
+### Other languages
+
+`--lang <code>` reads `plans/translations/<code>/` through `card_language.py`. `plans/translations/README.md` describes the files.
+
+- **The English data decides what goes on a card,** so file names and choices are the same in every language. After changing the script, build both languages.
+- **Missing text stops the build,** and so does UBS text whose English has changed, because `text.json` is keyed by the exact English. Translate the texts it lists; do not bypass the check.
+- **Dictionary text comes from UBS's own Spanish edition.** `dictionary.json` fills its gaps and mends faults. If the build stops because a correction no longer fits, compare it with the new UBS text before changing it.
+- **Say what AI wrote.** Everything in `text.json` is our AI translation, and the cards say so. Dictionary entries marked `AIGenerated`, by UBS or in `dictionary.json`, show *(IA)* in idioms and places. Keep these labels until a person has reviewed the text.
