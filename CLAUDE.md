@@ -104,5 +104,7 @@ The output is two public Door43 repos, [en_resources](https://git.door43.org/unf
 
 - **The English data decides what goes on a card,** so file names and choices are the same in every language. After changing the script, build both languages.
 - **Missing text stops the build,** and so does UBS text whose English has changed, because `text.json` is keyed by the exact English. Translate the texts it lists; do not bypass the check.
+- **The output repo's `README.md` and `LICENSE.md` are written by hand,** so the build does not notice if they are still in English. Translate both for each new language.
+- **Pictures change when rebuilt on another macOS version,** because `sips` compresses them differently. If only text changed, leave the output repo's `images/` as it is.
 - **Dictionary text comes from UBS's own Spanish edition.** `dictionary.json` fills its gaps and mends faults. If the build stops because a correction no longer fits, compare it with the new UBS text before changing it.
 - **Say what AI wrote.** Everything in `text.json` is our AI translation, and the cards say so. Dictionary entries marked `AIGenerated`, by UBS or in `dictionary.json`, show *(IA)* in idioms and places. Keep these labels until a person has reviewed the text.

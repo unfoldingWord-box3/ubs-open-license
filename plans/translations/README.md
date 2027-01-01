@@ -16,6 +16,7 @@ python3 plans/build_research_cards.py <all 66 book codes> --lang es-419 --out <e
 - What goes on a card is decided from the English data, so file names and choices are the same in every language.
 - Text that is missing from `text.json` is listed and stops the build. So does text whose English has changed, and a correction that no longer fits.
 - In `text.json`, write a verse as `⟦RUT 1 1⟧` (its name is added) and an article as `⟦Realia:9.1|9.1 Vino⟧`. Keep Hebrew, Greek and `*italic*` words as they are.
+- Image credits are in `text.json` too. Translate the connecting words, places and "Public domain". Keep names, museums, titles of works, file names, links, dates and license names exactly as they are.
 - When two articles share an English title, such as "Broom", add a key with the article's number: `"Realia:5.21.2 Broom": "Escoba"`.
 
 **Status of es-419**

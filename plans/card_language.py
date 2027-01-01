@@ -1,8 +1,8 @@
 """The language of the research cards. English is built in; other languages add a folder plans/translations/<code>/
 
   ui.json     wording written by the card script: {English: translation}, plus the settings under "_"
-  text.json   UBS text that UBS publishes only in English (articles, textual notes, captions, routes),
-              as {English: translation}. In a translation, ⟦RUT 1 1⟧ is a verse; its label is added here.
+  text.json   UBS text that UBS publishes only in English (articles, textual notes, captions, image
+              credits, routes), as {English: translation}. In a translation, ⟦RUT 1 1⟧ is a verse; its label is added here.
   dictionary.json  corrections to UBS's own dictionary in that language (see README.md there)
 
 The dictionaries come from UBS's own edition in that language. What goes on a card is always decided from
